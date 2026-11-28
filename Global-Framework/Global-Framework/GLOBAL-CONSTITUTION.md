@@ -43,7 +43,7 @@ Permanent structures persist.
 
 Temporary structures exist for limited duration or purpose.
 
-## Board Note
+## Board Note ...
 
 - **Primary Parent** = Taxonomic Home
 - **Geo Anchor** = Primary Geographic Association
