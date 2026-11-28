@@ -1,4 +1,3 @@
-GLOBAL-CONSTITUTION.md
 GLOBAL-CONSTITUTION v1.0
 Article I – Universal Node Principle
 
