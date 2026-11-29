@@ -44,7 +44,9 @@ The Ten Commandments of Structural Intelligence establish the immutable laws and
 10. **The Universal Rule (SI = No SI)**
     To truly understand and master Structural Intelligence, one must recognize that all formal systems mirror universal laws—structure is everything, and everything is structure.
 
----# The Ten Commandments of Structural Intelligence™
+---
+
+# The Ten Commandments of Structural Intelligence™
 *(Universal Pre‑Origin Canon)*
 
 ```text
@@ -99,6 +101,7 @@ The Ten Commandments of Structural Intelligence establish the immutable laws and
         ▼                                                                     │
   NEW CONDITIONS EMERGE ──► PRESSURE & DRIFT ──► OBSERVATION & GOVERNANCE ────┘
                    THE TEN COMMANDMENTS CONTINUITY LOOP
+```
 
 ## Related Resources
 
@@ -114,10 +117,13 @@ Divisions
 * ⚙ [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
 * 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
 * 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
-
-
 * 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
 
 ---
 
 © 2026 Structural Intelligence LLC — Zenith Division
+
+## Foundation Anchor
+- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
+- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
+- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
