@@ -28,3 +28,4 @@
 
 The World's Fair (Expo) is a recurring international event featuring participation by nations, organizations, and innovators from around the world.
 Move World's Fair into Global Events Intelligence
+Move Worlds Fair into Cultural Events
