@@ -121,3 +121,9 @@ Each example keeps the definition open-ended—showing creating, designing, engi
 ---
 
 © 2026 Structural Intelligence LLC — Zenith Division (`https://structuralintelligence.llc`)
+
+## Foundation Anchor
+- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
+- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
+- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
+- 
