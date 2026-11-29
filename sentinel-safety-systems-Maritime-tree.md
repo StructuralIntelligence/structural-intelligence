@@ -84,3 +84,8 @@ A practical onboard medical and health-readiness manual tailored to isolated mar
 > **Threats at sea demand clarity — confusion invites danger.**
 
 A structured vessel-security and threat-response manual within the Captain Cannon Signature Series for officers, crews, security personnel, and operators operating in high-risk waters. Covers hostile-vessel indicators, skiff pacing, wake signatures, shadowing, radar anomalies, defensive maneuvering, lookout and deck security, access control, communication verification, safe-room activation, coordinated crew response, and instructor certification/audit standards.
+
+## Foundation Anchor
+- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
+- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
+- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
