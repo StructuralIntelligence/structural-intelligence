@@ -25,4 +25,4 @@
 
 A hurricane is a recurring large-scale tropical cyclone that can affect multiple regions, countries, and transportation systems.
 ```[cite: 11]
-Create GLOBAL-EVENT-000004-Hurricane
+Move Hurricane into Natural Events
