@@ -23,19 +23,14 @@ The tree visual organizes the entire ecosystem around one canonical hub—**Root
   * People Create Change
   * Global Access Creates Equity
   * A More Resilient World[cite: 2]
-
 ---
-
 ## 2. How to Read the 3-Step Tree Progression
-
 When reading any conceptual tree or documentation path in the ecosystem, move through the three progression stages in order[cite: 2]:
 
 1. **Website Doctrine (Root):** Start with the core doctrine and root pages on `structuralintelligence.llc` (and the doctrine, canon, and universe files in GitHub) to establish definitions, principles, and structural rules[cite: 2].
 2. **Forest README (Index):** Move to the **Structural Intelligence Forest** branch index (`README.md`) to see how individual trees, applied labs, and visual diagrams are grouped[cite: 2].
 3. **Individual Trees (Knowledge):** Open the specific `.md` tree files and visual diagrams for deep structural modeling in a given domain or problem space[cite: 2].
-
 ---
-
 ## 3. How to Navigate the 5 Ecosystem Pillars
 
 The v1.0 tree divides the ecosystem into five columns/pillars[cite: 2]:
@@ -68,12 +63,13 @@ The v1.0 tree divides the ecosystem into five columns/pillars[cite: 2]:
 * **Locale Prefixes:** `/en/`, `/es/`, `/pt/`, `/fr/`, `/de/`, `/pl/`, `/it/`, `/nl/`, `/ru/`, `/uk/`, `/ro/`, `/cs/`, `/hu/`, `/sv/`, `/ar/`, `/he/`, `/ur/`, `/fa/`, `/tr/`, `/zh/`, `/ja/`, `/ko/`, `/th/`, `/vi/`, `/id/`, `/ms/`, `/hi/`, `/bn/`, `/sw/`, and `/tl/`[cite: 2].
 * **Master Rule:** The root domain (`/`) remains the true master, while language subdirectories mirror the site structure across supported locales[cite: 2].
 * **How to use it:** Switch to a locale prefix when accessing translated versions of the site structure[cite: 2].
-
 ---
-
 ## 4. Quick Reading Checklist for New Visitors
-
 1. Start at **`https://structuralintelligence.llc/`** (or **`/start-here`** / **`/what-is-structural-intelligence`**)[cite: 2].
 2. Review the core doctrine files (`structural-intelligence-doctrine.md`, `structural-intelligence-canon.md`, `structural-intelligence-universe.md`)[cite: 2].
 3. Open **`Structural-Intelligence-Forest/README.md`** and explore the individual trees and diagrams[cite: 2].
-4. Jump into **Atlas**, **Sentinel**, **Academy**, or the other divisions as needed for applied materials[cite: 2].
+4. Jump into **Atlas**, **Sentinel**, **Academy**, or the other divisions as needed for applied materials.
+## Foundation Anchor
+- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
+- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
+- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
