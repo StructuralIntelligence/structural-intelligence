@@ -1,1 +1,29 @@
 
+# GLOBAL-EVENT-000001 — World's Fair (Expo)
+
+## Node Metadata
+
+* **Node ID:** `GLOBAL-EVENT-000001`
+* **Node Name:** World's Fair (Expo)
+* **Node Type:** Global Event
+* **Primary Parent:** Global Events Intelligence
+* **Geo Anchor:** World
+* **Secondary Links:**
+  * Culture
+  * Technology
+  * Innovation
+  * Economy
+  * Tourism
+  * Transportation
+  * Education
+* **Time Status:** Recurring
+* **Related Nodes:** `GLOBAL-NODE-000001` (World)
+* **Doctrine Link:** Observation → Structure → Analysis → Doctrine
+* **Source Authority:** Official World Expo Sources
+* **Revision Date:** 2026-11-29
+
+---
+
+## Summary
+
+The World's Fair (Expo) is a recurring international event featuring participation by nations, organizations, and innovators from around the world.
