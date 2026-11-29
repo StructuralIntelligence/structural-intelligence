@@ -1,41 +1,129 @@
-# Macy's Thanksgiving Parade 2026 (Saturday, November 28, 2026)
+================================================================================
+        STRUCTURAL TREE: MACY'S THANKSGIVING PARADE (SYSTEM ARCHITECTURE)
+================================================================================
 
-```text
-Macy's Thanksgiving Parade 2026
-│
-├── Scheduling & Execution Context
-│   ├── Edition: 100th Macy's Thanksgiving Parade
-│   ├── Original Date: Thursday, November 26, 2026 (Thanksgiving Day)
-│   ├── Actual Execution Date: Saturday, November 28, 2026
-│   └── Scheduling Outcome: Postponed two days from Thursday to Saturday due to forecast high winds/storm conditions; first weather-related postponement in the parade's history (prior full cancellations occurred in 1942–1944 during WWII)
-│
-├── Weather & Flight Operations
-│   ├── Thursday Forecast/Conditions: High winds and storm conditions threatened balloon flight safety against municipal limits (23 mph sustained / 34 mph gusts)
-│   ├── Saturday Parade Conditions: Post-storm clearing in New York City enabled Saturday execution
-│   └── Balloon & Float Execution: 100 balloons and 1,000 clowns featured on Saturday's rescheduled route, including classic and new characters (Snoopy as Joe Cool, Underdog, Spider-Man, Labubu float, Paddington Bear)
-│
-├── Attendance & Participant Logistics
-│   ├── Route Crowd: Street-lining spectators along Central Park West to Herald Square following the two-day delay
-│   ├── Performing Acts & Bands: Several scheduled groups faced calendar conflicts or extra lodging costs from staying past Thursday (e.g., University of Alabama's Million Dollar Band missed the parade due to scheduling conflicts; community fundraising supported bands able to remain for Saturday)
-│   └── Leadership & Official Presence: Mayor Zohran Mamdani announced the postponement on Nov 25 and missed Saturday's parade on doctor's orders after tearing an Achilles playing soccer with reporters
-│
-├── Broadcast & Media Activity
-│   ├── Broadcast & Performers: Live television coverage featuring performers including Raye, Megan Moroney, Teddy Swims, Queen Latifah, Keke Palmer, Jimmy Fallon & The Roots, and a Broadway segment featuring Margaret Cho leading "The Time Warp" from The Rocky Horror Show
-│   ├── Viewership & Reception: Mixed online/social media reaction—praise for the Saturday comeback and character appearances (such as Paddington Bear) alongside backlash over commercial breaks, float designs (Labubu), and costume appropriateness during the Rocky Horror segment
-│   └── Operational Commentary: Executive producer Will Coss highlighted community support and resilience surrounding the delayed 100th parade
-│
-├── Incidents & Disruptions
-│   ├── Weather & Power Carryover: East Coast storm systems disrupted holiday travel and left over 186,000 U.S. customers without power on Saturday morning
-│   ├── Participant Attrition: Scheduling conflicts caused some acts (such as the University of Alabama's Million Dollar Band) to drop out of the Saturday reschedule
-│   └── Security & Public Safety: NYC/Macy's shifted the event from Thursday to Saturday prioritizing participant and spectator safety amid high winds
-│
-├── Economic & Regional Impact
-│   ├── Travel & Hospitality: Extended stays and added accommodation expenses for out-of-town spectators and visiting bands remaining in NYC through Saturday, balanced against broader East Coast storm travel friction
-│   ├── Municipal & Commercial Strain: Extra operational coordination across a two-day shift and out-of-pocket/fundraised hotel costs for affected marching bands
-│   └── Brand & Media Visibility: High national attention around the historic Thursday-to-Saturday rescheduling and centennial lineup
-│
-└── Lessons Learned
-    ├── What Worked: Decisive pre-event rescheduling in response to wind/storm risk allowed the 100th parade and its balloon lineup to proceed safely on Saturday
-    ├── What Strained: Tight coupling to Thanksgiving morning and fixed travel itineraries created band attrition, extended lodging costs, and schedule friction for out-of-town participants
-    └── Structural Takeaway: Weather-driven postponement preserves flight safety and visual spectacle when backed by flexible staging, though it stresses multi-day participant budgets and schedules
+  [CORE OPERATING ARCHITECTURE]              [RISK & IMPACT LENSES]
 
+          CITY GOVERNMENT                   MACY'S THANKSGIVING PARADE
+          (Permits & Authority)                          │
+                 │                                       ▼
+                 ▼                          ┌────────────┴────────────┐
+         PUBLIC SAFETY &                    │     CRITICAL ZONES       │
+         CROWD MANAGEMENT                   │                         │
+                 │                          │ • SPOF: Wind / Route /  │
+                 ▼                          │   Comms Breakdown       │
+      WEATHER & INFRASTRUCTURE              │ • High Dep: City Gov,   │
+      (Thresholds & Corridors)              │   Public Safety, Transit│
+                 │                          │ • Safety: Balloons,     │
+                 ▼                          │   Crowd, EMS            │
+      TRANSPORTATION & COMMS                │ • Econ: Tourism,        │
+      (Access, Flow & Dispatch)             │   Sponsors, Transit     │
+                 │                          │ • Media: Broadcast,     │
+                 ▼                          │   Acts, Weather         │
+     ┌───────────┴───────────┐              └────────────┬────────────┘
+     │   PRODUCTION & FIELD  │                           │
+     │   EXECUTION LAYERS    │                           ▼
+     │                       │                  STRESS / DRIFT
+     │ • Balloon Operations  │                 (Corridor / Wind /
+     │ • Float Operations    │                  Handoff Strain)
+     │ • Performers          │                           │
+     │ • Volunteers          │                 ┌─────────┴─────────┐
+     │ • Broadcasting        │                 ▼                   ▼
+     │ • Emergency Services  │            ADAPTATION            FAILURE
+     │ • Tourism & Sponsors  │                 │                   │
+     └───────────┬───────────┘                 ▼                   ▼
+                 │                          ENDURANCE           DISRUPTION
+                 ▼                               │                   │
+         ANNUAL EXECUTION                      └─────────┬─────────┘
+         (Cycle Repeats)                                  ▼
+                                                  NEW CONDITIONS
+                                                         │
+                                                         ▼
+                                                NEXT CYCLE BASELINE
+
+                                                ================================================================================
+      EVENT INTELLIGENCE TREE: MACY'S THANKSGIVING PARADE 2026 (100TH)
+================================================================================
+
+  [SCHEDULE & WEATHER SHIFT]                 [OPERATIONS & IMPACT LEDGER]
+
+       THU NOV 26 (ORIGINAL)                MACY'S THANKSGIVING PARADE 2026
+       Storm & High Winds (Forecast)                     │
+                 │                                       ▼
+                 ▼                          ┌────────────┴────────────┐
+      WIND THRESHOLD EXCEEDED               │   ATTENDANCE & LINEUP   │
+      (23 mph sust / 34 mph gusts)            │                         │
+                 │                          │ • Route: Central Park   │
+                 ▼                          │   West → Herald Square  │
+       FIRST WEATHER POSTPONEMENT           │ • Lineup: 100 Balloons, │
+       (Announced Nov 25; first weather     │   1,000 Clowns; Snoopy  │
+        delay in 100-year history)          │   Joe Cool, Paddington, │
+                 │                          │   Underdog, Spider-Man, │
+                 ▼                          │   Labubu float          │
+       SAT NOV 28 (EXECUTION)               │ • Broadcast/Acts: NBC;  │
+       Post-Storm Clearing; Safe Flight     │   Raye, Megan Moroney,  │
+                 │                          │   Teddy Swims, Queen    │
+                 ▼                          │   Latifah, Keke Palmer, │
+     ┌───────────┴───────────┐              │   Jimmy Fallon & Roots, │
+     │   DISRUPTIONS & STRAIN  │              │   Margaret Cho          │
+     │                       │              └────────────┬────────────┘
+     │ • Band Attrition: e.g.  │                           │
+     │   Alabama Million Dollar│                           ▼
+     │   Band out on schedule  │                  ECONOMIC & MEDIA
+     │   conflicts             │                 (Extended stays & hotel
+     │ • Lodging/Travel Costs: │                  costs; mixed social/
+     │   Extra nights & band   │                  broadcast reactions)
+     │   fundraising needed    │                           │
+     │ • Mayor Absence: Zohran │                 ┌─────────┴─────────┐
+     │   Mamdani out on doctor │                 ▼                   ▼
+     │   orders (torn Achilles)│            WHAT WORKED           WHAT STRAINED
+     │ • Broader Storm: East   │                 │                   │
+     │   Coast travel & 186k+  │                 ▼                   ▼
+     │   US power outages Sat  │           SAFE SAT FLIGHT     FIXED-DATE &
+     └───────────┬───────────┘           & RESCHEDULE CALL     BUDGET RIGIDITY
+                 │                               │                   │
+                 ▼                               └─────────┬─────────┘
+        LESSONS LEARNED                                    ▼
+        (Feeds Next Cycle)                         NEW CONDITIONS
+                                                           │
+                                                           ▼
+                                                  2027 PLANNING BASELINE
+
+
+
+Both diagrams use a **top-down, left-to-right** flow where `▼` and `│` show sequence or structural dependency, and `┌───┴───┐` splits a path into parallel elements that feed into the next stage below.
+
+### 1. Structural Tree (Timeless System Architecture)
+
+This diagram explains how the parade is engineered to operate in any year.
+
+* **Left Column (`[CORE OPERATING ARCHITECTURE]`):** Read downward from foundational authority to street-level execution:
+* **City Government:** Grants permits and street closure authority.
+* **Public Safety & Crowd Management:** Enforces perimeters, barriers, and spectator flow.
+* **Weather & Infrastructure:** Sets flight/operating thresholds and maintains streets, power, and corridors.
+* **Transportation & Comms:** Manages transit access, route flow, and agency dispatch.
+* **Production & Field Execution Layers:** The seven working subsystems (`Balloon Operations`, `Float Operations`, `Performers`, `Volunteers`, `Broadcasting`, `Emergency Services`, `Tourism & Sponsors`) that carry out the event.
+* **Annual Execution:** Loops back into the next yearly cycle.
+
+
+* **Right Column (`[RISK & IMPACT LENSES]`):** Starts at `MACY'S THANKSGIVING PARADE` and evaluates pressure and outcomes:
+* **Critical Zones:** Highlights single points of failure (`SPOF`), high-dependency nodes (`High Dep`), and key `Safety`, `Econ`, and `Media` levers.
+* **Stress / Drift:** Where corridor, weather, or handoff strain builds up.
+* **Adaptation vs. Failure Fork:** Splits into **Adaptation → Endurance** or **Failure → Disruption**, then converges into **New Conditions → Next Cycle Baseline**.
+
+
+
+---
+
+### 2. Event Intelligence Tree (2026 — 100th Edition)
+
+This diagram records what actually occurred during the 2026 parade and how those events interacted.
+
+* **Left Column (`[SCHEDULE & WEATHER SHIFT]`):** Traces the timeline shift from the original **Thu Nov 26** forecast and the **23 mph sustained / 34 mph gusts** flight threshold to the **first weather-related postponement** (announced Nov 25) and the rescheduled **Sat Nov 28** execution.
+* **Lower-Left Box (`Disruptions & Strain`):** Lists real-world friction points—band attrition (such as the University of Alabama's Million Dollar Band), extra lodging/travel/fundraising costs, Mayor Zohran Mamdani's absence on doctor's orders after tearing an Achilles, and broader East Coast storm/power disruptions—feeding into **Lessons Learned**.
+* **Right Column (`[OPERATIONS & IMPACT LEDGER]`):** Tracks actual 2026 details and takeaways:
+* **Attendance & Lineup:** Route (`Central Park West → Herald Square`), lineup scale (`100 Balloons`, `1,000 Clowns`, featured characters/floats), and broadcast/performer lineup (`NBC` and featured acts).
+* **Economic & Media:** Extended stays, hotel costs, and mixed social/broadcast reactions.
+* **What Worked vs. What Strained Fork:** Contrasts **Safe Sat Flight & Reschedule Call** against **Fixed-Date & Budget Rigidity**, feeding **New Conditions** and the **2027 Planning Baseline**.
+
+                                                  
