@@ -2,15 +2,82 @@
 # MED-1 Medical Readiness Core Tree
 ## Structural Intelligence Forest
 ### Book 9 – Medical Response, First Aid & Onboard Health Safety Manual
-#### Captain Cannon Signature Series | Sentinel Safety Systems Division
+#### Captain Cannon Signature Series | Sentinel Safety Systems Division™
+**AWARENESS TODAY. SAFER TOMORROW.** | **SAME OCEAN. HIGHER STANDARDS.**
 
-MED-1-Core-Tree.png
+![MED-1 Medical Readiness Core Tree](MED-1-Core-Tree.png)
 
 ---
 
-# Overview
+## Visual Tree Diagram
 
-The MED-1 Medical Readiness Core Tree is the primary doctrine tree for **Safety Manual Book 9 – Medical Response, First Aid & Onboard Health Safety Manual**.
+```text
+====================================================================================================
+                        MEDICAL READINESS (MED-1) CORE TREE
+                     AWARENESS TODAY.  SAFER TOMORROW.
+====================================================================================================
+
+          [MINDSET]         [ASSESSMENT]       [COMMUNICATION]        [RESPONSE]         [RECOVERY]
+        (Book 9, Ch. 1)   (Book 9, Ch. 2–4)  (Book 9, Ch. 9 & X-Doc) (Book 9, Ch. 5–19) (Book 9, Ch. 20)
+            Green              Blue                Gold                  Red               Purple
+              │                  │                   │                     │                  │
+    ┌─────────┴─────────┬────────┴────────┬──────────┴──────────┬──────────┴────────┬─────────┴────────┐
+    ▼                   ▼                 ▼                     ▼                   ▼                  ▼
+• Medical           • Primary         • Early Reporting     • First Aid         • Documentation
+  Readiness           Assessment      • Symptom Reporting     Fundamentals      • Return-to-Work
+• Check Up From     • The ABCs        • Bridge              • CPR & AED         • Extended Care
+  The Neck Up       • Injury Scan       Communication     • Bleeding Control  • Equipment
+• Worker Truth      • Symptom         • Medevac             • Burns & Scalds      Replenishment
+• Rare Air            Recognition       Coordination      • Fractures &       • Incident Review
+  Awareness         • Shock           • AED Callouts          Sprains           • Lessons Learned
+• Pre-Shift           Recognition     • Crew Role           • Illness Response
+  Assessment        • Medical           Assignment        • Infection Control
+• Personal            Evaluation      • Incident            • HazMat Medical
+  Accountability                      Reporting           Events
+                                    • Patient Handoffs  • Vessel Motion
+                                                            Injuries
+                                                          • Triage &
+                                                            Multi-Casualty
+                                                          • Medevac
+    │                   │                 │                     │                  │
+    ▼                   ▼                 ▼                     ▼                  ▼
+"A PREPARED MIND   "FIND IT EARLY.   "CLEAR COMMUNICATION  "DISCIPLINED        "RECOVER. LEARN.
+ PREVENTS           STOP IT           SAVES LIVES."         RESPONSE CHANGES     BE STRONGER."
+ EMERGENCIES."      EARLIER."                             OUTCOMES."
+    │                   │                 │                     │                  │
+    └─────────┬─────────┴────────┬────────┴──────────┬──────────┴──────────┬────────┴─────────┘
+              │                  │                   │                     │                  │
+              └──────────────────┴─────────┬─────────┴─────────────────────┴──────────────────┘
+                                           │
+                                           ▼
+                      ┌─────────────────────────────────────────┐
+                      │                 MED-1                   │
+                      │           MEDICAL READINESS             │
+                      │            STRONGER CREWS               │
+                      │           SAFER OPERATIONS              │
+                      │          BRIGHTER TOMORROWS             │
+                      └────────────────────▲────────────────────┘
+                                           │
+                      ┌────────────────────┴────────────────────┐
+                      │          MED-1 ROOT FOUNDATION          │
+                      │   AWARENESS  |  DISCIPLINE  |  KNOWLEDGE │
+                      │   PREPARATION | SAFER PEOPLE | SAFER OPS│
+                      └────────────────────▲────────────────────┘
+                                           │
+      [HIDDEN RISK] ──► [RARE AIR] ──► [OBSERVATION] ───────────────────────┘
+
+      "See the risk. Know the signs. Take action. Protect the crew." — Captain Cannon
+      "Medical readiness starts long before treatment begins." — Captain Cannon
+      What we don't see can still hurt us. Rare Air reveals the hidden risks
+      before they become emergencies.
+====================================================================================================
+```
+
+---
+
+## Overview
+
+The **MED-1 Medical Readiness Core Tree** is the primary doctrine tree for **Safety Manual Book 9 – Medical Response, First Aid & Onboard Health Safety Manual** (Edition 9, 2026, Captain Cannon Signature Series — Sentinel Safety Systems Division™).
 
 Unlike traditional medical-response systems that begin at the point of injury or illness, MED-1 begins before the emergency occurs. The tree emphasizes early awareness, observation, communication, and disciplined action to prevent escalation.
 
@@ -18,20 +85,12 @@ MED-1 is part of the **Structural Intelligence Forest**, applying Structural Int
 
 ---
 
-# Core Doctrine
+## Core Doctrine
 
-The foundation of MED-1 begins below the surface.
+The foundation of MED-1 begins below the surface:
 
 ```text
-HIDDEN RISK
-      ↓
-RARE AIR
-      ↓
-OBSERVATION
-      ↓
-MED-1 ROOT FOUNDATION
-      ↓
-MEDICAL READINESS
+HIDDEN RISK ──► RARE AIR ──► OBSERVATION ──► MED-1 ROOT FOUNDATION ──► MEDICAL READINESS
 ```
 
 Most medical emergencies begin as:
@@ -44,15 +103,12 @@ Most medical emergencies begin as:
 
 MED-1 focuses on identifying these conditions before they become emergencies.
 
+---
+
 ## Five Primary Branches
 
-### 1. Mindset
-
-Book 9 – Chapter 1
-
+### 1. Mindset (Book 9 – Chapter 1)
 Medical readiness begins with awareness.
-
-Topics include:
 
 - Medical Readiness
 - Check Up From The Neck Up
@@ -61,17 +117,10 @@ Topics include:
 - Pre-Shift Assessment
 - Personal Accountability
 
-Guiding Principle:
+**Guiding Principle:** A prepared mind prevents emergencies.
 
-A prepared mind prevents emergencies.
-
-### 2. Assessment
-
-Book 9 – Chapters 2–4
-
+### 2. Assessment (Book 9 – Chapters 2–4)
 Assessment provides the foundation for effective action.
-
-Topics include:
 
 - Primary Assessment
 - The ABCs
@@ -80,17 +129,10 @@ Topics include:
 - Shock Recognition
 - Medical Evaluation
 
-Guiding Principle:
+**Guiding Principle:** Find it early. Stop it earlier.
 
-Find it early. Stop it earlier.
-
-### 3. Communication
-
-Book 9 – Chapter 9 and Cross-Chapter Doctrine
-
+### 3. Communication (Book 9 – Chapter 9 and Cross-Chapter Doctrine)
 Communication connects all stages of medical response.
-
-Topics include:
 
 - Early Reporting
 - Symptom Reporting
@@ -101,17 +143,10 @@ Topics include:
 - Incident Reporting
 - Patient Handoffs
 
-Guiding Principle:
+**Guiding Principle:** Clear communication saves lives.
 
-Clear communication saves lives.
-
-### 4. Response
-
-Book 9 – Chapters 5–19
-
+### 4. Response (Book 9 – Chapters 5–19)
 Response applies structured medical action.
-
-Topics include:
 
 - First Aid Fundamentals
 - CPR & AED
@@ -125,17 +160,10 @@ Topics include:
 - Multi-Casualty Triage
 - Medevac Operations
 
-Guiding Principle:
+**Guiding Principle:** Disciplined response changes outcomes.
 
-Disciplined response changes outcomes.
-
-### 5. Recovery
-
-Book 9 – Chapter 20
-
+### 5. Recovery (Book 9 – Chapter 20)
 Recovery ensures incidents become lessons rather than repeated failures.
-
-Topics include:
 
 - Documentation
 - Return-to-Work
@@ -144,23 +172,28 @@ Topics include:
 - Incident Review
 - Lessons Learned
 
-Guiding Principle:
+**Guiding Principle:** Recover. Learn. Be stronger.
 
-Recover. Learn. Be stronger.
+---
 
-## Captain Cannon Doctrine
+## Core Principles & Quotes
 
+### Captain Cannon Doctrine
 "Medical emergencies rarely begin as emergencies. They begin as hidden risks, missed observations, ignored symptoms, and lost communication. Medical readiness starts long before treatment begins."
-
 — Captain Cannon
 
-## Rare Air Principle
+"See the risk. Know the signs. Take action. Protect the crew."
+— Captain Cannon
 
+### Rare Air Principle
 "Most medical emergencies start small. The crew that sees the warning sign first usually prevents the emergency that follows."
 
-## Worker Truth
+What we don't see can still hurt us. Rare Air reveals the hidden risks before they become emergencies.
 
+### Worker Truth
 "If you don't assess it, you can't treat it. If you don't communicate it, others can't help. If you don't learn from it, it will happen again."
+
+---
 
 ## MED-1 Operational Sequence
 
@@ -182,15 +215,15 @@ Response
 Recovery
 ```
 
+---
+
 ## Structural Intelligence Forest Integration
 
 MED-1 is a specialized Sentinel Safety Systems doctrine tree within the Structural Intelligence Forest.
 
 The tree demonstrates how hidden medical risks move from unseen conditions into observable indicators, disciplined response, and long-term organizational learning.
 
-The objective is simple:
-
-Stronger Crews. Safer Operations. Brighter Tomorrows.
+**Objective:** Stronger Crews. Safer Operations. Brighter Tomorrows.
 
 ---
 
