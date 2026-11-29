@@ -28,4 +28,5 @@
 
 The FIFA World Cup is a recurring international football tournament bringing together national teams from around the world. The event changes host nations across editions and influences sports, media, tourism, transportation, culture, and economic activity.
 ```[cite: 13]
+Move FIFA World Cup into Sporting Events
 Commit changes
