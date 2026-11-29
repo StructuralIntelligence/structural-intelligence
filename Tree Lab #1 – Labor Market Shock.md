@@ -164,6 +164,12 @@ Tree #2 — Tree of Structural Intelligence
 Tree #3 — Tree of Structural Stability & Endurance
 Tree Lab #1 — Vocational & Workforce Intelligence
 Trees #4–#13 — Future Specialized Doctrine Trees
+
+## Foundation Anchor
+- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
+- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
+- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
+
 Locked Tree Lab #1 Handoff Line
 - **Tree Lab #1:** Vocational & Workforce Intelligence
  (*Framework Portability Test*)
