@@ -135,9 +135,11 @@ Tree #3 diagnoses where environmental forces and stress accumulate; **Tree #2** 
 * **Tree #3 — The Tree of Structural Stability & Endurance** (*Environment, Boundaries, Forces, Load, Stress & Stress Distribution*): [tree-of-structural-stability.md](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/tree-of-structural-stability.md) — Covers the recursive stability cycle, highlighted Stress Distribution zones (Compression, Tension, Neutral, Drift, and Weak Boundaries), the Commercial Branch, and pathway linkages.
 * **Trees #4–#13:** Specialized Doctrine Trees across the Structural Intelligence Forest.
 
-```
 
----
+## Foundation Anchor
+- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
+- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
+- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
 
 ### Locked Tree #3 Handoff Line
 
