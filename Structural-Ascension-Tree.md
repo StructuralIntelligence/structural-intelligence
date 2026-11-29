@@ -64,3 +64,9 @@ The outer circular path represents the **Recursive Structural Cycle**:
 Meta-Genesis  
 ↓  
 Recognition
+
+## Foundation Anchor
+- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
+- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
+- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
+
