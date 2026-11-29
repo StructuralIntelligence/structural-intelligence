@@ -3,84 +3,59 @@
 
 The **Atlas Dictionary** defines the canonical language of Structural Intelligence; the **Tree of Structural Intelligence** is its visual map—showing how foundational principles grow into structural analysis, record drift across core rings, resolve incoherence into calibrated coherence, diverge at the Structural Intelligence Paradox into three distinct pathways, and produce observable outcomes that determine survival, renewal, and evolution.
 
-> **Core Doctrine Principle:** The same structural knowledge can be used to preserve a structure, transform a structure, or exploit a structure. The knowledge remains constant. The objective determines the pathway.
+> **Core Doctrine Principle:** Structural Intelligence generates Structural Coherence, and Coherence Calibration creates Resilience—increasing the capability to preserve, transform, or exploit a structure. Knowledge and coherence improve capability, but do not determine intent; the objective sets the pathway.
 
-                                     ┌─────────────────────┐
-                                     │       CANOPY        │
-                                     │  SURVIVAL &         │
-                                     │   EVOLUTION         │
-                                     └──────────┬──────────┘
-                                                │
-           ┌────────────────────────────────────┼────────────────────────────────────┐
-           │                                    │                                    │
-    FRUIT (End-States)                  SEEDS (Renewal)                      FRUIT (End-States)
-  Preservation Dynamics              Transformation Dynamics              Exploitation Dynamics
-  • Stability                        • Structural Reset                     • Strategic Advantage
-  • Adaptation                       • Hazard Elimination                   • Compliance
-  • Sustainability                   • Systemic Continuity                  • Influence
-  • Continuity                       • Successor Emergence                  • Control
-  • Endurance                        • Regenerative Growth                  • Resource Gain
-                                     • Macro-Preservation                   • Dependency
-           │                                    │                                    │
-      LEFT BRANCH                        CENTER BRANCH                         RIGHT BRANCH
-Preservation-Oriented SI           Transformation-Oriented SI             Exploitation-Oriented SI
-• Drift Reduction                  • Controlled Deconstruction            • Drift Exploitation
-• Reinforcement                    • Strategic Removal                    • Vulnerability Use
-• Stabilization                    • Component Replacement                • Structural Consumption
-• Adaptation                       • Architectural Refactoring            • Predatory Extraction
-• Sustainability                   • Regenerative Reset                   • Advantage Acquisition
-           │                                    │                                    │
-           └────────────────────────────────────┼────────────────────────────────────┘
-                                                │
-                                 THE FORK (Pathway Divergence)
-                                STRUCTURAL INTELLIGENCE PARADOX
-                  Calibrated coherence increases capability to preserve, transform,
-                  or exploit—but does not set intent. The objective chooses the path.
-                                                │
-                                ┌───────────────┴───────────────┐
-                                │   COHERENCE CALIBRATION       │
-                                │   Alignment + Flexibility     │
-                                │      ──► Resilience           │
-                                └───────────────┬───────────────┘
-                                                │
-                                ┌───────────────┴───────────────┐
-                                │   TRUNK OUTPUT (END RESULT)   │
-                                │     STRUCTURAL COHERENCE      │
-                                └───────────────┬───────────────┘
-                                                │
-                                   TRUNK (Core Capacity)
-                               STRUCTURAL INTELLIGENCE (SI)
-                   Resolves Incoherence • Detects Patterns • Relationships
-                     Weaknesses • Drift • Stability • Structural Behavior
-                                                │
-                                ┌───────────────┴───────────────┐
-                                │     STRUCTURAL INCOHERENCE    │
-                                │     (Drift Accumulation)      │
-                                └───────────────┬───────────────┘
-                                                │
-                                CORE RINGS (Historical Record)
-                                Ring 1 : Original Structure
-                                Ring 2 : Environmental Pressure
-                                Ring 3 : Drift
-                                Ring 4 : Adaptation
-                                Ring 5 : Stabilization
-                                Ring 6 : Continued Growth
-                                                │
-                                  ROOT SYSTEM (Foundation)
-                             SUPREME SUPER INTELLIGENCE (SSI)
-                                                │
-                                     ├─ Structure
-                                     ├─ Order
-                                     ├─ Pattern
-                                     ├─ Relationship
-                                     ├─ Hierarchy
-                                     └─ Natural Law
-                                                │
-        ┌───────────────────────────────────────┴───────────────────────────────────────┐
-        │ (Transformation Seeds Re-enter the Root System)                               │
-        ▼                                                                               │
-  NEW STRUCTURES EMERGE ──► ENVIRONMENTAL PRESSURE ──► STRUCTURAL DRIFT ──► ANALYSIS ───┘
-                                  THE STRUCTURAL INTELLIGENCE CYCLE
+```text
+CANOPY: SURVIVAL & EVOLUTION
+  │
+  ├── LEFT BRANCH: Preservation-Oriented SI
+  │     Mechanics: Drift Reduction • Reinforcement • Stabilization • Adaptation • Sustainability
+  │     Fruit: Stability • Adaptation • Sustainability • Continuity • Endurance
+  │
+  ├── CENTER BRANCH: Transformation-Oriented SI
+  │     Mechanics: Controlled Deconstruction • Strategic Removal • Component Replacement • Architectural Refactoring • Regenerative Reset
+  │     Seeds: Structural Reset • Hazard Elimination • Systemic Continuity • Successor Emergence • Regenerative Growth • Macro-Preservation
+  │
+  └── RIGHT BRANCH: Exploitation-Oriented SI
+        Mechanics: Drift Exploitation • Vulnerability Use • Structural Consumption • Predatory Extraction • Advantage Acquisition
+        Fruit: Strategic Advantage • Compliance • Influence • Control • Resource Gain • Dependency
+  │
+THE FORK (Pathway Divergence / Structural Intelligence Paradox)
+  │   Calibrated coherence increases capability to preserve, transform,
+  │   or exploit—but does not set intent. The objective chooses the path.
+  │
+COHERENCE CALIBRATION
+  │   Alignment + Flexibility ──► Resilience
+  │
+TRUNK OUTPUT (END RESULT)
+  │   STRUCTURAL COHERENCE
+  │
+TRUNK (Core Capacity)
+  │   STRUCTURAL INTELLIGENCE (SI)
+  │   Resolves Incoherence • Detects Patterns • Relationships • Weaknesses • Drift • Stability • Structural Behavior
+  │
+STRUCTURAL INCOHERENCE (Drift Accumulation)
+  │
+CORE RINGS (Historical Record)
+  │   Ring 1: Original Structure
+  │   Ring 2: Environmental Pressure
+  │   Ring 3: Drift
+  │   Ring 4: Adaptation
+  │   Ring 5: Stabilization
+  │   Ring 6: Continued Growth
+  │
+ROOT SYSTEM (Foundation)
+  │   SUPREME SUPER INTELLIGENCE (SSI)
+  │   ├── Structure
+  │   ├── Order
+  │   ├── Pattern
+  │   ├── Relationship
+  │   ├── Hierarchy
+  │   └── Natural Law
+  │
+CYCLE LOOP (Transformation Seeds Re-enter the Root System)
+  └── New Structures Emerge ──► Environmental Pressure ──► Structural Drift ──► Analysis
+```
 
 ## How to Read the Tree
 
@@ -257,4 +232,3 @@ The SSI Tree of Origin explains the origin of structure and defines the boundari
 - **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
 - **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
 - **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
-
