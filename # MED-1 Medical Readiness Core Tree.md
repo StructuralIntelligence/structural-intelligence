@@ -1,3 +1,4 @@
+<img width="1536" height="1024" alt="Maritime book 9 (14)" src="https://github.com/user-attachments/assets/dc8a3bec-e68f-466d-925b-c8822bacaba5" />
 # MED-1 Medical Readiness Core Tree
 ## Structural Intelligence Forest
 ### Book 9 – Medical Response, First Aid & Onboard Health Safety Manual
