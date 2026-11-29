@@ -1,3 +1,5 @@
+<img width="1248" height="832" alt="OIG1 Bm N_ybbp3vvxdnOX" src="https://github.com/user-attachments/assets/a6be3042-bcb8-48d9-91e7-c8d9549cecee" />
+
 ================================================================================
         STRUCTURAL TREE: MACY'S THANKSGIVING PARADE (SYSTEM ARCHITECTURE)
 ================================================================================
