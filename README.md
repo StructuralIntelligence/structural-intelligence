@@ -57,3 +57,8 @@ Reference diagrams and graphical representations of key trees in this branch.
 - **Start at the Roots:** Begin with [Tree of Origin Structure Intelligence](Tree%20of%20Origin%20Structure%20Intelligence.md) and [Tree of Structural Intelligence](tree-of-structural-intelligence.md) for baseline terminology and architecture.
 - **Explore Coherence & Resilience:** Review [The Tree of Structure Intelligence Version 2.0 Coherence Edition](The%20Tree%20of%20Structure%20Intelligence%20Version%202.0%20Coherence%20Edition.md) and [The Tree of Structural Stability & Endurance](The%20Tree%20of%20Structural%20Stability%20%26%20Endurance.md) for system-level durability.
 - **Inspect Applied Models:** Open the domain trees alongside their corresponding visual diagrams (such as [Sentinel Safety Systems Maritime Tree](sentinel-safety-systems-Maritime-tree.md) and [Maritime-tree.jpg](Maritime-tree.jpg)).
+
+## Foundation Anchor
+- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
+- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
+- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
