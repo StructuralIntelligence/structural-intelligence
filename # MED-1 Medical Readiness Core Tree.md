@@ -191,6 +191,11 @@ The objective is simple:
 
 Stronger Crews. Safer Operations. Brighter Tomorrows.
 
+## Foundation Anchor
+- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
+- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
+- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
+
 © 2026 Structural Intelligence LLC
  Sentinel Safety Systems Division™
  Captain Cannon Signature Series™
