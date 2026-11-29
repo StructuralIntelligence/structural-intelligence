@@ -28,3 +28,4 @@
 The Olympic Games are a recurring international multi-sport event bringing together athletes and nations from around the world across summer and winter editions.
 ```[cite: 10]
 Create GLOBAL-EVENT-000002 Olympic Games
+Move Olympic Games into Sporting Events
