@@ -1,11 +1,9 @@
 <img width="1248" height="832" alt="OIG1 Bm N_ybbp3vvxdnOX" src="https://github.com/user-attachments/assets/a6be3042-bcb8-48d9-91e7-c8d9549cecee" />
 
 
-
-
 ================================================================================
         STRUCTURAL TREE: MACY'S THANKSGIVING PARADE (SYSTEM ARCHITECTURE)
-================================================================================
+
 
   [CORE OPERATING ARCHITECTURE]              [RISK & IMPACT LENSES]
 
@@ -47,6 +45,8 @@
                                                 NEXT CYCLE BASELINE
 
                                                 ================================================================================
+
+      
       EVENT INTELLIGENCE TREE: MACY'S THANKSGIVING PARADE 2026 (100TH)
 ================================================================================
 
