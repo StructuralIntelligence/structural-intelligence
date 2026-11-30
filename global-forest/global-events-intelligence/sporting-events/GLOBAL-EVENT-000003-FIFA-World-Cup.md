@@ -1,32 +1,24 @@
+# Sporting Events
 
-# GLOBAL-EVENT-000003 — FIFA World Cup
+Global sporting competitions, championships, tournaments, races, and recurring athletic events.
 
-## Node Metadata
+## Documented Event Profiles
 
-* **Node ID:** `GLOBAL-EVENT-000003`
-* **Node Name:** FIFA World Cup
-* **Node Type:** Global Event
-* **Primary Parent:** Global Events Intelligence
-* **Geo Anchor:** World
-* **Secondary Links:**
-  * Sports
-  * Culture
-  * Economy
-  * Tourism
-  * Transportation
-  * Media
-  * Education
-* **Time Status:** Recurring
-* **Related Nodes:** `GLOBAL-NODE-000001` (World)
-* **Doctrine Link:** Observation → Structure → Analysis → Doctrine
-* **Source Authority:** FIFA
-* **Revision Date:** 2026-11-29
+| Event ID | Event Type | Primary Visual Tree | How to Read Guide |
+| :--- | :--- | :--- | :--- |
+| `GLOBAL-EVENT-000006` | [FIFA World Cup (2026 Completed Tournament)](./GLOBAL-EVENT-000006-FIFA-World-Cup.md) | [Tree of World Soccer & Global Match Forces](./world-soccer-global-match-forces-tree.png) | [How to Read the 2026 FIFA World Cup Tree](./GLOBAL-EVENT-000006-FIFA-World-Cup-How-To-Read.md) |
 
----
+## Events
 
-## Summary
-
-The FIFA World Cup is a recurring international football tournament bringing together national teams from around the world. The event changes host nations across editions and influences sports, media, tourism, transportation, culture, and economic activity.
-```[cite: 13]
-Move FIFA World Cup into Sporting Events
-Commit changes
+* Olympic Games
+* [FIFA World Cup](./GLOBAL-EVENT-000006-FIFA-World-Cup.md)
+* Super Bowl
+* World Series
+* Masters Tournament
+* Kentucky Derby
+* Le Mans
+* Supercross
+* Daytona 500
+* Wimbledon
+* Tour de France
+* Indianapolis 500
