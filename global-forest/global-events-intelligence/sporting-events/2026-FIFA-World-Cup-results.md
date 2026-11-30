@@ -1,3 +1,6 @@
+<img width="848" height="1264" alt="2026 fifa" src="https://github.com/user-attachments/assets/547d5c25-af40-4af7-9e7d-ad0a49e0a64d" />
+
+
 # Completed 2026 FIFA World Cup Structural Tree
 
 > **Structural Intelligence Forest — Domain Subtree Architecture**  
