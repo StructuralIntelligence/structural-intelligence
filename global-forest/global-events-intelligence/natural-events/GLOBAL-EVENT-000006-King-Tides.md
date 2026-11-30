@@ -1,3 +1,6 @@
+<img width="1248" height="832" alt="king-tides-astronomical-coastal-forces-tree-2026" src="https://github.com/user-attachments/assets/ded781c2-56aa-45de-8326-996456cdbe73" />
+
+
 # GLOBAL-EVENT-000006 — King Tides & How to Read the Structural Tree (2026 Kelvin Wave Edition)
 
 > **Structural Intelligence Forest — Event Node & How-To-Read Guide**  
