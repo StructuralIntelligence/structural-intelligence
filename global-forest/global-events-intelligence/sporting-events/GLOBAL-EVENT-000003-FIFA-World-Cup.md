@@ -21,4 +21,4 @@ Global sporting competitions, championships, tournaments, races, and recurring a
 * Daytona 500
 * Wimbledon
 * Tour de France
-* Indianapolis 500 do we leave this file alone ?
+* Indianapolis 500 
