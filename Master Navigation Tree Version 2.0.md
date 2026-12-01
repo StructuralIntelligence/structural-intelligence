@@ -11,7 +11,7 @@ Every knowledge tree within Structural Intelligence exists somewhere inside this
 
 ## How to Read Me Tree
 
-Humans engage best with readable context first before clicking into destinations. Move through this tree in four practical steps:
+We engage best with readable context first before clicking into destinations. Move through this tree in four practical steps:
 
 * **Step 1 — Orient & Pick Your Entry:** Start with **STRUCTURALINTELLIGENCE.LLC** and **MASTER NAVIGATION** if you are new, or jump straight to **THE FIELD** for doctrine and ontology.
 * **Step 2 — Match Your Goal to a Division or Publication:** Scan **THE DIVISIONS** and **PUBLICATIONS** to find what solves your immediate need—whether books, dictionaries, safety manuals, security frameworks, or long-range planning.
