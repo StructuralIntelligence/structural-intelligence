@@ -2,7 +2,7 @@
 
 
 # Master Navigation Tree
-Version 2.0 — Coherence Edition
+## Version 2.0 — Coherence Edition
 
 Every knowledge tree within Structural Intelligence exists somewhere inside this ecosystem. This tree serves as the master navigation structure connecting the Field, Divisions, Publications, Knowledge Architecture, Global Languages, and Public Access Points into a single navigable forest.
 
@@ -15,11 +15,13 @@ Every knowledge tree within Structural Intelligence exists somewhere inside this
     +-- STRUCTURALINTELLIGENCE.LLC
     |   +-- Master Root: https://structuralintelligence.llc/
     |   +-- English Mirror: https://structuralintelligence.llc/en/
-    |   +-- What Is Structural Intelligence?: .../what-is-structural-intelligence
-    |   +-- Origin: .../origin
-    |   +-- Doctrine: .../structural-intelligence
-    |   +-- Ten Commandments: .../ten-commandments
-    |   +-- Start Here / TOC / Full Inventory: .../start-here | .../toc | .../full-inventory
+    |   +-- What Is SI?: https://structuralintelligence.llc/what-is-structural-intelligence
+    |   +-- Origin: https://structuralintelligence.llc/origin
+    |   +-- Doctrine: https://structuralintelligence.llc/structural-intelligence
+    |   +-- Ten Commandments: https://structuralintelligence.llc/ten-commandments
+    |   +-- Start Here: https://structuralintelligence.llc/start-here
+    |   +-- TOC: https://structuralintelligence.llc/toc
+    |   +-- Full Inventory: https://structuralintelligence.llc/full-inventory
     |
     +-- MASTER NAVIGATION
     |   +-- Start Here: https://structuralintelligence.llc/start-here
@@ -28,31 +30,43 @@ Every knowledge tree within Structural Intelligence exists somewhere inside this
     |   +-- Contact: https://structuralintelligence.llc/contact
     |
     +-- THE FIELD
-    |   +-- Doctrine & Ontology: .../structural-intelligence
-    |   +-- Pre-Origin & Canonical Foundation: .../ten-commandments
-    |   +-- Cross-Domain Architecture (SI = No SI): .../without-si%3Dno-si
-    |   +-- Scope, Origin & Disciplines: .../what-is-structural-intelligence | .../origin | .../zenith-overview
+    |   +-- Doctrine & Ontology: https://structuralintelligence.llc/structural-intelligence
+    |   +-- Ten Commandments: https://structuralintelligence.llc/ten-commandments
+    |   +-- SI = No SI: https://structuralintelligence.llc/without-si%3Dno-si
+    |   +-- What Is SI?: https://structuralintelligence.llc/what-is-structural-intelligence
+    |   +-- Origin: https://structuralintelligence.llc/origin
+    |   +-- Zenith Horizon: https://structuralintelligence.llc/zenith-overview
     |
     +-- THE DIVISIONS
-    |   +-- Atlas Division: .../atlas-overview (+ /atlas-dictionary, /atlas-library, /full-inventory)
-    |   +-- Academy Division: .../academy-overview
-    |   +-- Sentinel Division: .../sentinel-overview (+ /sentinel-menu, /sentinel-toc, /sentinel-manuals)
-    |   +-- Cadence Division: .../cadence-overview
-    |   +-- Rare Air Division: .../rareair-overview
-    |   +-- CrownShield Division: .../crownshield-overview
-    |   +-- Engineering Standards & SI Seal: .../engineering-standards-overview
-    |   +-- Zenith Division: .../zenith-overview
+    |   +-- Atlas: https://structuralintelligence.llc/atlas-overview
+    |   +-- Atlas Dictionary: https://structuralintelligence.llc/atlas-dictionary
+    |   +-- Atlas Library: https://structuralintelligence.llc/atlas-library
+    |   +-- Academy: https://structuralintelligence.llc/academy-overview
+    |   +-- Sentinel: https://structuralintelligence.llc/sentinel-overview
+    |   +-- Sentinel Menu: https://structuralintelligence.llc/sentinel-menu
+    |   +-- Sentinel TOC: https://structuralintelligence.llc/sentinel-toc
+    |   +-- Sentinel Manuals: https://structuralintelligence.llc/sentinel-manuals
+    |   +-- Cadence: https://structuralintelligence.llc/cadence-overview
+    |   +-- Rare Air: https://structuralintelligence.llc/rareair-overview
+    |   +-- CrownShield: https://structuralintelligence.llc/crownshield-overview
+    |   +-- Engineering Standards: https://structuralintelligence.llc/engineering-standards-overview
+    |   +-- Zenith: https://structuralintelligence.llc/zenith-overview
     |
     +-- KNOWLEDGE ARCHITECTURE
-    |   +-- Knowledge Trees & Forests: GitHub Repo & Wiki
-    |   +-- Structural Maps, Ontologies & Doctrine Library: .../toc | .../structural-intelligence | .../atlas-library
+    |   +-- GitHub Repo: https://github.com/StructuralIntelligence/structural-intelligence
+    |   +-- GitHub Wiki: https://github.com/StructuralIntelligence/structural-intelligence/wiki
+    |   +-- TOC: https://structuralintelligence.llc/toc
+    |   +-- Doctrine: https://structuralintelligence.llc/structural-intelligence
+    |   +-- Atlas Library: https://structuralintelligence.llc/atlas-library
     |
     +-- PUBLICATIONS
-    |   +-- Atlas Publishing Division & Library: .../atlas-overview | .../atlas-library
-    |   +-- Atlas Dictionary of Structural Intelligence: .../atlas-dictionary
-    |   +-- Without SI = No SI: .../without-si%3Dno-si
-    |   +-- Sentinel Safety Manuals & Full Inventory: .../sentinel-manuals | .../full-inventory
-    |   +-- Educational Materials (Academy): .../academy-overview
+    |   +-- Atlas Overview: https://structuralintelligence.llc/atlas-overview
+    |   +-- Atlas Library: https://structuralintelligence.llc/atlas-library
+    |   +-- Atlas Dictionary: https://structuralintelligence.llc/atlas-dictionary
+    |   +-- Without SI = No SI: https://structuralintelligence.llc/without-si%3Dno-si
+    |   +-- Sentinel Manuals: https://structuralintelligence.llc/sentinel-manuals
+    |   +-- Full Inventory: https://structuralintelligence.llc/full-inventory
+    |   +-- Academy Overview: https://structuralintelligence.llc/academy-overview
     |
     +-- COMMUNITY
     |   +-- Substack: https://structuralintelligencellc.substack.com
@@ -60,15 +74,42 @@ Every knowledge tree within Structural Intelligence exists somewhere inside this
     |   +-- Contact: https://structuralintelligence.llc/contact
     |
     +-- KNOWLEDGE REPOSITORY
-    |   +-- GitHub Repository: https://github.com/StructuralIntelligence/structural-intelligence
+    |   +-- GitHub Repo: https://github.com/StructuralIntelligence/structural-intelligence
     |   +-- GitHub Wiki: https://github.com/StructuralIntelligence/structural-intelligence/wiki
     |   +-- Engineering Standards: https://structuralintelligence.llc/engineering-standards-overview
     |
     +-- GLOBAL ACCESS (30 Language Paths)
-    |   +-- Root Master (/) + English Mirror (/en/)
-    |   +-- European & Eurasian: /es/ /pt/ /fr/ /de/ /it/ /nl/ /pl/ /uk/ /ru/ /ro/ /cs/ /hu/ /sv/ /tr/
-    |   +-- Middle Eastern & South Asian: /ar/ /he/ /fa/ /ur/ /hi/ /bn/
-    |   +-- East, SE Asian & African: /zh/ /ja/ /ko/ /th/ /vi/ /id/ /ms/ /sw/ /tl/
+    |   +-- Root Master: https://structuralintelligence.llc/
+    |   +-- English Mirror: https://structuralintelligence.llc/en/
+    |   +-- Spanish: https://structuralintelligence.llc/es/
+    |   +-- Portuguese: https://structuralintelligence.llc/pt/
+    |   +-- French: https://structuralintelligence.llc/fr/
+    |   +-- German: https://structuralintelligence.llc/de/
+    |   +-- Italian: https://structuralintelligence.llc/it/
+    |   +-- Dutch: https://structuralintelligence.llc/nl/
+    |   +-- Polish: https://structuralintelligence.llc/pl/
+    |   +-- Ukrainian: https://structuralintelligence.llc/uk/
+    |   +-- Russian: https://structuralintelligence.llc/ru/
+    |   +-- Romanian: https://structuralintelligence.llc/ro/
+    |   +-- Czech: https://structuralintelligence.llc/cs/
+    |   +-- Hungarian: https://structuralintelligence.llc/hu/
+    |   +-- Swedish: https://structuralintelligence.llc/sv/
+    |   +-- Arabic: https://structuralintelligence.llc/ar/
+    |   +-- Hebrew: https://structuralintelligence.llc/he/
+    |   +-- Persian: https://structuralintelligence.llc/fa/
+    |   +-- Urdu: https://structuralintelligence.llc/ur/
+    |   +-- Turkish: https://structuralintelligence.llc/tr/
+    |   +-- Chinese: https://structuralintelligence.llc/zh/
+    |   +-- Japanese: https://structuralintelligence.llc/ja/
+    |   +-- Korean: https://structuralintelligence.llc/ko/
+    |   +-- Thai: https://structuralintelligence.llc/th/
+    |   +-- Vietnamese: https://structuralintelligence.llc/vi/
+    |   +-- Indonesian: https://structuralintelligence.llc/id/
+    |   +-- Malay: https://structuralintelligence.llc/ms/
+    |   +-- Hindi: https://structuralintelligence.llc/hi/
+    |   +-- Bengali: https://structuralintelligence.llc/bn/
+    |   +-- Swahili: https://structuralintelligence.llc/sw/
+    |   +-- Tagalog: https://structuralintelligence.llc/tl/
     |
     +-- ENTRY POINTS
         +-- Website: https://structuralintelligence.llc/
@@ -124,10 +165,9 @@ Purpose: The Detailed Navigation Tree serves as the canonical reference structur
     |   +-- Start Here / Table of Contents / Full Inventory
     |       +-- Purpose: Quick orientation hubs for new visitors, reading paths,
     |       |   and full catalog lookup.
-    |       +-- Destinations:
-    |           - https://structuralintelligence.llc/start-here
-    |           - https://structuralintelligence.llc/toc
-    |           - https://structuralintelligence.llc/full-inventory
+    |       +-- Start Here: https://structuralintelligence.llc/start-here
+    |       +-- Table of Contents: https://structuralintelligence.llc/toc
+    |       +-- Full Inventory: https://structuralintelligence.llc/full-inventory
     |
     +-- MASTER NAVIGATION
     |   |
@@ -174,17 +214,16 @@ Purpose: The Detailed Navigation Tree serves as the canonical reference structur
     |       +-- Purpose: Covers Structural Intelligence scope, Origin governance,
     |       |   and how structural principles extend into identity, behavior,
     |       |   timeline, and future disciplines.
-    |       +-- Destinations:
-    |           - https://structuralintelligence.llc/what-is-structural-intelligence
-    |           - https://structuralintelligence.llc/origin
-    |           - https://structuralintelligence.llc/zenith-overview
+    |       +-- What Is SI?: https://structuralintelligence.llc/what-is-structural-intelligence
+    |       +-- Origin: https://structuralintelligence.llc/origin
+    |       +-- Zenith Horizon: https://structuralintelligence.llc/zenith-overview
     |
     +-- THE DIVISIONS
     |   |
     |   +-- ATLAS DIVISION
     |   |   +-- Purpose: Publishing and documentation engine turning structural
     |   |   |   frameworks into books, dictionaries, manuals, and lasting knowledge.
-    |   |   +-- Destination: https://structuralintelligence.llc/atlas-overview
+    |   |   +-- Atlas Overview: https://structuralintelligence.llc/atlas-overview
     |   |   +-- Atlas Dictionary: https://structuralintelligence.llc/atlas-dictionary
     |   |   +-- Atlas Library: https://structuralintelligence.llc/atlas-library
     |   |   +-- Full Inventory: https://structuralintelligence.llc/full-inventory
@@ -199,7 +238,7 @@ Purpose: The Detailed Navigation Tree serves as the canonical reference structur
     |   |   +-- Purpose: Primary engine for safety manuals, emergency kits,
     |   |   |   readiness doctrine, institutional safety publishing, and
     |   |   |   operational safety systems.
-    |   |   +-- Destination: https://structuralintelligence.llc/sentinel-overview
+    |   |   +-- Sentinel Overview: https://structuralintelligence.llc/sentinel-overview
     |   |   +-- Sentinel Menu: https://structuralintelligence.llc/sentinel-menu
     |   |   +-- Sentinel TOC: https://structuralintelligence.llc/sentinel-toc
     |   |   +-- Sentinel Manuals: https://structuralintelligence.llc/sentinel-manuals
@@ -237,26 +276,23 @@ Purpose: The Detailed Navigation Tree serves as the canonical reference structur
     |   +-- Knowledge Trees & Forests
     |   |   +-- Purpose: Visual and structural maps organizing concepts, divisions,
     |   |   |   and cross-domain relationships across the ecosystem.
-    |   |   +-- Destinations:
-    |   |       - https://github.com/StructuralIntelligence/structural-intelligence
-    |   |       - https://github.com/StructuralIntelligence/structural-intelligence/wiki
+    |   |   +-- GitHub Repo: https://github.com/StructuralIntelligence/structural-intelligence
+    |   |   +-- GitHub Wiki: https://github.com/StructuralIntelligence/structural-intelligence/wiki
     |   |
     |   +-- Structural Maps, Ontologies & Doctrine Library
     |       +-- Purpose: Core reference indexes, doctrinal definitions, and
     |       |   transformational book library.
-    |       +-- Destinations:
-    |           - https://structuralintelligence.llc/toc
-    |           - https://structuralintelligence.llc/structural-intelligence
-    |           - https://structuralintelligence.llc/atlas-library
+    |       +-- Table of Contents: https://structuralintelligence.llc/toc
+    |       +-- Doctrine: https://structuralintelligence.llc/structural-intelligence
+    |       +-- Atlas Library: https://structuralintelligence.llc/atlas-library
     |
     +-- PUBLICATIONS
     |   |
     |   +-- Atlas Publishing Division & Library
     |   |   +-- Purpose: Practical formulas and books built for clarity, routine,
     |   |   |   discipline, wellbeing, and long-term preservation.
-    |   |   +-- Destinations:
-    |   |       - https://structuralintelligence.llc/atlas-overview
-    |   |       - https://structuralintelligence.llc/atlas-library
+    |   |   +-- Atlas Overview: https://structuralintelligence.llc/atlas-overview
+    |   |   +-- Atlas Library: https://structuralintelligence.llc/atlas-library
     |   |
     |   +-- Atlas Dictionary of Structural Intelligence
     |   |   +-- Purpose: Discipline-grade reference work establishing the complete
@@ -272,9 +308,8 @@ Purpose: The Detailed Navigation Tree serves as the canonical reference structur
     |   +-- Sentinel Safety Manuals & Full Inventory
     |   |   +-- Purpose: Repeatable real-world safety manuals in Kindle, paperback,
     |   |   |   and hardcover alongside the full catalog.
-    |   |   +-- Destinations:
-    |   |       - https://structuralintelligence.llc/sentinel-manuals
-    |   |       - https://structuralintelligence.llc/full-inventory
+    |   |   +-- Sentinel Manuals: https://structuralintelligence.llc/sentinel-manuals
+    |   |   +-- Full Inventory: https://structuralintelligence.llc/full-inventory
     |   |
     |   +-- Educational Materials (Academy)
     |       +-- Purpose: Structured learning and development materials designed
@@ -303,9 +338,8 @@ Purpose: The Detailed Navigation Tree serves as the canonical reference structur
     |   +-- GitHub Repository & Wiki
     |   |   +-- Purpose: Open repository and Wiki documenting structural
     |   |   |   intelligence frameworks, trees, and ecosystem architecture.
-    |   |   +-- Destinations:
-    |   |       - https://github.com/StructuralIntelligence/structural-intelligence
-    |   |       - https://github.com/StructuralIntelligence/structural-intelligence/wiki
+    |   |   +-- GitHub Repo: https://github.com/StructuralIntelligence/structural-intelligence
+    |   |   +-- GitHub Wiki: https://github.com/StructuralIntelligence/structural-intelligence/wiki
     |   |
     |   +-- Engineering Standards
     |       +-- Purpose: Public structural standards and SI Seal criteria governing
@@ -321,40 +355,39 @@ Purpose: The Detailed Navigation Tree serves as the canonical reference structur
     |   |   /bn/ /sw/ /tl/
     |   |
     |   +-- Destinations:
-    |       - https://structuralintelligence.llc/
-    |       - https://structuralintelligence.llc/en/
-    |       - https://structuralintelligence.llc/es/
-    |       - https://structuralintelligence.llc/pt/
-    |       - https://structuralintelligence.llc/fr/
-    |       - https://structuralintelligence.llc/de/
-    |       - https://structuralintelligence.llc/it/
-    |       - https://structuralintelligence.llc/nl/
-    |       - https://structuralintelligence.llc/pl/
-    |       - https://structuralintelligence.llc/uk/
-    |       - https://structuralintelligence.llc/ru/
-    |       - https://structuralintelligence.llc/ro/
-    |       - https://structuralintelligence.llc/cs/
-    |       - https://structuralintelligence.llc/hu/
-    |       - https://structuralintelligence.llc/sv/
-    |       - https://structuralintelligence.llc/ar/
-    |       - https://structuralintelligence.llc/he/
-    |       - https://structuralintelligence.llc/fa/
-    |       - https://structuralintelligence.llc/ur/
-    |       - https://structuralintelligence.llc/tr/
-    |       - https://structuralintelligence.llc/zh/
-    |       - https://structuralintelligence.llc/ja/
-    |       - https://structuralintelligence.llc/ko/
-    |       - https://structuralintelligence.llc/th/
-    |       - https://structuralintelligence.llc/vi/
-    |       - https://structuralintelligence.llc/id/
-    |       - https://structuralintelligence.llc/ms/
-    |       - https://structuralintelligence.llc/hi/
-    |       - https://structuralintelligence.llc/bn/
-    |       - https://structuralintelligence.llc/sw/
-    |       - https://structuralintelligence.llc/tl/
+    |       Root Master: https://structuralintelligence.llc/
+    |       English Mirror: https://structuralintelligence.llc/en/
+    |       Spanish: https://structuralintelligence.llc/es/
+    |       Portuguese: https://structuralintelligence.llc/pt/
+    |       French: https://structuralintelligence.llc/fr/
+    |       German: https://structuralintelligence.llc/de/
+    |       Italian: https://structuralintelligence.llc/it/
+    |       Dutch: https://structuralintelligence.llc/nl/
+    |       Polish: https://structuralintelligence.llc/pl/
+    |       Ukrainian: https://structuralintelligence.llc/uk/
+    |       Russian: https://structuralintelligence.llc/ru/
+    |       Romanian: https://structuralintelligence.llc/ro/
+    |       Czech: https://structuralintelligence.llc/cs/
+    |       Hungarian: https://structuralintelligence.llc/hu/
+    |       Swedish: https://structuralintelligence.llc/sv/
+    |       Arabic: https://structuralintelligence.llc/ar/
+    |       Hebrew: https://structuralintelligence.llc/he/
+    |       Persian: https://structuralintelligence.llc/fa/
+    |       Urdu: https://structuralintelligence.llc/ur/
+    |       Turkish: https://structuralintelligence.llc/tr/
+    |       Chinese: https://structuralintelligence.llc/zh/
+    |       Japanese: https://structuralintelligence.llc/ja/
+    |       Korean: https://structuralintelligence.llc/ko/
+    |       Thai: https://structuralintelligence.llc/th/
+    |       Vietnamese: https://structuralintelligence.llc/vi/
+    |       Indonesian: https://structuralintelligence.llc/id/
+    |       Malay: https://structuralintelligence.llc/ms/
+    |       Hindi: https://structuralintelligence.llc/hi/
+    |       Bengali: https://structuralintelligence.llc/bn/
+    |       Swahili: https://structuralintelligence.llc/sw/
+    |       Tagalog: https://structuralintelligence.llc/tl/
     |
     +-- ENTRY POINTS
-        |
         +-- Website: https://structuralintelligence.llc/
         +-- GitHub: https://github.com/StructuralIntelligence/structural-intelligence
         +-- Wiki: https://github.com/StructuralIntelligence/structural-intelligence/wiki
@@ -369,6 +402,6 @@ Purpose: The Detailed Navigation Tree serves as the canonical reference structur
 
 Every knowledge tree within Structural Intelligence exists somewhere inside this ecosystem. This tree serves as the master navigation structure connecting the Field, Divisions, Publications, Knowledge Architecture, Global Languages, and Public Access Points into a single navigable forest.
 
-- **Canonical Authority:** Structural Intelligence LLC (https://structuralintelligence.llc/)
-- **Version:** Version 2.0 — Coherence Edition
-- **Design Principle:** One canonical navigation structure with embedded purpose and destination URLs so meaning and routing survive cross-platform transfer across GitHub, GitHub Wiki, Substack, LinkedIn, Amazon, and the web ecosystem.
+- Canonical Authority: Structural Intelligence LLC (https://structuralintelligence.llc/)
+- Version: Version 2.0 — Coherence Edition
+- Design Principle: One canonical navigation structure with embedded purpose and destination URLs so meaning and routing survive cross-platform transfer across GitHub, GitHub Wiki, Substack, LinkedIn, Amazon, and the web ecosystem.
