@@ -2,11 +2,6 @@
 
 
 # Master Navigation Tree
-## Version 2.0 — Coherence Edition
-
-Every knowledge tree within Structural Intelligence exists somewhere inside this ecosystem. This tree serves as the master navigation structure connecting the Field, Divisions, Publications, Knowledge Architecture, Global Languages, and Public Access Points into a single navigable forest.
-
-# Master Navigation Tree
 
 ## Version 2.0 — Coherence Edition
 
@@ -331,7 +326,8 @@ Purpose: The Detailed Navigation Tree serves as the canonical reference structur
 * **COMMUNITY**
 * **Substack**
 * Purpose: Long-form essays, knowledge trees, forest maps, notes, doctrine updates, and ecosystem dispatches for ongoing readers.
-* Destination: [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* Destination: [https://structuralintelligence.llc/contact](https://structuralintelligence.llc/contact)
+* Substack Feed: [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 
 
 * **LinkedIn**
