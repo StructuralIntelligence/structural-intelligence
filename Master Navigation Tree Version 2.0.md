@@ -9,129 +9,14 @@ Every knowledge tree within Structural Intelligence exists somewhere inside this
 
 ---
 
-## Structural Intelligence Forest — Coherence Map
+## How to Read Me Tree
 
-* **STRUCTURAL INTELLIGENCE ECOSYSTEM (v2.0 Coherence Edition)**
-* **STRUCTURALINTELLIGENCE.LLC**
-* Master Root: [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
-* English Mirror: [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
-* What Is SI?: [https://structuralintelligence.llc/what-is-structural-intelligence](https://structuralintelligence.llc/what-is-structural-intelligence)
-* Origin: [https://structuralintelligence.llc/origin](https://structuralintelligence.llc/origin)
-* Doctrine: [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
-* Ten Commandments: [https://structuralintelligence.llc/ten-commandments](https://structuralintelligence.llc/ten-commandments)
-* Start Here: [https://structuralintelligence.llc/start-here](https://structuralintelligence.llc/start-here)
-* TOC: [https://structuralintelligence.llc/toc](https://structuralintelligence.llc/toc)
-* Full Inventory: [https://structuralintelligence.llc/full-inventory](https://structuralintelligence.llc/full-inventory)
+Humans engage best with readable context first before clicking into destinations. Move through this tree in four practical steps:
 
-
-* **MASTER NAVIGATION**
-* Start Here: [https://structuralintelligence.llc/start-here](https://structuralintelligence.llc/start-here)
-* Table of Contents: [https://structuralintelligence.llc/toc](https://structuralintelligence.llc/toc)
-* Full Inventory: [https://structuralintelligence.llc/full-inventory](https://structuralintelligence.llc/full-inventory)
-* Contact: [https://structuralintelligence.llc/contact](https://structuralintelligence.llc/contact)
-
-
-* **THE FIELD**
-* Doctrine & Ontology: [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
-* Ten Commandments: [https://structuralintelligence.llc/ten-commandments](https://structuralintelligence.llc/ten-commandments)
-* SI = No SI: [https://structuralintelligence.llc/without-si%3Dno-si](https://structuralintelligence.llc/without-si%3Dno-si)
-* What Is SI?: [https://structuralintelligence.llc/what-is-structural-intelligence](https://structuralintelligence.llc/what-is-structural-intelligence)
-* Origin: [https://structuralintelligence.llc/origin](https://structuralintelligence.llc/origin)
-* Zenith Horizon: [https://structuralintelligence.llc/zenith-overview](https://structuralintelligence.llc/zenith-overview)
-
-
-* **THE DIVISIONS**
-* Atlas: [https://structuralintelligence.llc/atlas-overview](https://structuralintelligence.llc/atlas-overview)
-* Atlas Dictionary: [https://structuralintelligence.llc/atlas-dictionary](https://structuralintelligence.llc/atlas-dictionary)
-* Atlas Library: [https://structuralintelligence.llc/atlas-library](https://structuralintelligence.llc/atlas-library)
-* Academy: [https://structuralintelligence.llc/academy-overview](https://structuralintelligence.llc/academy-overview)
-* Sentinel: [https://structuralintelligence.llc/sentinel-overview](https://structuralintelligence.llc/sentinel-overview)
-* Sentinel Menu: [https://structuralintelligence.llc/sentinel-menu](https://structuralintelligence.llc/sentinel-menu)
-* Sentinel TOC: [https://structuralintelligence.llc/sentinel-toc](https://structuralintelligence.llc/sentinel-toc)
-* Sentinel Manuals: [https://structuralintelligence.llc/sentinel-manuals](https://structuralintelligence.llc/sentinel-manuals)
-* Cadence: [https://structuralintelligence.llc/cadence-overview](https://structuralintelligence.llc/cadence-overview)
-* Rare Air: [https://structuralintelligence.llc/rareair-overview](https://structuralintelligence.llc/rareair-overview)
-* CrownShield: [https://structuralintelligence.llc/crownshield-overview](https://structuralintelligence.llc/crownshield-overview)
-* Engineering Standards: [https://structuralintelligence.llc/engineering-standards-overview](https://structuralintelligence.llc/engineering-standards-overview)
-* Zenith: [https://structuralintelligence.llc/zenith-overview](https://structuralintelligence.llc/zenith-overview)
-
-
-* **KNOWLEDGE ARCHITECTURE**
-* GitHub Repo: [https://github.com/StructuralIntelligence/structural-intelligence](https://github.com/StructuralIntelligence/structural-intelligence)
-* GitHub Wiki: [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
-* TOC: [https://structuralintelligence.llc/toc](https://structuralintelligence.llc/toc)
-* Doctrine: [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
-* Atlas Library: [https://structuralintelligence.llc/atlas-library](https://structuralintelligence.llc/atlas-library)
-
-
-* **PUBLICATIONS**
-* Atlas Overview: [https://structuralintelligence.llc/atlas-overview](https://structuralintelligence.llc/atlas-overview)
-* Atlas Library: [https://structuralintelligence.llc/atlas-library](https://structuralintelligence.llc/atlas-library)
-* Atlas Dictionary: [https://structuralintelligence.llc/atlas-dictionary](https://structuralintelligence.llc/atlas-dictionary)
-* Without SI = No SI: [https://structuralintelligence.llc/without-si%3Dno-si](https://structuralintelligence.llc/without-si%3Dno-si)
-* Sentinel Manuals: [https://structuralintelligence.llc/sentinel-manuals](https://structuralintelligence.llc/sentinel-manuals)
-* Full Inventory: [https://structuralintelligence.llc/full-inventory](https://structuralintelligence.llc/full-inventory)
-* Academy Overview: [https://structuralintelligence.llc/academy-overview](https://structuralintelligence.llc/academy-overview)
-
-
-* **COMMUNITY**
-* Substack: [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
-* LinkedIn: [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
-* Contact: [https://structuralintelligence.llc/contact](https://structuralintelligence.llc/contact)
-
-
-* **KNOWLEDGE REPOSITORY**
-* GitHub Repo: [https://github.com/StructuralIntelligence/structural-intelligence](https://github.com/StructuralIntelligence/structural-intelligence)
-* GitHub Wiki: [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
-* Engineering Standards: [https://structuralintelligence.llc/engineering-standards-overview](https://structuralintelligence.llc/engineering-standards-overview)
-
-
-* **GLOBAL ACCESS (30 Language Paths)**
-* Root Master: [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
-* English Mirror: [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
-* Spanish: [https://structuralintelligence.llc/es/](https://structuralintelligence.llc/es/)
-* Portuguese: [https://structuralintelligence.llc/pt/](https://structuralintelligence.llc/pt/)
-* French: [https://structuralintelligence.llc/fr/](https://structuralintelligence.llc/fr/)
-* German: [https://structuralintelligence.llc/de/](https://structuralintelligence.llc/de/)
-* Italian: [https://structuralintelligence.llc/it/](https://structuralintelligence.llc/it/)
-* Dutch: [https://structuralintelligence.llc/nl/](https://structuralintelligence.llc/nl/)
-* Polish: [https://structuralintelligence.llc/pl/](https://structuralintelligence.llc/pl/)
-* Ukrainian: [https://structuralintelligence.llc/uk/](https://structuralintelligence.llc/uk/)
-* Russian: [https://structuralintelligence.llc/ru/](https://structuralintelligence.llc/ru/)
-* Romanian: [https://structuralintelligence.llc/ro/](https://structuralintelligence.llc/ro/)
-* Czech: [https://structuralintelligence.llc/cs/](https://structuralintelligence.llc/cs/)
-* Hungarian: [https://structuralintelligence.llc/hu/](https://structuralintelligence.llc/hu/)
-* Swedish: [https://structuralintelligence.llc/sv/](https://structuralintelligence.llc/sv/)
-* Arabic: [https://structuralintelligence.llc/ar/](https://structuralintelligence.llc/ar/)
-* Hebrew: [https://structuralintelligence.llc/he/](https://structuralintelligence.llc/he/)
-* Persian: [https://structuralintelligence.llc/fa/](https://structuralintelligence.llc/fa/)
-* Urdu: [https://structuralintelligence.llc/ur/](https://structuralintelligence.llc/ur/)
-* Turkish: [https://structuralintelligence.llc/tr/](https://structuralintelligence.llc/tr/)
-* Chinese: [https://structuralintelligence.llc/zh/](https://structuralintelligence.llc/zh/)
-* Japanese: [https://structuralintelligence.llc/ja/](https://structuralintelligence.llc/ja/)
-* Korean: [https://structuralintelligence.llc/ko/](https://structuralintelligence.llc/ko/)
-* Thai: [https://structuralintelligence.llc/th/](https://structuralintelligence.llc/th/)
-* Vietnamese: [https://structuralintelligence.llc/vi/](https://structuralintelligence.llc/vi/)
-* Indonesian: [https://structuralintelligence.llc/id/](https://structuralintelligence.llc/id/)
-* Malay: [https://structuralintelligence.llc/ms/](https://structuralintelligence.llc/ms/)
-* Hindi: [https://structuralintelligence.llc/hi/](https://structuralintelligence.llc/hi/)
-* Bengali: [https://structuralintelligence.llc/bn/](https://structuralintelligence.llc/bn/)
-* Swahili: [https://structuralintelligence.llc/sw/](https://structuralintelligence.llc/sw/)
-* Tagalog: [https://structuralintelligence.llc/tl/](https://structuralintelligence.llc/tl/)
-
-
-* **ENTRY POINTS**
-* Website: [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
-* GitHub: [https://github.com/StructuralIntelligence/structural-intelligence](https://github.com/StructuralIntelligence/structural-intelligence)
-* Wiki: [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
-* Amazon Author Page: [https://www.amazon.com/stores/author/B0GTC2QXC8](https://www.amazon.com/stores/author/B0GTC2QXC8)
-* Substack: [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
-* LinkedIn: [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
-* Contact: [https://structuralintelligence.llc/contact](https://structuralintelligence.llc/contact)
-
-
-
-
+* **Step 1 — Orient & Pick Your Entry:** Start with **STRUCTURALINTELLIGENCE.LLC** and **MASTER NAVIGATION** if you are new, or jump straight to **THE FIELD** for doctrine and ontology.
+* **Step 2 — Match Your Goal to a Division or Publication:** Scan **THE DIVISIONS** and **PUBLICATIONS** to find what solves your immediate need—whether books, dictionaries, safety manuals, security frameworks, or long-range planning.
+* **Step 3 — Trace the Knowledge & Community Layer:** Check **KNOWLEDGE ARCHITECTURE**, **KNOWLEDGE REPOSITORY**, and **COMMUNITY** to see where trees, forests, code/docs, essays, and updates live.
+* **Step 4 — Choose Your Language & Click Through:** Use the **Detailed Navigation Tree** for purpose and links, **Global Access Paths** for your preferred language, and the **Coherence Map** or **Entry Points** for quick link jumping.
 
 ---
 
@@ -326,8 +211,7 @@ Purpose: The Detailed Navigation Tree serves as the canonical reference structur
 * **COMMUNITY**
 * **Substack**
 * Purpose: Long-form essays, knowledge trees, forest maps, notes, doctrine updates, and ecosystem dispatches for ongoing readers.
-* Destination: [https://structuralintelligence.llc/contact](https://structuralintelligence.llc/contact)
-* Substack Feed: [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* Destination: [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 
 
 * **LinkedIn**
@@ -356,9 +240,25 @@ Purpose: The Detailed Navigation Tree serves as the canonical reference structur
 
 
 
-* **GLOBAL ACCESS (30 Language Paths)**
-* Purpose: Multilingual editions and localized entry points across English (root + /en/ mirror) and 29 additional languages: `/es/` `/pt/` `/fr/` `/de/` `/it/` `/nl/` `/pl/` `/uk/` `/ru/` `/ro/` `/cs/` `/hu/` `/sv/` `/ar/` `/he/` `/fa/` `/ur/` `/tr/` `/zh/` `/ja/` `/ko/` `/th/` `/vi/` `/id/` `/ms/` `/hi/` `/bn/` `/sw/` `/tl/`
-* Destinations:
+* **ENTRY POINTS**
+* Website: [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
+* GitHub: [https://github.com/StructuralIntelligence/structural-intelligence](https://github.com/StructuralIntelligence/structural-intelligence)
+* Wiki: [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* Amazon Author Page: [https://www.amazon.com/stores/author/B0GTC2QXC8](https://www.amazon.com/stores/author/B0GTC2QXC8)
+* Substack: [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* LinkedIn: [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+* Contact: [https://structuralintelligence.llc/contact](https://structuralintelligence.llc/contact)
+
+
+
+
+
+---
+
+## Global Access Paths
+
+Multilingual editions and localized entry points across English (root + `/en/` mirror) and 29 additional languages:
+
 * Root Master: [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
 * English Mirror: [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
 * Spanish: [https://structuralintelligence.llc/es/](https://structuralintelligence.llc/es/)
@@ -391,7 +291,83 @@ Purpose: The Detailed Navigation Tree serves as the canonical reference structur
 * Swahili: [https://structuralintelligence.llc/sw/](https://structuralintelligence.llc/sw/)
 * Tagalog: [https://structuralintelligence.llc/tl/](https://structuralintelligence.llc/tl/)
 
+---
 
+## Structural Intelligence Forest — Coherence Map
+
+* **STRUCTURAL INTELLIGENCE ECOSYSTEM (v2.0 Coherence Edition)**
+* **STRUCTURALINTELLIGENCE.LLC**
+* Master Root: [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
+* English Mirror: [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+* What Is SI?: [https://structuralintelligence.llc/what-is-structural-intelligence](https://structuralintelligence.llc/what-is-structural-intelligence)
+* Origin: [https://structuralintelligence.llc/origin](https://structuralintelligence.llc/origin)
+* Doctrine: [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* Ten Commandments: [https://structuralintelligence.llc/ten-commandments](https://structuralintelligence.llc/ten-commandments)
+* Start Here: [https://structuralintelligence.llc/start-here](https://structuralintelligence.llc/start-here)
+* TOC: [https://structuralintelligence.llc/toc](https://structuralintelligence.llc/toc)
+* Full Inventory: [https://structuralintelligence.llc/full-inventory](https://structuralintelligence.llc/full-inventory)
+
+
+* **MASTER NAVIGATION**
+* Start Here: [https://structuralintelligence.llc/start-here](https://structuralintelligence.llc/start-here)
+* Table of Contents: [https://structuralintelligence.llc/toc](https://structuralintelligence.llc/toc)
+* Full Inventory: [https://structuralintelligence.llc/full-inventory](https://structuralintelligence.llc/full-inventory)
+* Contact: [https://structuralintelligence.llc/contact](https://structuralintelligence.llc/contact)
+
+
+* **THE FIELD**
+* Doctrine & Ontology: [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* Ten Commandments: [https://structuralintelligence.llc/ten-commandments](https://structuralintelligence.llc/ten-commandments)
+* SI = No SI: [https://structuralintelligence.llc/without-si%3Dno-si](https://structuralintelligence.llc/without-si%3Dno-si)
+* What Is SI?: [https://structuralintelligence.llc/what-is-structural-intelligence](https://structuralintelligence.llc/what-is-structural-intelligence)
+* Origin: [https://structuralintelligence.llc/origin](https://structuralintelligence.llc/origin)
+* Zenith Horizon: [https://structuralintelligence.llc/zenith-overview](https://structuralintelligence.llc/zenith-overview)
+
+
+* **THE DIVISIONS**
+* Atlas: [https://structuralintelligence.llc/atlas-overview](https://structuralintelligence.llc/atlas-overview)
+* Atlas Dictionary: [https://structuralintelligence.llc/atlas-dictionary](https://structuralintelligence.llc/atlas-dictionary)
+* Atlas Library: [https://structuralintelligence.llc/atlas-library](https://structuralintelligence.llc/atlas-library)
+* Academy: [https://structuralintelligence.llc/academy-overview](https://structuralintelligence.llc/academy-overview)
+* Sentinel: [https://structuralintelligence.llc/sentinel-overview](https://structuralintelligence.llc/sentinel-overview)
+* Sentinel Menu: [https://structuralintelligence.llc/sentinel-menu](https://structuralintelligence.llc/sentinel-menu)
+* Sentinel TOC: [https://structuralintelligence.llc/sentinel-toc](https://structuralintelligence.llc/sentinel-toc)
+* Sentinel Manuals: [https://structuralintelligence.llc/sentinel-manuals](https://structuralintelligence.llc/sentinel-manuals)
+* Cadence: [https://structuralintelligence.llc/cadence-overview](https://structuralintelligence.llc/cadence-overview)
+* Rare Air: [https://structuralintelligence.llc/rareair-overview](https://structuralintelligence.llc/rareair-overview)
+* CrownShield: [https://structuralintelligence.llc/crownshield-overview](https://structuralintelligence.llc/crownshield-overview)
+* Engineering Standards: [https://structuralintelligence.llc/engineering-standards-overview](https://structuralintelligence.llc/engineering-standards-overview)
+* Zenith: [https://structuralintelligence.llc/zenith-overview](https://structuralintelligence.llc/zenith-overview)
+
+
+* **KNOWLEDGE ARCHITECTURE**
+* GitHub Repo: [https://github.com/StructuralIntelligence/structural-intelligence](https://github.com/StructuralIntelligence/structural-intelligence)
+* GitHub Wiki: [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* TOC: [https://structuralintelligence.llc/toc](https://structuralintelligence.llc/toc)
+* Doctrine: [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* Atlas Library: [https://structuralintelligence.llc/atlas-library](https://structuralintelligence.llc/atlas-library)
+
+
+* **PUBLICATIONS**
+* Atlas Overview: [https://structuralintelligence.llc/atlas-overview](https://structuralintelligence.llc/atlas-overview)
+* Atlas Library: [https://structuralintelligence.llc/atlas-library](https://structuralintelligence.llc/atlas-library)
+* Atlas Dictionary: [https://structuralintelligence.llc/atlas-dictionary](https://structuralintelligence.llc/atlas-dictionary)
+* Without SI = No SI: [https://structuralintelligence.llc/without-si%3Dno-si](https://structuralintelligence.llc/without-si%3Dno-si)
+* Sentinel Manuals: [https://structuralintelligence.llc/sentinel-manuals](https://structuralintelligence.llc/sentinel-manuals)
+* Full Inventory: [https://structuralintelligence.llc/full-inventory](https://structuralintelligence.llc/full-inventory)
+* Academy Overview: [https://structuralintelligence.llc/academy-overview](https://structuralintelligence.llc/academy-overview)
+
+
+* **COMMUNITY**
+* Substack: [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* LinkedIn: [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+* Contact: [https://structuralintelligence.llc/contact](https://structuralintelligence.llc/contact)
+
+
+* **KNOWLEDGE REPOSITORY**
+* GitHub Repo: [https://github.com/StructuralIntelligence/structural-intelligence](https://github.com/StructuralIntelligence/structural-intelligence)
+* GitHub Wiki: [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* Engineering Standards: [https://structuralintelligence.llc/engineering-standards-overview](https://structuralintelligence.llc/engineering-standards-overview)
 
 
 * **ENTRY POINTS**
