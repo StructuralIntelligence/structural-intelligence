@@ -134,4 +134,20 @@ The v1.0 tree divides the ecosystem into five columns/pillars:
 ## 4. Quick Reading Checklist for New Visitors
 
 1. Start at **[https://structuralintelligence.llc/](https://structuralintelligence.llc/)** (or **[`/start-here`](https://structuralintelligence.llc/start-here)** / **[`/what-is-structural-intelligence`](https://structuralintelligence.llc/what-is-structural-intelligence)**).
-2. Review the core doctrine files ([`structural-intelligence-doctrine.md`](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/structural-intelligence-doctrine.md), [`structural-intelligence-canon.md`](
+2. Review the core doctrine files ([`structural-intelligence-doctrine.md`](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/structural-intelligence-doctrine.md), [`structural-intelligence-canon.md`](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/structural-intelligence-canon.md), and [`structural-intelligence-universe.md`](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/structural-intelligence-universe.md)) in GitHub.
+3. Open [`Structural-Intelligence-Forest/README.md`](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/Structural-Intelligence-Forest/README.md) to browse available trees and labs.
+4. Dive into the specific tree or division page matching your focus area.
+5. Use the 30-language subdirectories if you want localized navigation paths.
+
+---
+
+## Foundation Anchor & Ecosystem Cross-Links
+
+* **Repository Path:** `Structural-Intelligence-Ecosystem / v1.0-How-To-Read-Me`
+* **Forest Alignment:** `Structural Intelligence Forest — Ecosystem Architecture`
+* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
