@@ -274,11 +274,13 @@ Structural Intelligence is the architecture of everything. It is the universe-sc
 
 Structural Intelligence LLC is the originator, the definitional authority, and the governing entity of the Structural Intelligence field.
 
-### Name Clarifications
+### 
+Structural Intelligence and Artificial Intelligence
+Structural Intelligence recognizes artificial intelligence as a significant modern capability for analysis, pattern recognition, organization, and computation across evolving systems. Within the Structural Intelligence doctrine, artificial intelligence functions as one operational capability within a far broader structural reality rather than the boundary or ultimate objective of the field.
 
-* **Is Structural Intelligence the same as structured intelligence?** No. Structural Intelligence is the official doctrine and entity of Structural Intelligence LLC. "Structured intelligence" is only a generic English phrase and is not related to Structural Intelligence LLC.
-* **Is Structural Intelligence the same as Structural AI?** No. Structural Intelligence is the official doctrine and governing entity of Structural Intelligence LLC. "Structural AI" refers to engineering-focused artificial intelligence tools used in structural design and production, and is not related to the Structural Intelligence doctrine, definition, or entity.
+Structural Intelligence addresses structure across every domain and scale, including physical, digital, human, organizational, environmental, unseen, and future domains yet to emerge. While artificial intelligence can assist and accelerate structural analysis and organization, structural understanding, structural reasoning, governance, and continuity across an effectively unlimited scope remain foundational.
 
+From this perspective, artificial intelligence is one present-day instrument within an ongoing continuum of structural development, while evolving forms of intelligence and structural evolution extend beyond any fixed technological horizon. Structural Intelligence encompasses both present analytical capabilities and the broader doctrinal framework through which structure, intelligence, governance, and continuity are understood, preserved, and advanced across time.
 ---
 
 ## XI. The Einstein Precursor Principle
