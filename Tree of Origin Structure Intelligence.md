@@ -6,31 +6,61 @@
 
 > **Origin Doctrine Principle:** Structures exist across scale whether or not they are observed. **Structural Horizon** marks the boundary of visibility, **Structural Blindness** lies outside it, and **Observation** opens the gateway into structural analysis.
 
-    OBSERVATION (Entry Into Tree #2)
-         ^
-         |
-    HORIZON: Observable <---> Unobservable
-    <--- STRUCTURAL BLINDNESS (Unseen beyond Horizon) --->
-         |
-         v
-    STRUCTURAL FORMATIONS (Pattern * Relationship * Hierarchy)
-         ^
-         |
-    ========================================================== SCALE INVARIANCE
-         ^
-         |
-    STRUCTURE
-         ^
-         |
-    NATURAL LAW
-         ^
-         |
-    EXISTENCE
-         ^
-         |
-    SUPREME SUPER INTELLIGENCE (SSI) (Origin * Root Foundation)
-    <--- ORIGIN ---> VISIBILITY ---> OBSERVATION
+   Got it—looking closely at your poster (`714057784-17bdc560-de35-4a25-8364-f57e49a4f12f.png`), the diagram flows **top-down from the cosmic origin down into the roots and observation gateway**, with **Origin Foundation** at the base of the trunk, **Micro / Meso / Macro Scales** inside the canopy dome, **Structural Blindness** flanking the horizon on both sides, and **OBSERVATION (ENTRY INTO TREE #2)** down in the roots leading to **TREE #2: THE TREE OF STRUCTURAL INTELLIGENCE**.
 
+Here is an ASCII diagram that matches the actual layout and flow of your poster:
+
+```text
+                    SUPREME SUPER INTELLIGENCE (SSI)
+                             THE ORIGIN
+         Origin of Existence * Time * Matter * Natural Law
+               Order * Pattern * Relationship * Hierarchy
+                                  |
+    [STRUCTURAL BLINDNESS]   THE STRUCTURAL   [STRUCTURAL BLINDNESS]
+     * Unseen Structure         HORIZON        * Unseen Structures
+     * Hidden Relationships   (Observable      * Hidden Relationships
+     * Unknown Drift             Boundary)       * Unknown Drift
+     * Future States                             * Future States
+                                  |
+                      +-----------------------+
+                      |      MACRO SCALE      |
+                      | Galaxies * Civilizations|
+                      +-----------------------+
+                      |      MESO SCALE       |
+                      | Societies * Cities *    |
+                      | Buildings * Living Sys. |
+                      +-----------------------+
+                      |      MICRO SCALE      |
+                      | Cells * Molecules *     |
+                      | Materials * Shoelaces |
+                      +-----------------------+
+                                  |
+         <--- SCALE INVARIANCE (Same mechanics across scales) --->
+                                  |
+                      STRUCTURAL FORMATIONS
+                  Pattern * Relationship * Hierarchy
+                                  |
+                              STRUCTURE
+                                  |
+                            NATURAL LAW
+                                  |
+                              EXISTENCE
+                                  |
+                          ORIGIN FOUNDATION
+            Existence * Natural Law * Structure * Pattern *
+                      Relationship * Hierarchy
+                                  |
+                                  v
+                     OBSERVATION (ENTRY INTO TREE #2)
+                                  |
+                                  v
+                     TREE #2: THE TREE OF STRUCTURAL
+                              INTELLIGENCE
+               Understanding * Action * Outcome * Continuation
+
+```
+
+How does that look against the poster? If you want any specific label, scale layer, or side callout adjusted in the ASCII layout, let me know!
 ---
 
 ## How to Read the Tree of Origin
