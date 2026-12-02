@@ -98,3 +98,9 @@
 * **Root Location Node:** [`Global-Framework/GLOBAL-NODE-000001.md`](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/Global-Framework/GLOBAL-NODE-000001.md) (`World`)
 * **Governing Framework:** [`Global-Framework/GLOBAL-CONSTITUTION.md`](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/Global-Framework/GLOBAL-CONSTITUTION.md) & [`Global-Framework/GLOBAL-TAXONOMY.md`](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/Global-Framework/GLOBAL-TAXONOMY.md)
 * **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
+* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
