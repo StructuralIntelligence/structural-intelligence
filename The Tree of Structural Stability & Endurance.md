@@ -140,6 +140,12 @@ Tree #3 diagnoses where environmental forces and stress accumulate; **Tree #2** 
 - **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
 - **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
 - **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
+* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* **English Mirror (Doctrine):** [https://structuralintelligence.llc/en/structural-intelligence](https://structuralintelligence.llc/en/structural-intelligence)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
 
 ### Locked Tree #3 Handoff Line
 
