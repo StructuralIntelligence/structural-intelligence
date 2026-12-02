@@ -1,7 +1,7 @@
 <img width="848" height="1264" alt="calfornia earth quake treeb" src="https://github.com/user-attachments/assets/74b3b710-d955-4a9d-a7a5-fa5385167a1f" />
 
 
-# How to Read the Tree: California's Fault Zones & Tectonic Forces (2026 USGS Seismic Intelligence Tree)
+## How to Read the Tree: California's Fault Zones & Tectonic Forces (2026 USGS Seismic Intelligence Tree)
 
 > **Structural Intelligence Forest — Domain Subtree Architecture**  
 > **Dataset Scope:** 2026 USGS Significant Events Catalog (n = 134 global | n = 43 United States | n = 15 California)  
@@ -11,66 +11,64 @@
 
 ## 1. AI-Readable ASCII Tree (Pure Box-Drawing / ASCII Hierarchy)
 
-```text
-================================================================================
-TREE #3 SUBTREE: CALIFORNIA FAULT ZONES & TECTONIC FORCES (2026 USGS CATALOG)
-================================================================================
+    ================================================================================
+    TREE #3 SUBTREE: CALIFORNIA FAULT ZONES & TECTONIC FORCES (2026 USGS CATALOG)
+    ================================================================================
 
-ROOT: 2026 USGS Significant Events (Score > 600)
- |
- +-- BRANCH 1: CANOPY — SEISMIC DECISION FORK (OUTCOMES)
- |    |
- |    +-- LEFT CANOPY (ADAPTATION & RESILIENCE)
- |    |    +-- Structural Reinforcement & Retrofitting
- |    |    +-- ShakeAlert Early Warning Integration
- |    |    +-- Emergency Kits & Community Readiness
- |    |
- |    +-- RIGHT CANOPY (FAILURE & SEISMIC HAZARDS)
- |         +-- Ground Shaking & Fault Rupture (Surface / Subsurface)
- |         +-- Liquefaction & Slope Landslides
- |         +-- Tsunami Risks (Coastal / Subduction Margins)
- |
- +-- BRANCH 2: TRUNK — CAUSAL FORCE CHAIN (TOP-TO-BOTTOM PHYSICAL FLOW)
- |    +-- [1] Pacific & North American Plates (Relative Plate Motion)
- |    +-- [2] Tectonic Boundary (Transform, Subduction & Crustal Networks)
- |    +-- [3] Stress Accumulation (Elastic Strain Storage on Locked Segments)
- |    +-- [4] Fault Slip (Rupture Initiation at Focus/Hypocenter Below Epicenter)
- |    +-- [5] Seismic Waves (Body & Surface Wave Propagation / Basin Amplification)
- |
- +-- BRANCH 3: LOWER TRUNK — SEISMIC STRESS DISTRIBUTION
- |    +-- Compression Zones (Inward Pressure: Transverse Ranges / Blind Thrusts)
- |    +-- Tension Zones (Stretching Forces: Eastern CA Shear Zone / Salton Trough)
- |    +-- Shear Zones (Lateral Motion: San Andreas, Hayward, San Jacinto Faults)
- |    +-- Focus (Hypocenter) vs. Epicenter (Depth km vs. Surface Projection)
- |
- +-- BRANCH 4: RIGHT PATHWAY — FAULT TYPES TO RISK AUDIT
- |    +-- San Andreas Fault (Strike-Slip) -> Long-rupture shaking & lifeline risk
- |    +-- Hayward Fault (Active Urban) -> High-density East Bay infrastructure risk
- |    +-- San Jacinto Fault -> High slip-rate Southern California seismicity
- |    +-- Garlock Fault -> Left-lateral strain transfer (Mojave-Sierra boundary)
- |    +-- Cascadia Subduction Zone -> Megathrust & northern coastal tsunami risk
- |    +-- Blind Thrust Faults -> Concealed urban basin rupture (LA / Santa Monica Bay)
- |
- +-- BRANCH 5: LEFT MAP INSET — 2026 CALIFORNIA SEQUENCE CLUSTERS (n = 15)
- |    +-- SoCal Coastal / Offshore (Nov 28-29): M5.0 (12.8km), M4.5 (12.8km), M4.0 (12.3km)
- |    +-- SoCal Inland / Basin (Nov 20): Commerce M3.9 (15.4km)
- |    +-- East Bay / Hayward-Calaveras (Feb 2 & Aug 13): San Ramon M3.8 (9.1km), M4.2 (9.6km); San Leandro M3.8 (5.5km)
- |    +-- Coachella / Imperial (Jan 20-21 & May 10): Indio M4.9 (3.1km), M4.3 (3.7km); Brawley M4.7 (14.5km)
- |    +-- Central & North Coast Ranges (Apr 2, Jun 24, Nov 20): Redwood Valley M5.6 (8.8km), Pinnacles M5.0 (6.4km), Boulder Creek M4.6 (10.4km)
- |    +-- Transverse / Mojave Transition (Jul 12-13): Frazier Park M4.1 (13.1km), Johannesburg M4.3 (7.5km)
- |
- +-- BRANCH 6: 2026 SIGNIFICANCE GATE STRATIFICATION (SCORE > 600)
- |    +-- Magnitude-Driven (M > 6.245): 64 Global | 3 US (AK) | 0 CA
- |    +-- Impact/Felt-Driven (DYFI / PAGER): 68 Global | 38 US | 15 CA
- |    +-- Unrated / Surface (0.0 km): 2 Global | 2 US | 0 CA
- |
- +-- ROOTS: GEOLOGICAL FOUNDATION & RECURSIVE SEISMIC CYCLE
-      +-- Foundation Pillars: Plate Tectonics | Fault ID | Seismology | Hazard Mapping | Retrofitting
-      +-- Root Fault Anchors: San Andreas Fault | Hayward Fault | Garlock Fault
-      +-- Recursive Loop:
-           Plate Movement -> Friction & Locked Faults -> Stress Buildup
-           -> Sudden Slip -> Energy Release -> Aftershocks -> Post-Event Adaptation & Recovery
-```
+    ROOT: 2026 USGS Significant Events (Score > 600)
+     |
+     +-- BRANCH 1: CANOPY — SEISMIC DECISION FORK (OUTCOMES)
+     |    |
+     |    +-- LEFT CANOPY (ADAPTATION & RESILIENCE)
+     |    |    +-- Structural Reinforcement & Retrofitting
+     |    |    +-- ShakeAlert Early Warning Integration
+     |    |    +-- Emergency Kits & Community Readiness
+     |    |
+     |    +-- RIGHT CANOPY (FAILURE & SEISMIC HAZARDS)
+     |         +-- Ground Shaking & Fault Rupture (Surface / Subsurface)
+     |         +-- Liquefaction & Slope Landslides
+     |         +-- Tsunami Risks (Coastal / Subduction Margins)
+     |
+     +-- BRANCH 2: TRUNK — CAUSAL FORCE CHAIN (TOP-TO-BOTTOM PHYSICAL FLOW)
+     |    +-- [1] Pacific & North American Plates (Relative Plate Motion)
+     |    +-- [2] Tectonic Boundary (Transform, Subduction & Crustal Networks)
+     |    +-- [3] Stress Accumulation (Elastic Strain Storage on Locked Segments)
+     |    +-- [4] Fault Slip (Rupture Initiation at Focus/Hypocenter Below Epicenter)
+     |    +-- [5] Seismic Waves (Body & Surface Wave Propagation / Basin Amplification)
+     |
+     +-- BRANCH 3: LOWER TRUNK — SEISMIC STRESS DISTRIBUTION
+     |    +-- Compression Zones (Inward Pressure: Transverse Ranges / Blind Thrusts)
+     |    +-- Tension Zones (Stretching Forces: Eastern CA Shear Zone / Salton Trough)
+     |    +-- Shear Zones (Lateral Motion: San Andreas, Hayward, San Jacinto Faults)
+     |    +-- Focus (Hypocenter) vs. Epicenter (Depth km vs. Surface Projection)
+     |
+     +-- BRANCH 4: RIGHT PATHWAY — FAULT TYPES TO RISK AUDIT
+     |    +-- San Andreas Fault (Strike-Slip) -> Long-rupture shaking & lifeline risk
+     |    +-- Hayward Fault (Active Urban) -> High-density East Bay infrastructure risk
+     |    +-- San Jacinto Fault -> High slip-rate Southern California seismicity
+     |    +-- Garlock Fault -> Left-lateral strain transfer (Mojave-Sierra boundary)
+     |    +-- Cascadia Subduction Zone -> Megathrust & northern coastal tsunami risk
+     |    +-- Blind Thrust Faults -> Concealed urban basin rupture (LA / Santa Monica Bay)
+     |
+     +-- BRANCH 5: LEFT MAP INSET — 2026 CALIFORNIA SEQUENCE CLUSTERS (n = 15)
+     |    +-- SoCal Coastal / Offshore (Nov 28-29): M5.0 (12.8km), M4.5 (12.8km), M4.0 (12.3km)
+     |    +-- SoCal Inland / Basin (Nov 20): Commerce M3.9 (15.4km)
+     |    +-- East Bay / Hayward-Calaveras (Feb 2 & Aug 13): San Ramon M3.8 (9.1km), M4.2 (9.6km); San Leandro M3.8 (5.5km)
+     |    +-- Coachella / Imperial (Jan 20-21 & May 10): Indio M4.9 (3.1km), M4.3 (3.7km); Brawley M4.7 (14.5km)
+     |    +-- Central & North Coast Ranges (Apr 2, Jun 24, Nov 20): Redwood Valley M5.6 (8.8km), Pinnacles M5.0 (6.4km), Boulder Creek M4.6 (10.4km)
+     |    +-- Transverse / Mojave Transition (Jul 12-13): Frazier Park M4.1 (13.1km), Johannesburg M4.3 (7.5km)
+     |
+     +-- BRANCH 6: 2026 SIGNIFICANCE GATE STRATIFICATION (SCORE > 600)
+     |    +-- Magnitude-Driven (M > 6.245): 64 Global | 3 US (AK) | 0 CA
+     |    +-- Impact/Felt-Driven (DYFI / PAGER): 68 Global | 38 US | 15 CA
+     |    +-- Unrated / Surface (0.0 km): 2 Global | 2 US | 0 CA
+     |
+     +-- ROOTS: GEOLOGICAL FOUNDATION & RECURSIVE SEISMIC CYCLE
+          +-- Foundation Pillars: Plate Tectonics | Fault ID | Seismology | Hazard Mapping | Retrofitting
+          +-- Root Fault Anchors: San Andreas Fault | Hayward Fault | Garlock Fault
+          +-- Recursive Loop:
+               Plate Movement -> Friction & Locked Faults -> Stress Buildup
+               -> Sudden Slip -> Energy Release -> Aftershocks -> Post-Event Adaptation & Recovery
 
 ---
 
@@ -100,9 +98,7 @@ Read from the bottom upward to see why events occur before looking at individual
 2. Primary Root Tendrils: Anchor the model in major structural fault corridors (San Andreas Fault, Hayward Fault, Garlock Fault) that govern strain across California.
 3. The Recursive Seismic Cycle (Bottom Loop): Shows that earthquakes are not isolated one-off anomalies—they are continuous feedback loops:
 
-```text
-Tectonic Plate Movement -> Friction & Locked Faults -> Stress Buildup -> Sudden Slip (Earthquake) -> Energy Release -> Aftershocks -> Post-Event Adaptation & Recovery
-```
+    Tectonic Plate Movement -> Friction & Locked Faults -> Stress Buildup -> Sudden Slip (Earthquake) -> Energy Release -> Aftershocks -> Post-Event Adaptation & Recovery
 
 ### Step 2: Trace the Causal Force Chain Up the Trunk
 Follow the five stacked plates in the center of the trunk from top to bottom to trace how regional plate motion becomes felt ground shaking:
@@ -140,10 +136,8 @@ At the crown of the trunk, every seismic stress regime branches into two interac
 
 In the 2026 USGS Significant Earthquakes catalog (Jan 2 – Nov 29, 2026), events appear only when significance > 600:
 
-```text
-mag_significance = M * 100 * (M / 6.5)
-significance     = max(mag_significance, pager_significance) + dyfi_significance
-```
+    mag_significance = M * 100 * (M / 6.5)
+    significance     = max(mag_significance, pager_significance) + dyfi_significance
 
 Because mag_significance > 600 requires M > 6.245, the 2026 data splits cleanly into two operational regimes:
 
@@ -186,11 +180,14 @@ When reading any new earthquake event against this tree:
 
 ---
 
-## Foundation Anchor
+## Foundation Anchor & Ecosystem Cross-Links
 
-* Repository Path: global-forest / global-events-intelligence / natural-events
-* Event Identifier: GLOBAL-EVENT-000005-Earthquake
-* Visual Tree Asset: california-earthquake-tree-2026.png
-* Forest Alignment: Structural Intelligence Forest — California Geological & Seismic Subtree (2026)
-* Primary Data Source: U.S. Geological Survey (USGS) Earthquake Hazards Program — Significant Earthquakes (2026)
-* Domain: structuralintelligence.llc
+* **Repository Path:** `global-forest / global-events-intelligence / natural-events`
+* **Event Identifier:** `GLOBAL-EVENT-000005-Earthquake`
+* **Visual Tree Asset:** `california-earthquake-tree-2026.png`
+* **Forest Alignment:** Structural Intelligence Forest — California Geological & Seismic Subtree (2026)
+* **Primary Data Source:** [USGS Earthquake Hazards Program](https://earthquake.usgs.gov/earthquakes/map/)
+* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
