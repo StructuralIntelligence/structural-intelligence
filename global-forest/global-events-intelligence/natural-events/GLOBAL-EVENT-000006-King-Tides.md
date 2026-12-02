@@ -66,4 +66,38 @@ An **equatorial Kelvin wave** is a massive, slow-moving pulse of warm water that
 
 ### 2. Why the 2026 Impact Is Historically Rare (Century-Scale Context)
 * **Record coastal flood days:** According to NOAA tide-gauge data cited during the **November 24–26, 2026** event, **Los Angeles County recorded more coastal flooding days in 2026 than in any year in the previous century of records**, even before winter storms peaked.
-* **Top-5 water levels under clear skies:** On Thanksgiving Day (**November 26, 2026nd support my work.6** and **January 21–22, 2027** statewide (with some Northern California sites starting Dec. 22 or Jan. 20), making those dates ideal anchors for the lower-root recursive cycle.
+* **Top-5 water levels under clear skies:** On Thanksgiving Day (**November 26, 2026**), both **San Diego and Los Angeles** hit their **5th-highest water levels ever recorded** despite clear skies, light winds, and high barometric pressure—conditions that normally *suppress* coastal flooding rather than cause it.
+* **Physical damage already occurring:** High water and long-period swells damaged part of the **Pacifica Pier** in Northern California, closed lanes on **Highway 37 and U.S. 101** in Marin County, flooded San Francisco's **Embarcadero and Crissy Field**, and forced Southern California communities (including **Long Beach/Naples**) to issue flood warnings and cancel waterfront events.
+* **Not over yet:** Because the 2026 super El Niño and its warm coastal water anomaly remain active into winter, the next two king tide windows—**December 23–25, 2026** and **January 21–22, 2027** (with some Northern California sites starting Dec. 22 or Jan. 20)—carry heightened risk, especially if they overlap with Pacific winter storms and storm surge.
+
+---
+
+## 3. How to Read This Tree
+
+### Top-to-Bottom Flow
+* **Root (Three-Force Stack):** Establishes the three independent drivers that stacked in 2026—Sun-Moon-Earth perigean pull, the 2026 Super El Niño coastal Kelvin wave, and a century of baseline sea level rise.
+* **Trunk (Progression & 3-Layer Stack):** Traces how an eastward equatorial Kelvin wave splits north along the California coast, raises sea surface height through thermal expansion (+1.0 to 1.5 ft), and collides with peak perigean tide windows.
+* **Canopy (Outcomes & Response):** Splits into **2026 Century-Scale Hazards & Impacts** on the right (record flood day counts, clear-sky top-5 water levels, and specific infrastructure impacts) and **Coastal Resilience & Preparedness** on the left.
+* **Lower Roots (Recursive Cycle):** Shows how repeating orbital windows (**November 24–26, 2026**, **December 23–25, 2026**, and **January 21–22, 2027**) ride atop multi-month oceanic anomalies, creating a feedback loop for monitoring and winter storm readiness.
+
+### How to Read Left vs. Right
+* **Left Canopy (Green / Resilience):** Focuses on buffers, backflow valves, NOAA tide monitoring, and coastal adaptation before water arrives.
+* **Right Canopy (Red / 2026 Hazards & Impacts):** Captures century-scale flood frequency, sunny-day high-water extremes, pier/highway closures, storm drain backpressure, and waterfront inundation.
+
+### Reading Key Terms Quickly
+* **King Tide:** An exceptionally high astronomical tide driven by Sun-Moon-Earth alignment near lunar perigee.
+* **Equatorial & Coastal Kelvin Wave:** A massive, slow-moving pulse of warm Pacific water generated during a strong El Niño that splits north and south at the Americas, depresses the thermocline, and raises coastal sea surface height through thermal expansion.
+* **Clear-Sky / Sunny-Day Flooding:** Coastal inundation occurring despite clear skies, light winds, and high barometric pressure because the stacked tidal, Kelvin-wave, and sea-level baseline already exceeds seawall, harbor, or storm-drain outfall elevations.
+* **Datum / High-Water Mark:** The vertical reference level used to measure how far above normal high tide the water climbs.
+
+---
+
+## Foundation Anchor & Ecosystem Cross-Links
+
+* **Repository Path:** `global-forest / global-events-intelligence / natural-events`
+* **Event Identifier:** `GLOBAL-EVENT-000006-King-Tides`
+* **Forest Alignment:** `Structural Intelligence Forest — Global Events Intelligence`
+* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
