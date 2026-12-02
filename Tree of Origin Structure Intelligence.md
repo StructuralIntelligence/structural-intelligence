@@ -60,7 +60,6 @@ Here is an ASCII diagram that matches the actual layout and flow of your poster:
 
 ```
 
-How does that look against the poster? If you want any specific label, scale layer, or side callout adjusted in the ASCII layout, let me know!
 ---
 
 ## How to Read the Tree of Origin
