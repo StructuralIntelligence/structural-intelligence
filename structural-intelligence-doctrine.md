@@ -266,8 +266,6 @@ Structural Intelligence is not the narrow, limited, or convenience-based definit
 
 Structural Intelligence is the architecture of everything. It is the universe-scale field that governs every structured domain, every division, every artifact, every protocol, and every AI engine.
 
-> **Note:** Not to be confused with "structured intelligence," a generic English phrase.
-
 * They describe a tool; Structural Intelligence defines the physics behind tools.
 * They describe a category; Structural Intelligence defines the architecture behind categories.
 * They describe an industry; Structural Intelligence defines the structure behind all industries.
