@@ -6,11 +6,8 @@
 
 > **Origin Doctrine Principle:** Structures exist across scale whether or not they are observed. **Structural Horizon** marks the boundary of visibility, **Structural Blindness** lies outside it, and **Observation** opens the gateway into structural analysis.
 
-   Got it—looking closely at your poster (`714057784-17bdc560-de35-4a25-8364-f57e49a4f12f.png`), the diagram flows **top-down from the cosmic origin down into the roots and observation gateway**, with **Origin Foundation** at the base of the trunk, **Micro / Meso / Macro Scales** inside the canopy dome, **Structural Blindness** flanking the horizon on both sides, and **OBSERVATION (ENTRY INTO TREE #2)** down in the roots leading to **TREE #2: THE TREE OF STRUCTURAL INTELLIGENCE**.
-
-Here is an ASCII diagram that matches the actual layout and flow of your poster:
-
-```text
+  
+```
                     SUPREME SUPER INTELLIGENCE (SSI)
                              THE ORIGIN
          Origin of Existence * Time * Matter * Natural Law
