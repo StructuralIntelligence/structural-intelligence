@@ -1,3 +1,6 @@
+<img width="1024" height="1536" alt="structural intelligence ecosysytem tree (15)" src="https://github.com/user-attachments/assets/0037de81-a094-4edd-970b-b53ab7ccb3a1" />
+
+
 # Structural Intelligence Ecosystem Tree v1.0 — How to Read Me
 
 Welcome to **Structural Intelligence Ecosystem Tree v1.0**. This guide explains how to read the ecosystem map, follow its structural progression from root to branches, and navigate between the website, the Structural Intelligence Forest, GitHub, the Wiki, and the 30 localized language mirrors.
