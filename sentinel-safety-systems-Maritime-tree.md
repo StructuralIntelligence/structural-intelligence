@@ -1,4 +1,5 @@
 <img width="1248" height="832" alt="OIG4" src="https://github.com/user-attachments/assets/3ae874dd-46bb-466d-a3f6-acf692ff1b58" />
+
 # Sentinel Safety Systems & Maritime 10-Book Series
 **Division:** [Sentinel Safety Systems](https://structuralintelligence.llc/sentinel-overview) — Structural Intelligence LLC  
 **Series:** Sentinel Safety Manuals Library — Captain Cannon Signature Series  
@@ -40,52 +41,53 @@ Built under **Sentinel Safety Systems** ([Sentinel Overview](https://structurali
 
 A complete, field-ready guide to maritime hazard awareness, operational discipline, and crew protection for tugs, ferries, supply vessels, cargo ships, and industrial marine operations. Across 30 structured chapters—reinforced with checklists, review questions, and quizzes—crews build practical readiness in fire behavior and ignition control, escape routes, night-watch discipline, stability and water ingress, confined spaces and atmospheric hazards, lithium-ion battery controls, weather and sea state, human factors, communication, and decision-making under pressure.
 
+* **Amazon:** [View on Amazon Author Store](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
+
 ### Book 2: Cargo Handling, Lifting Operations & Port-Side Safety Manual II
 > **Cargo movement rewards precision — and punishes hesitation.**
 
 Built on the Sentinel Movement Framework for riggers, crane operators, deck crews, supervisors, and port-side personnel. Covers load-path prediction, crane and lifting-gear safety, tagline control, port-side traffic and situational awareness, vessel motion and dynamic conditions, cognitive load and human factors, line-of-fire avoidance, coordinated lifting communications, and emergency procedures—complete with quizzes and a comprehensive final exam for audit-ready training documentation.
+
+* **Amazon:** [View on Amazon Author Store](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
 
 ### Book 3: Marine Engineering, Machinery Space & Engine Room Safety Manual (Edition III, 2026)
 > **The engine room forgives nothing — every mistake becomes heat, pressure, or fire.**
 
 A vessel-agnostic engineering safety manual engineered for machinery spaces across cargo vessels, tugs, ferries, offshore platforms, research vessels, and harbor craft. Addresses machinery-space entry protocols, rotating-equipment entanglement hazards, fuel-system safety and hot surfaces, electrical fundamentals and LOTO integration, ventilation and atmospheric hazards, emergency engineering coordination, fire readiness, and evacuation procedures for engineers, oilers, electricians, officers, and training programs.
 
+* **Amazon:** [View on Amazon Author Store](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
+
 ### Book 4: Navigation, Bridge Operations & Watchstanding Safety Manual
 > **A vessel’s safety begins on the bridge — clarity prevents collision.**
 
 A practical, structured reference for deck officers, helmsmen, lookouts, pilots, and cadets focused on bridge resource management, watchstanding discipline, and clear bridge-to-deck and pilotage communication. Covers radar, AIS, and navigational equipment fundamentals, situational awareness, COLREGS-aligned maneuvering, restricted-visibility and emergency navigation, lookout scanning and reporting, bridge team roles, and port approach coordination.
+
+* **Amazon:** [View on Amazon Author Store](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
 
 ### Book 5: Firefighting, Damage Control & Emergency Response Safety Manual
 > **The sea is unforgiving — and so is fire aboard a vessel.**
 
 Developed under the Sentinel Emergency Response Framework in the voice of Captain Cannon for vessel crews, emergency teams, and maritime academies. Covers fire behavior and heat transfer, smoke velocity and flashover signs, boundary cooling and compartmentalization, hose and nozzle handling, confined-space suppression, SCBA discipline, shoring and flooding/structural damage control, HazMat reactivity, emergency team leadership, and The Sentinel Decision Cycle — Emergency Edition, backed by quizzes and a 100-question final exam.
 
+* **Amazon:** [View on Amazon Author Store](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
+
 ### Book 6: Personal Safety, Deck Operations & Working Aloft Safety Manual
 > **The deck is unforgiving — every step must be deliberate.**
 
 A daily operational safety guide for deck crews, riggers, supervisors, and operators covering PPE selection, hazard identification, line handling and mooring routines, pinch-point and snap-back zone avoidance, and working aloft with harnesses, fall arrest, ladders, taglines, and tool-drop controls. Includes pre-task briefings, team coordination, human-factor controls, and emergency response for falls, entanglement, and man-overboard events.
+
+* **Amazon:** [View on Amazon Author Store](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
 
 ### Book 7: Environmental Protection, Pollution Prevention & Waste-Management Safety Manual
 > **Environmental protection is not optional — the ocean remembers every mistake.**
 
 A comprehensive MARPOL compliance and maritime environmental operations manual under the Sentinel Environmental Safety Framework. Covers MARPOL Annex I–VI, oil water separators (OWS), ODME, bilge and sewage systems, waste segregation and hazardous-waste documentation, fuel-transfer spill prevention and containment, environmental watchstanding, and human-performance factors—complete with a full curriculum, instructor notes, certification pages, and final exam.
 
+* **Amazon:** [View on Amazon Author Store](https://www.amazon.com/stores/Scott-J-Angell-Sr/author/B0GTC2QXC8)
+
 ### Book 8: Survival Craft, Lifesaving Appliances & Abandon Ship Procedures Safety Manual
 > **When the vessel is lost, structure becomes the only lifeline.**
 
 A vessel-agnostic lifesaving and evacuation manual built around SOLAS standards and Captain Cannon’s lifesaving doctrine. Guides crews, coxswains, muster leaders, and emergency teams through lifeboat and life-raft operations, davit and winch controls, release mechanisms, immersion suits, inspection cycles, muster signals and controlled evacuation, stability/fire/flooding abandonment factors, and post-launch survival, supported by instructor notes, evaluation standards, and certification protocols.
 
-### Book 9: Medical Response, First Aid & Onboard Health Safety Manual
-> **At sea, medical clarity saves lives — hesitation costs minutes you don’t have.**
-
-A practical onboard medical and health-readiness manual tailored to isolated maritime environments with limited equipment and delayed external help. Covers injury assessment, first aid, CPR/AED, burns, fractures, illness recognition, infection control, environmental exposure, medication management, mental-health awareness, chemical/fuel exposure, multi-casualty coordination, extended care, and medevac coordination—complete with quizzes, review questions, SMS documentation guidance, and a 100-question Final Exam.
-
-### Book 10: Security, Anti-Piracy & Maritime Threat Response Safety Manual
-> **Threats at sea demand clarity — confusion invites danger.**
-
-A structured vessel-security and threat-response manual within the Captain Cannon Signature Series for officers, crews, security personnel, and operators operating in high-risk waters. Covers hostile-vessel indicators, skiff pacing, wake signatures, shadowing, radar anomalies, defensive maneuvering, lookout and deck security, access control, communication verification, safe-room activation, coordinated crew response, and instructor certification/audit standards.
-
-## Foundation Anchor
-- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
-- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
-- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
+* **Amazon:** [Book 8 on Amazon (`B0H99XF41K`)](
