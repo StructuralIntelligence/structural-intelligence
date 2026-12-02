@@ -1,184 +1,134 @@
 <img width="1024" height="572" alt="counseler test" src="https://github.com/user-attachments/assets/93f21565-8595-4d89-a26e-acdd888c509f" />
 
 
-Tree Lab #1: Vocational & Workforce Intelligence
-Tree Lab #1 applies the Structural Intelligence methodology to workforce development, career planning, labor market disruption, and resilience. The objective is to determine whether the Structural Intelligence framework can identify recurring patterns of capability development, opportunity alignment, career advancement, and response to labor market shocks.
+# Tree Lab #1: Vocational & Workforce Intelligence
 
-Workforce Doctrine Principle: Long-term workforce stability emerges from the alignment of individual attributes, skills, knowledge, and capabilities with real opportunities. Market disruptions create stress events that force adaptation, re-routing, or decline. Individuals who maximize transferability, reduce bottlenecks, and continually compound value creation are better positioned for resilience and advancement.
+Tree Lab #1 applies the [Structural Intelligence](https://structuralintelligence.llc/structural-intelligence) methodology to workforce development, career planning, labor market disruption, and resilience. The objective is to determine whether the Structural Intelligence framework can identify recurring patterns of capability development, opportunity alignment, career advancement, and response to labor market shocks.
 
+> **Workforce Doctrine Principle:** Long-term workforce stability emerges from the alignment of individual attributes, skills, knowledge, and capabilities with real opportunities. Market disruptions create stress events that force adaptation, re-routing, or decline. Individuals who maximize transferability, reduce bottlenecks, and continually compound value creation are better positioned for resilience and advancement.
 
     TREE LAB #1: VOCATIONAL & WORKFORCE INTELLIGENCE
 
-  [CORE WORKFORCE LOOP]                        [SHOCK & PIVOT BRANCH]
+    [CORE WORKFORCE LOOP]
+      INDIVIDUAL
+        -> ATTRIBUTES (Aptitudes, Interests, Traits)
+        -> SKILLS (-> SKILL GAPS) (Current Abilities)
+        -> KNOWLEDGE (Education & Training)
+        -> CAPABILITIES
+        -> LABOR FORCE STRUCTURES & OPPORTUNITIES
+        -> CAREER PATHWAYS
+        -> EMPLOYMENT
+        -> PERFORMANCE
+        -> ADVANCEMENT
+        -> VALUE CREATION
+        -> NEW OPPORTUNITIES
+        -> RECURSIVE LOOP (Cycle Repeats)
 
-               INDIVIDUAL                           EMPLOYMENT
-                     │                                   │
-                     ▼                                   ▼
-               ATTRIBUTES                      LABOR MARKET SHOCK
-         (Aptitudes, Interests, Traits)       (Automation, Layoffs,
-                     │                       Sector Shift, Downturn)
-                     ▼                                   │
-                 SKILLS ──► SKILL GAPS                  ▼
-             (Current Abilities)                  SHOCK ZONES
-                     │                       • Exposure
-                     ▼                       • Runway
-                KNOWLEDGE                    • Transferability
-           (Education & Training)            • Re-Entry Friction
-                     │                                   │
-                     ▼                                   │
-               CAPABILITIES                            │
-                     │                                   │
-                     ▼                                   │
-     LABOR FORCE STRUCTURES & OPPORTUNITIES              │
-                     │                                   │
-                     ▼                                   │
-             CAREER PATHWAYS ◄───────────────────────────┘
-                     │                         (Re-Routing / Pivot)
-                     ▼
-               EMPLOYMENT
-                     │
-                     ▼
-               PERFORMANCE
-                     │
-                     ▼
-               ADVANCEMENT
-                     │
-                     ▼
-              VALUE CREATION
-                     │
-                     ▼
-            NEW OPPORTUNITIES
-                     │
-                     ▼
-              RECURSIVE LOOP
-             (Cycle Repeats)
-How to Read Tree Lab #1
-👤 Individual
-Definition: The person operating within the labor force, shaped by circumstances, objectives, limitations, resources, and opportunity.
+    [SHOCK & PIVOT BRANCH]
+      EMPLOYMENT -> LABOR MARKET SHOCK (Automation, Layoffs, Sector Shift, Downturn)
+        -> SHOCK ZONES: Exposure | Runway | Transferability | Re-Entry Friction
+        -> Re-Routing / Pivot -> CAREER PATHWAYS
 
-🧠 Attributes
-Definition: Natural aptitudes, interests, temperament, personality characteristics, and tendencies influencing learning and performance.
+---
 
-🛠 Skills
-Definition: Practical abilities a person can currently perform and apply.
+## How to Read Tree Lab #1
 
-⚠ Skill Gaps
-Definition: Missing abilities, competencies, credentials, or experience required for advancement into desired pathways.
+* **Individual:** The person operating within the labor force, shaped by circumstances, objectives, limitations, resources, and opportunity.
+* **Attributes:** Natural aptitudes, interests, temperament, personality characteristics, and tendencies influencing learning and performance.
+* **Skills:** Practical abilities a person can currently perform and apply.
+* **Skill Gaps:** Missing abilities, competencies, credentials, or experience required for advancement into desired pathways.
+* **Knowledge:** Education, training, conceptual understanding, and domain-specific expertise accumulated through learning and experience.
+* **Capabilities:** The combined operational effectiveness produced when attributes, skills, and knowledge become actionable.
+* **Labor Force Structures & Opportunities:** The real-world employment ecosystem where capabilities can be applied through occupations, industries, business models, contracts, or enterprises.
+* **Career Pathways:** Structured trajectories connecting present capability to future opportunity, advancement, specialization, and resilience.
+* **Employment:** Active participation in a workforce structure through work, contracts, business ownership, or organizational roles.
+* **Performance:** The effectiveness and reliability with which value is delivered.
+* **Advancement:** Increased responsibility, compensation, authority, influence, leverage, or opportunity.
+* **Value Creation:** Measurable economic, organizational, operational, or societal contribution generated by an individual.
+* **New Opportunities & Recursive Loop:** Successful value creation generates additional opportunities which become the starting point for the next development cycle.
 
-📚 Knowledge
-Definition: Education, training, conceptual understanding, and domain-specific expertise accumulated through learning and experience.
+---
 
-⚙ Capabilities
-Definition: The combined operational effectiveness produced when attributes, skills, and knowledge become actionable.
+## Labor Market Shock & Shock Zones
 
-🌐 Labor Force Structures & Opportunities
-Definition: The real-world employment ecosystem where capabilities can be applied through occupations, industries, business models, contracts, or enterprises.
-
-🛤 Career Pathways
-Definition: Structured trajectories connecting present capability to future opportunity, advancement, specialization, and resilience.
-
-💼 Employment
-Definition: Active participation in a workforce structure through work, contracts, business ownership, or organizational roles.
-
-📈 Performance
-Definition: The effectiveness and reliability with which value is delivered.
-
-🚀 Advancement
-Definition: Increased responsibility, compensation, authority, influence, leverage, or opportunity.
-
-💎 Value Creation
-Definition: Measurable economic, organizational, operational, or societal contribution generated by an individual.
-
-🔄 New Opportunities & Recursive Loop
-Definition: Successful value creation generates additional opportunities which become the starting point for the next development cycle.
-
-Labor Market Shock & Shock Zones
-Labor Market Shock
-Definition: A disruption that interrupts normal workforce progression and forces reevaluation of career pathways.
-
-Examples:
-
-Automation
-Artificial Intelligence displacement
-Layoffs
-Industry contraction
-Economic downturns
-Regulatory shifts
-Shock Zones
-Exposure
-The degree of vulnerability to disruption.
-
-Runway
-Available time, resources, savings, and support structures available during transition.
-
-Transferability
-The extent to which existing capabilities can be redirected into alternative opportunities.
-
-Re-Entry Friction
-Barriers slowing workforce reintegration.
+### Labor Market Shock
+A disruption that interrupts normal workforce progression and forces reevaluation of career pathways.
 
 Examples include:
+* Automation
+* Artificial Intelligence displacement
+* Layoffs
+* Industry contraction
+* Economic downturns
+* Regulatory shifts
 
-Credential requirements
-Licensing requirements
-Technology shifts
-Hiring freezes
-Geographic constraints
-Experience barriers
-Ripple / Contagion Effects
+### Shock Zones
+* **Exposure:** The degree of vulnerability to disruption.
+* **Runway:** Available time, resources, savings, and support structures available during transition.
+* **Transferability:** The extent to which existing capabilities can be redirected into alternative opportunities.
+* **Re-Entry Friction:** Barriers slowing workforce reintegration, such as:
+  * Credential requirements
+  * Licensing requirements
+  * Technology shifts
+  * Hiring freezes
+  * Geographic constraints
+  * Experience barriers
+
+### Ripple / Contagion Effects
 Secondary impacts extending beyond the individual into organizations, industries, suppliers, or communities.
 
-Diagnostic Zones
-Talent Zones
-Skill Gaps
-Opportunity Zones
-Drift Zones
-Bottleneck Zones
-Growth Zones
+### Diagnostic Zones
+* Talent Zones
+* Skill Gaps
+* Opportunity Zones
+* Drift Zones
+* Bottleneck Zones
+* Growth Zones
+
 These zones identify where alignment exists and where constraints, vulnerability, or leverage may be present.
 
-Practical Application
-Workforce Counselor Example
-Individual → Skills Assessment → Gap Analysis → Career Pathway Mapping → Employment Strategy → Advancement Roadmap
+---
 
-Workforce Development Example
-Industry Demand → Capability Requirements → Training Programs → Workforce Pipeline → Employment Outcomes
+## Practical Application
 
-AI Disruption Example
-Occupation → Exposure Analysis → Transferability Assessment → Re-Skilling Plan → Career Pivot
+* **Workforce Counselor Example:** Individual -> Skills Assessment -> Gap Analysis -> Career Pathway Mapping -> Employment Strategy -> Advancement Roadmap
+* **Workforce Development Example:** Industry Demand -> Capability Requirements -> Training Programs -> Workforce Pipeline -> Employment Outcomes
+* **AI Disruption Example:** Occupation -> Exposure Analysis -> Transferability Assessment -> Re-Skilling Plan -> Career Pivot
 
-Connection to Tree #3
-Tree Lab #1 represents a specialized workforce application of Tree #3.
+---
 
-Environment → Labor Market
-Forces → Economic & Technological Change
-Load → Workforce Demands
-Stress → Skill Mismatch & Employment Pressure
-Stress Distribution → Shock Zones
-Adaptation → Re-Skilling & Career Pivot
-Failure → Long-Term Displacement
-New Conditions → Emerging Opportunities
-🌲 Structural Intelligence Forest Reference
-Tree #1 — SSI Tree of Origin
-Tree #2 — Tree of Structural Intelligence
-Tree #3 — Tree of Structural Stability & Endurance
-Tree Lab #1 — Vocational & Workforce Intelligence
-Trees #4–#13 — Future Specialized Doctrine Trees
+## Connection to Tree #3
+
+Tree Lab #1 represents a specialized workforce application of Tree #3 (explored in the [Structural Intelligence Forest](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/Structural-Intelligence-Forest/README.md) and grounded in [The Architecture of Everything](https://structuralintelligence.llc/structural-intelligence)):
+
+* Environment -> Labor Market
+* Forces -> Economic & Technological Change
+* Load -> Workforce Demands
+* Stress -> Skill Mismatch & Employment Pressure
+* Stress Distribution -> Shock Zones
+* Adaptation -> Re-Skilling & Career Pivot
+* Failure -> Long-Term Displacement
+* New Conditions -> Emerging Opportunities
+
+---
+
+## Structural Intelligence Forest Reference
+
+* **Tree #1 - SSI Tree of Origin** ([Ten Commandments](https://structuralintelligence.llc/ten-commandments) / [Origin](https://structuralintelligence.llc/origin))
+* **Tree #2 - Tree of Structural Intelligence** ([What Is Structural Intelligence?](https://structuralintelligence.llc/what-is-structural-intelligence))
+* **Tree #3 - Tree of Structural Stability & Endurance** ([Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview))
+* **Tree Lab #1 - Vocational & Workforce Intelligence** ([Structural Intelligence LLC](https://structuralintelligence.llc/) * [Full Inventory](https://structuralintelligence.llc/full-inventory) * [GitHub Repository](https://github.com/StructuralIntelligence/structural-intelligence))
+* **Trees #4-#13 - Future Specialized Doctrine Trees** ([GitHub Wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki))
+
+---
 
 ## Foundation Anchor
-- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
-- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
-- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
+* **Root Location Node:** [`Global-Framework/GLOBAL-NODE-000001.md`](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/Global-Framework/GLOBAL-NODE-000001.md) (`World`)
+* **Governing Framework:** [`Global-Framework/GLOBAL-CONSTITUTION.md`](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/Global-Framework/GLOBAL-CONSTITUTION.md) & [`Global-Framework/GLOBAL-TAXONOMY.md`](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/Global-Framework/GLOBAL-TAXONOMY.md)
+* **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
 
-Locked Tree Lab #1 Handoff Line
-- **Tree Lab #1:** Vocational & Workforce Intelligence
- (*Framework Portability Test*)
-| `Individual → Attributes → Skills (Skill Gaps) → Knowledge →
-Capabilities → Labor Force Structures & Opportunities →
-Career Pathways → Employment → Performance → Advancement →
-Value Creation → New Opportunities → Recursive Loop`
-(paired with
-`Labor Market Shock → Shock Zones → Exposure →
-Runway → Transferability → Re-Entry Friction →
-Re-Routing / Pivot → Career Pathways`)
-| `Tree Lab #1 - Labor Market Shock.md`
+### Locked Tree Lab #1 Handoff Line
+* **Tree Lab #1:** Vocational & Workforce Intelligence (*Framework Portability Test*)
+* **Core Loop:** `Individual -> Attributes -> Skills (Skill Gaps) -> Knowledge -> Capabilities -> Labor Force Structures & Opportunities -> Career Pathways -> Employment -> Performance -> Advancement -> Value Creation -> New Opportunities -> Recursive Loop`
+* **Shock & Pivot Loop:** `Labor Market Shock -> Shock Zones -> Exposure -> Runway -> Transferability -> Re-Entry Friction -> Re-Routing / Pivot -> Career Pathways`
+* **Source File:** `Tree Lab #1 - Labor Market Shock.md`
