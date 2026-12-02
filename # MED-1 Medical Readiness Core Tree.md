@@ -5,73 +5,50 @@
 #### Captain Cannon Signature Series | Sentinel Safety Systems Division™
 **AWARENESS TODAY. SAFER TOMORROW.** | **SAME OCEAN. HIGHER STANDARDS.**
 
-![MED-1 Medical Readiness Core Tree](MED-1-Core-Tree.png)
-
 ---
 
 ## Visual Tree Diagram
 
-```text
-====================================================================================================
-                        MEDICAL READINESS (MED-1) CORE TREE
-                     AWARENESS TODAY.  SAFER TOMORROW.
-====================================================================================================
+    ========================================================================
+                       MEDICAL READINESS (MED-1) CORE TREE
+                        AWARENESS TODAY. SAFER TOMORROW.
+    ========================================================================
 
-          [MINDSET]         [ASSESSMENT]       [COMMUNICATION]        [RESPONSE]         [RECOVERY]
-        (Book 9, Ch. 1)   (Book 9, Ch. 2–4)  (Book 9, Ch. 9 & X-Doc) (Book 9, Ch. 5–19) (Book 9, Ch. 20)
-            Green              Blue                Gold                  Red               Purple
-              │                  │                   │                     │                  │
-    ┌─────────┴─────────┬────────┴────────┬──────────┴──────────┬──────────┴────────┬─────────┴────────┐
-    ▼                   ▼                 ▼                     ▼                   ▼                  ▼
-• Medical           • Primary         • Early Reporting     • First Aid         • Documentation
-  Readiness           Assessment      • Symptom Reporting     Fundamentals      • Return-to-Work
-• Check Up From     • The ABCs        • Bridge              • CPR & AED         • Extended Care
-  The Neck Up       • Injury Scan       Communication     • Bleeding Control  • Equipment
-• Worker Truth      • Symptom         • Medevac             • Burns & Scalds      Replenishment
-• Rare Air            Recognition       Coordination      • Fractures &       • Incident Review
-  Awareness         • Shock           • AED Callouts          Sprains           • Lessons Learned
-• Pre-Shift           Recognition     • Crew Role           • Illness Response
-  Assessment        • Medical           Assignment        • Infection Control
-• Personal            Evaluation      • Incident            • HazMat Medical
-  Accountability                      Reporting           Events
-                                    • Patient Handoffs  • Vessel Motion
-                                                            Injuries
-                                                          • Triage &
-                                                            Multi-Casualty
-                                                          • Medevac
-    │                   │                 │                     │                  │
-    ▼                   ▼                 ▼                     ▼                  ▼
-"A PREPARED MIND   "FIND IT EARLY.   "CLEAR COMMUNICATION  "DISCIPLINED        "RECOVER. LEARN.
- PREVENTS           STOP IT           SAVES LIVES."         RESPONSE CHANGES     BE STRONGER."
- EMERGENCIES."      EARLIER."                             OUTCOMES."
-    │                   │                 │                     │                  │
-    └─────────┬─────────┴────────┬────────┴──────────┬──────────┴──────────┬────────┴─────────┘
-              │                  │                   │                     │                  │
-              └──────────────────┴─────────┬─────────┴─────────────────────┴──────────────────┘
-                                           │
-                                           ▼
-                      ┌─────────────────────────────────────────┐
-                      │                 MED-1                   │
-                      │           MEDICAL READINESS             │
-                      │            STRONGER CREWS               │
-                      │           SAFER OPERATIONS              │
-                      │          BRIGHTER TOMORROWS             │
-                      └────────────────────▲────────────────────┘
-                                           │
-                      ┌────────────────────┴────────────────────┐
-                      │          MED-1 ROOT FOUNDATION          │
-                      │   AWARENESS  |  DISCIPLINE  |  KNOWLEDGE │
-                      │   PREPARATION | SAFER PEOPLE | SAFER OPS│
-                      └────────────────────▲────────────────────┘
-                                           │
-      [HIDDEN RISK] ──► [RARE AIR] ──► [OBSERVATION] ───────────────────────┘
+    [ROOT FOUNDATION & BELOW-SURFACE ENTRY]
+     |-- Hidden Risk -> Rare Air -> Observation -> MED-1 Root Foundation
+     |-- Pillars: Awareness | Discipline | Knowledge | Preparation
+     |-- Outcomes: Safer People | Safer Operations | Stronger Crews
+     +-- Core Axiom: "Medical readiness starts long before treatment begins."
 
-      "See the risk. Know the signs. Take action. Protect the crew." — Captain Cannon
-      "Medical readiness starts long before treatment begins." — Captain Cannon
-      What we don't see can still hurt us. Rare Air reveals the hidden risks
-      before they become emergencies.
-====================================================================================================
-```
+    [BRANCH 1: MINDSET (Book 9, Ch. 1) — "A prepared mind prevents emergencies."]
+     |-- Medical Readiness & Check Up From The Neck Up
+     |-- Worker Truth & Rare Air Awareness
+     +-- Pre-Shift Assessment & Personal Accountability
+
+    [BRANCH 2: ASSESSMENT (Book 9, Ch. 2–4) — "Find it early. Stop it earlier."]
+     |-- Primary Assessment & The ABCs
+     |-- Injury Scan & Symptom Recognition
+     +-- Shock Recognition & Medical Evaluation
+
+    [BRANCH 3: COMMUNICATION (Book 9, Ch. 9 & Cross-Doc) — "Clear communication saves lives."]
+     |-- Early Reporting, Symptom Reporting & Bridge Communication
+     |-- Medevac Coordination & AED Callouts
+     +-- Crew Role Assignment, Incident Reporting & Patient Handoffs
+
+    [BRANCH 4: RESPONSE (Book 9, Ch. 5–19) — "Disciplined response changes outcomes."]
+     |-- First Aid Fundamentals, CPR & AED, Bleeding Control
+     |-- Burns & Scalds, Fractures & Sprains, Illness Response
+     |-- Infection Control, HazMat Medical Events, Vessel Motion Injuries
+     +-- Multi-Casualty Triage & Medevac Operations
+
+    [BRANCH 5: RECOVERY (Book 9, Ch. 20) — "Recover. Learn. Be stronger."]
+     |-- Documentation & Return-to-Work
+     |-- Extended Care & Equipment Replenishment
+     +-- Incident Review & Lessons Learned
+
+    [OPERATIONAL SEQUENCE FLOW]
+     Hidden Risk -> Rare Air -> Observation -> Mindset -> Assessment ->
+     Communication -> Response -> Recovery
 
 ---
 
@@ -89,17 +66,15 @@ MED-1 is part of the **Structural Intelligence Forest**, applying Structural Int
 
 The foundation of MED-1 begins below the surface:
 
-```text
-HIDDEN RISK ──► RARE AIR ──► OBSERVATION ──► MED-1 ROOT FOUNDATION ──► MEDICAL READINESS
-```
+    HIDDEN RISK -> RARE AIR -> OBSERVATION -> MED-1 ROOT FOUNDATION -> MEDICAL READINESS
 
 Most medical emergencies begin as:
 
-- Hidden risks
-- Missed observations
-- Ignored symptoms
-- Poor communication
-- Delayed response
+* Hidden risks
+* Missed observations
+* Ignored symptoms
+* Poor communication
+* Delayed response
 
 MED-1 focuses on identifying these conditions before they become emergencies.
 
@@ -110,67 +85,67 @@ MED-1 focuses on identifying these conditions before they become emergencies.
 ### 1. Mindset (Book 9 – Chapter 1)
 Medical readiness begins with awareness.
 
-- Medical Readiness
-- Check Up From The Neck Up
-- Worker Truth
-- Rare Air Awareness
-- Pre-Shift Assessment
-- Personal Accountability
+* Medical Readiness
+* Check Up From The Neck Up
+* Worker Truth
+* Rare Air Awareness
+* Pre-Shift Assessment
+* Personal Accountability
 
 **Guiding Principle:** A prepared mind prevents emergencies.
 
 ### 2. Assessment (Book 9 – Chapters 2–4)
 Assessment provides the foundation for effective action.
 
-- Primary Assessment
-- The ABCs
-- Injury Scan
-- Symptom Recognition
-- Shock Recognition
-- Medical Evaluation
+* Primary Assessment
+* The ABCs
+* Injury Scan
+* Symptom Recognition
+* Shock Recognition
+* Medical Evaluation
 
 **Guiding Principle:** Find it early. Stop it earlier.
 
 ### 3. Communication (Book 9 – Chapter 9 and Cross-Chapter Doctrine)
 Communication connects all stages of medical response.
 
-- Early Reporting
-- Symptom Reporting
-- Bridge Communication
-- Medevac Coordination
-- AED Callouts
-- Crew Role Assignment
-- Incident Reporting
-- Patient Handoffs
+* Early Reporting
+* Symptom Reporting
+* Bridge Communication
+* Medevac Coordination
+* AED Callouts
+* Crew Role Assignment
+* Incident Reporting
+* Patient Handoffs
 
 **Guiding Principle:** Clear communication saves lives.
 
 ### 4. Response (Book 9 – Chapters 5–19)
 Response applies structured medical action.
 
-- First Aid Fundamentals
-- CPR & AED
-- Bleeding Control
-- Burns & Scalds
-- Fractures & Sprains
-- Illness Response
-- Infection Control
-- HazMat Medical Events
-- Vessel Motion Injuries
-- Multi-Casualty Triage
-- Medevac Operations
+* First Aid Fundamentals
+* CPR & AED
+* Bleeding Control
+* Burns & Scalds
+* Fractures & Sprains
+* Illness Response
+* Infection Control
+* HazMat Medical Events
+* Vessel Motion Injuries
+* Multi-Casualty Triage
+* Medevac Operations
 
 **Guiding Principle:** Disciplined response changes outcomes.
 
 ### 5. Recovery (Book 9 – Chapter 20)
 Recovery ensures incidents become lessons rather than repeated failures.
 
-- Documentation
-- Return-to-Work
-- Extended Care
-- Equipment Replenishment
-- Incident Review
-- Lessons Learned
+* Documentation
+* Return-to-Work
+* Extended Care
+* Equipment Replenishment
+* Incident Review
+* Lessons Learned
 
 **Guiding Principle:** Recover. Learn. Be stronger.
 
@@ -179,11 +154,9 @@ Recovery ensures incidents become lessons rather than repeated failures.
 ## Core Principles & Quotes
 
 ### Captain Cannon Doctrine
-"Medical emergencies rarely begin as emergencies. They begin as hidden risks, missed observations, ignored symptoms, and lost communication. Medical readiness starts long before treatment begins."
-— Captain Cannon
+"Medical emergencies rarely begin as emergencies. They begin as hidden risks, missed observations, ignored symptoms, and lost communication. Medical readiness starts long before treatment begins." — Captain Cannon
 
-"See the risk. Know the signs. Take action. Protect the crew."
-— Captain Cannon
+"See the risk. Know the signs. Take action. Protect the crew." — Captain Cannon
 
 ### Rare Air Principle
 "Most medical emergencies start small. The crew that sees the warning sign first usually prevents the emergency that follows."
@@ -197,23 +170,8 @@ What we don't see can still hurt us. Rare Air reveals the hidden risks before th
 
 ## MED-1 Operational Sequence
 
-```text
-Hidden Risk
-      ↓
-Rare Air
-      ↓
-Observation
-      ↓
-Mindset
-      ↓
-Assessment
-      ↓
-Communication
-      ↓
-Response
-      ↓
-Recovery
-```
+    Hidden Risk -> Rare Air -> Observation -> Mindset -> Assessment ->
+    Communication -> Response -> Recovery
 
 ---
 
@@ -227,11 +185,13 @@ The tree demonstrates how hidden medical risks move from unseen conditions into 
 
 ---
 
-© 2026 Structural Intelligence LLC  
-Sentinel Safety Systems Division™  
-Captain Cannon Signature Series™
+## Foundation Anchor & Ecosystem Cross-Links
 
-## Foundation Anchor
-- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
-- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
-- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
+* **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
+* **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
+* **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
+* **Visual Tree Asset:** `MED-1-Core-Tree.png`
+* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
