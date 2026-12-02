@@ -142,7 +142,7 @@ Tree #3 diagnoses where environmental forces and stress accumulate; **Tree #2** 
 - **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
 * **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
 * **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
-* **English Mirror (Doctrine):** [https://structuralintelligence.llc/en/structural-intelligence](https://structuralintelligence.llc/en/structural-intelligence)
+* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
