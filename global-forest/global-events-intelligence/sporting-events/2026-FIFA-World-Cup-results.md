@@ -1,7 +1,7 @@
 <img width="848" height="1264" alt="2026 fifa" src="https://github.com/user-attachments/assets/547d5c25-af40-4af7-9e7d-ad0a49e0a64d" />
 
 
-# Completed 2026 FIFA World Cup Structural Tree
+ # Completed 2026 FIFA World Cup Structural Tree
 
 > **Structural Intelligence Forest — Domain Subtree Architecture**  
 > **Event Identifier:** `GLOBAL-EVENT-000006` (`sporting-events`)  
@@ -65,10 +65,11 @@
      |    |-- Knockout Tightness: Extra-time & late 106' final decider
      |    +-- Attack vs. Defense: Simon (7 clean sheets) vs Mbappe (10g), Messi (8g)
      |
-     +-- [ROOTS: INSTITUTIONAL FOUNDATION & CYCLE RESET]
-          |-- Governance: FIFA & Confederations across CAN, MEX & USA
-          +-- Cycle Loop:
-               2026 Championship Concluded -> Post-Event Review -> 2030 Cycle
+     +-- [ROOTS: INSTITUTIONAL & COMPETITIVE FOUNDATION]
+          |-- Governance: FIFA & Regional Confederations across CAN, MEX & USA
+          +-- Cycle Reset:
+               2026 Championship Concluded -> Post-Tournament Evaluation ->
+               2030 Cycle Ahead
 
 ---
 
@@ -107,13 +108,12 @@ The 2026 FIFA World Cup took place from June 11 to July 19, 2026, across Canada,
 
 ---
 
-## Foundation Anchor
+## Foundation Anchor & Ecosystem Cross-Links
 
 * **Repository Path:** `global-forest / global-events-intelligence / sporting-events`
 * **Event Identifier:** `GLOBAL-EVENT-000006-Sporting-Events`
 * **Forest Alignment:** `Structural Intelligence Forest — Global Events Intelligence`
-* **Domain:** `structuralintelligence.llc`
- |
- +-- ROOTS: INSTITUTIONAL & COMPETITIVE FOUNDATION
-      +-- Governance: FIFA & Regional Confederations across Canada, Mexico & United States
-      +-- Cycle Reset: 2026 Championship Concluded -> Post-Tournament Evaluation -> 2030 Cycle Ahead
+* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
