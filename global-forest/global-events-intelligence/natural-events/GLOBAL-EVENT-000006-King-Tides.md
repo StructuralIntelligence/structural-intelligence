@@ -1,28 +1,69 @@
 <img width="1248" height="832" alt="king-tides-astronomical-coastal-forces-tree-2026" src="https://github.com/user-attachments/assets/ded781c2-56aa-45de-8326-996456cdbe73" />
 
 
-The **GLOBAL-EVENT-000006** document you shared is a complete, well-structured event node and reading guide for the 2026 King Tides and Kelvin wave event—the trailing Foundation Anchor block simply has a truncated duplicate line and a note (`links mising and nor working`) at the bottom. Below is a clean, working set of official reference links to pair with that node, followed by a quick diagnostic of the document and how the stacked 2026 ocean forces line up with NOAA data.
+	
+# GLOBAL-EVENT-000006 — King Tides & How to Read the Structural Tree (2026 Kelvin Wave Edition)
 
-### Working Reference Links for `GLOBAL-EVENT-000006`
-
-Because no live URLs were embedded inside the draft block, here are authoritative public sources you can wire into the **Foundation Anchor** and **Governance & Data** sections:
-
-* **NOAA National Ocean Service — California Water Levels Break Records (Nov 2026):** [https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html](https://oceanservice.noaa.gov/news/nov26/california-record-water-levels.html)
-* **NOAA Fisheries — Kelvin Waves, Explained:** [https://www.fisheries.noaa.gov/feature-story/kelvin-waves-explained](https://www.fisheries.noaa.gov/feature-story/kelvin-waves-explained)
-* **NOAA Fisheries — Ocean Indicators Tracking El Niño Arrival on the West Coast:** [https://www.fisheries.noaa.gov/feature-story/ocean-indicators-were-tracking-el-ninos-arrival-west-coast](https://www.fisheries.noaa.gov/feature-story/ocean-indicators-were-tracking-el-ninos-arrival-west-coast)
-* **California Coastal Commission — California King Tides Project (2026–2027 Windows):** [https://www.coastal.ca.gov/kingtides/](https://www.coastal.ca.gov/kingtides/)
-* **Surfrider Foundation California — King Tides 2026 (El Niño Edition):** [https://california.surfrider.org/blog/king-tides-2026-el-ni%C3%B1o-edition](https://california.surfrider.org/blog/king-tides-2026-el-ni%C3%B1o-edition)
+> **Structural Intelligence Forest — Event Node & How-To-Read Guide**
+> **Domain Path:** `global-forest / global-events-intelligence / natural-events`
+> **Event Identifier:** `GLOBAL-EVENT-000006-King-Tides`
+> **Paired Visual Asset:** `king-tides-astronomical-coastal-forces-tree-2026.png`
 
 ---
 
-### How the 2026 Kelvin Wave & Tide Stack Operates
+## 1. AI-Readable ASCII Structural Tree (80-Column Safe)
 
-NOAA oceanographers note that coastally trapped Kelvin waves travel roughly **6 miles per hour (150 miles per day)**, pushing warm water near the surface, depressing the thermocline, and suppressing cold-water upwelling along the West Coast. Combined with the developing 2026–2027 El Niño and baseline sea level rise, elevated water levels have already stressed coastal infrastructure ahead of the **December 23–25, 2026** and **January 21–22, 2027** king tide windows.
+    [TREE OF KING TIDES & ASTRONOMICAL COASTAL FORCES — 2026 EDITION]
+     |
+     +-- [ROOT: THREE-FORCE STACK (ORBITAL + OCEANIC + BASELINE)]
+     |    |-- Force 1 (Astronomical): Sun-Moon-Earth alignment + lunar perigee
+     |    |-- Force 2 (Kelvin Wave): 2026 Super El Nino warm water (+1-1.5 ft)
+     |    +-- Force 3 (Baseline): ~100 years of long-term sea level rise
+     |
+     +-- [BRANCH 1: LEFT CANOPY - COASTAL RESILIENCE & PREPAREDNESS]
+     |    |-- Shoreline & Buffers: Seawalls, living shorelines, wetlands
+     |    |-- Drainage & Flow: Backflow valves, storm drain clearing
+     |    |-- Early Awareness: NOAA tide gauges, king tide alerts, monitoring
+     |    +-- Community Action: Low-lying access plans & hazard mapping
+     |
+     +-- [BRANCH 2: RIGHT CANOPY - 2026 CENTURY-SCALE HAZARDS & IMPACTS]
+     |    |-- Century Flood Record: LA County highest annual flood days in 100 yrs
+     |    |-- Clear-Sky Extremes: Nov 26 top-5 all-time marks (LA & San Diego)
+     |    |-- Infrastructure & Access: Pacifica Pier; Hwy 37 & US-101 closures
+     |    +-- Waterfronts & Drains: Embarcadero, Crissy Field, Long Beach/Naples
+     |
+     +-- [BRANCH 3: TRUNK - KELVIN WAVE & TIDAL FORCING TO INUNDATION]
+     |    |-- [1] Equatorial Kelvin Wave (Eastward Pacific pulse -> splits N/S)
+     |    |-- [2] Coastal Trapped Surge (Sep 2026 arrival; +5 C / +9 F anomaly)
+     |    |-- [3] Thermal Expansion Bulge (+1.0 to 1.5 ft elevated baseline)
+     |    |-- [4] Perigean King Tide Alignment (Nov 24-26, Dec 23-25, Jan 21-22)
+     |    +-- [5] Sunny-Day Inundation (Flooding despite high barometric pressure)
+     |
+     +-- [BRANCH 4: LOWER TRUNK - COASTAL STRESS DISTRIBUTION]
+     |    |-- 3-Layer Water Stack: Sea level rise + Kelvin bulge + king tide
+     |    |-- Storm Drain Backpressure: Outfalls blocked by elevated ocean
+     |    |-- Wave Run-Up & Basin Pooling: Piers, marshes, low-lying roads
+     |    +-- High-Water Mark / Datum: Reference baseline exceedance
+     |
+     +-- [ROOTS: RECURSIVE TIDAL CYCLE & FOUNDATION]
+          |-- Cycle Flow:
+          |    Kelvin Pulse + Perigee Alignment -> Stacked Surge ->
+          |    Peak King Tide -> Ebb & Drainage -> Winter Storm Watch
+          +-- Governance & Data: NOAA/CO-OPS tide tables & coastal alerts
 
 ---
 
-### Document Audit & Cleanup Notes
+## 2. What Makes the 2026 King Tide Season Stand Out Historically
 
-* **Duplicate & Truncated Anchor:** The bottom of your draft repeats `Repository Path`, `Event Identifier`, and `Forest Alignment` twice and cuts off mid-word at `Intell links mising and nor working`. Removing the duplicate lines and replacing that note with verified URLs fixes the anchor block.
-* **Terminology Consistency:** Section 1 uses `3-Layer Water Stack` (`Sea level rise + Kelvin bulge + king tide`) alongside `THREE-FORCE STACK`, while Section 2 and Section 3 refer to three stacked forces (`orbital + Kelvin wave + ~100-year baseline`). Standardizing that label across the tree and prose prevents confusion when readers cross-check the nodes.
-* **Remaining 2026–2027 Windows:** The California King Tides Project lists **December 23–25, 2026** and **January 21–22, 2027** statewide (with some Northern California sites starting Dec. 22 or Jan. 20), making those dates ideal anchors for the lower-root recursive cycle.
+What makes the **2026 king tide season** stand out historically is that three separate ocean and orbital forces stacked on top of each other at the exact same time—something coastal scientists note has pushed Southern California coastal flooding to levels not seen in the past century of records.
+
+### 1. What the 2026 "Kelvin Wave" Actually Is
+An **equatorial Kelvin wave** is a massive, slow-moving pulse of warm water that travels eastward across the Pacific Ocean along the equator during a strong **El Niño**, then splits north and south when it hits the coast of the Americas.
+
+* **How it works:** Warm water expands (**thermal expansion**) and depresses the ocean's thermocline, creating a broad "bulge" of higher sea surface height that travels up the California coast as a **coastal trapped Kelvin wave**.
+* **What happened in late 2026:** A Kelvin wave from the developing **2026 super El Niño** arrived along the California coast in late September 2026, raising baseline coastal sea levels by roughly **1 to 1.5 feet** (with coastal water temperatures running more than **5°C / 9°F** above average in spots).
+* **Why it matters for king tides:** Normally, king tides only reflect the pull of the Sun and Moon. In November 2026, the astronomical king tide arrived *on top of* that elevated Kelvin-wave water bulge—plus roughly a century of long-term baseline sea level rise.
+
+### 2. Why the 2026 Impact Is Historically Rare (Century-Scale Context)
+* **Record coastal flood days:** According to NOAA tide-gauge data cited during the **November 24–26, 2026** event, **Los Angeles County recorded more coastal flooding days in 2026 than in any year in the previous century of records**, even before winter storms peaked.
+* **Top-5 water levels under clear skies:** On Thanksgiving Day (**November 26, 2026nd support my work.6** and **January 21–22, 2027** statewide (with some Northern California sites starting Dec. 22 or Jan. 20), making those dates ideal anchors for the lower-root recursive cycle.
