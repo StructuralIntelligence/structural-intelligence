@@ -325,3 +325,10 @@ Every knowledge tree within Structural Intelligence exists somewhere inside this
 * **Canonical Authority:** Structural Intelligence LLC (https://structuralintelligence.llc/)
 * **Version:** Version 2.0 — Coherence Edition
 * **Design Principle:** One canonical navigation structure with embedded purpose and destination URLs so meaning and routing survive cross-platform transfer across GitHub, GitHub Wiki, Substack, LinkedIn, Amazon, and the web ecosystem.
+* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+* 
