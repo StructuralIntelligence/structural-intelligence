@@ -91,3 +91,10 @@ A comprehensive MARPOL compliance and maritime environmental operations manual u
 A vessel-agnostic lifesaving and evacuation manual built around SOLAS standards and Captain Cannon’s lifesaving doctrine. Guides crews, coxswains, muster leaders, and emergency teams through lifeboat and life-raft operations, davit and winch controls, release mechanisms, immersion suits, inspection cycles, muster signals and controlled evacuation, stability/fire/flooding abandonment factors, and post-launch survival, supported by instructor notes, evaluation standards, and certification protocols.
 
 * **Amazon:** [Book 8 on Amazon (`B0H99XF41K`)](
+* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+* 
