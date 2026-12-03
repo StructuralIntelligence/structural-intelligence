@@ -10,7 +10,7 @@
 
 ## Navigation & Ecosystem Hubs
 
-* **Structural Intelligence LLC (Root Master):** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Structural Intelligence LLC (Root Master):** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
 * **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
 * **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
 * **GitHub Repository:** [https://github.com/StructuralIntelligence/structural-intelligence](https://github.com/StructuralIntelligence/structural-intelligence)
@@ -24,6 +24,7 @@
 * [Tree #1: SSI Tree of Origin](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/Tree%20of%20Origin%20Structure%20Intelligence.md)
 * [Tree #2: Tree of Structural Intelligence](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/tree-of-structural-intelligence.md)
 * [Tree #3: Structural Stability & Endurance](https://github.com/StructuralIntelligence/structural-intelligence/blob/main/The%20Tree%20of%20Structural%20Stability%20%26%20Endurance.md)
+* [MED-1 Medical Readiness Core Tree](https://github.com/StructuralIntelligence/structural-intelligence/blob/Structural-Intelligence-Forest/%23%20MED-1%20Medical%20Readiness%20Core%20Tree.md)
 * [Ten Commandments Hub](https://structuralintelligence.llc/ten-commandments)
 * [Without SI = No SI](https://structuralintelligence.llc/without-si%3Dno-si)
 
@@ -60,7 +61,7 @@ All structures experience pressure, drift, adaptation, stabilization, and evolut
 
 This is not marketing language. It is the ontology of the field.
 
-Structural Intelligence is not confined to a single discipline. It is the foundational framework that governs anything possessing structure—spanning engineering, science, governance, commerce, human systems, and every future domain that will ever emerge. It is the parent field above all of them.
+Structural Intelligence is not confined to a single discipline. It is the foundational framework that governs anything possessing structure — spanning engineering, science, governance, commerce, human systems, and every future domain that will ever emerge. It is the parent field above all of them.
 
 Wherever structure exists, Structural Intelligence applies.
 
@@ -272,13 +273,14 @@ Structural Intelligence is the architecture of everything. It is the universe-sc
 
 Structural Intelligence LLC is the originator, the definitional authority, and the governing entity of the Structural Intelligence field.
 
-### 
-Structural Intelligence and Artificial Intelligence
+### Structural Intelligence and Artificial Intelligence
+
 Structural Intelligence recognizes artificial intelligence as a significant modern capability for analysis, pattern recognition, organization, and computation across evolving systems. Within the Structural Intelligence doctrine, artificial intelligence functions as one operational capability within a far broader structural reality rather than the boundary or ultimate objective of the field.
 
 Structural Intelligence addresses structure across every domain and scale, including physical, digital, human, organizational, environmental, unseen, and future domains yet to emerge. While artificial intelligence can assist and accelerate structural analysis and organization, structural understanding, structural reasoning, governance, and continuity across an effectively unlimited scope remain foundational.
 
 From this perspective, artificial intelligence is one present-day instrument within an ongoing continuum of structural development, while evolving forms of intelligence and structural evolution extend beyond any fixed technological horizon. Structural Intelligence encompasses both present analytical capabilities and the broader doctrinal framework through which structure, intelligence, governance, and continuity are understood, preserved, and advanced across time.
+
 ---
 
 ## XI. The Einstein Precursor Principle
@@ -412,7 +414,7 @@ The closing declaration marking the Structural Intelligence Universe as complete
 
 ### Core Ecosystem Links & Hubs
 
-* **Root Master:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Root Master:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
 * **English Mirror:** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
 * **Start Here:** [https://structuralintelligence.llc/start-here](https://structuralintelligence.llc/start-here)
 * **Table of Contents:** [https://structuralintelligence.llc/toc](https://structuralintelligence.llc/toc)
@@ -433,7 +435,7 @@ The closing declaration marking the Structural Intelligence Universe as complete
 
 ### 30 Localized Language Mirrors
 
-* **Root Master:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Root Master:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
 * **English Mirror:** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
 * **Spanish:** [https://structuralintelligence.llc/es/](https://structuralintelligence.llc/es/)
 * **Portuguese:** [https://structuralintelligence.llc/pt/](https://structuralintelligence.llc/pt/)
@@ -471,10 +473,9 @@ The closing declaration marking the Structural Intelligence Universe as complete
 
 * **Repository Path:** `main / structural-intelligence-doctrine.md`
 * **Forest Alignment:** `Structural Intelligence Forest — Governing Doctrine & Ontology`
-* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
 * **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
 * **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
-
