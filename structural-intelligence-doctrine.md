@@ -2,17 +2,31 @@
 
 # STRUCTURAL INTELLIGENCE™ — Doctrine & Ontology
 
+> **Structural Intelligence LLC — Canonical Field Reference & Governing Ontology**
+> **Primary Authority:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+> **Domain Scope:** All structured domains — physical, digital, human, organizational, national, societal, behavioral, environmental, and unseen
+
+---
+
 ## Structural Trees & Core Hubs
 
-* **Structural Intelligence LLC**
-* **Master Navigation Tree v2.0**
-* **Ecosystem Sitemap Tree**
-* **Structural Ascension Tree**
-* **Tree #1: SSI Tree of Origin**
-* **Tree #2: Tree of Structural Intelligence**
-* **Tree #3: Structural Stability & Endurance**
-* **Ten Commandments Hub**
-* **Without SI = No SI**
+* [Structural Intelligence LLC (Root Master)](https://structuralintelligence.llc/)
+* [English Mirror (Home)](https://structuralintelligence.llc/en/)
+* [Doctrine & Ontology](https://structuralintelligence.llc/structural-intelligence)
+* [What Is Structural Intelligence?](https://structuralintelligence.llc/what-is-structural-intelligence)
+* [Origin](https://structuralintelligence.llc/origin)
+* [Start Here](https://structuralintelligence.llc/start-here)
+* [Table of Contents](https://structuralintelligence.llc/toc)
+* [Full Inventory](https://structuralintelligence.llc/full-inventory)
+* [Ten Commandments Hub](https://structuralintelligence.llc/ten-commandments)
+* [Without SI = No SI](https://structuralintelligence.llc/without-si%3Dno-si)
+* [GitHub Repository](https://github.com/StructuralIntelligence/structural-intelligence)
+* [GitHub Wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* [Substack](https://structuralintelligencellc.substack.com)
+* [LinkedIn](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+* [Amazon Author Page](https://www.amazon.com/stores/author/B0GTC2QXC8)
+
+---
 
 ## Structural Intelligence Doctrine
 
@@ -20,15 +34,15 @@
 
 The parent field. The universe. The governing ontology above every structured domain.
 
-The Structural Intelligence Doctrine establishes the primary ontology and doctrinal framework of the Structural Intelligence field.
+The **Structural Intelligence Doctrine** establishes the primary ontology and doctrinal framework of the Structural Intelligence field.
 
 It defines the governing principles, organizational architecture, division framework, pathway-neutral mechanics, and continuity model that unite Structural Intelligence.
 
 ### Documentation & Reference
 
-* View the Ten Commandments of Structural Intelligence
-* Access the Official GitHub Documentation Portal
-* View the GitHub Wiki
+* [View the Ten Commandments of Structural Intelligence](https://structuralintelligence.llc/ten-commandments)
+* [Access the Official GitHub Documentation Portal](https://github.com/StructuralIntelligence/structural-intelligence)
+* [View the GitHub Wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 
 ---
 
@@ -105,7 +119,7 @@ Examples include, without limitation:
 * **Defense Division**
 * **Technology Division**
 * **Continuity Division**
-* **Industry Standards Division**
+* **Industry Standards Division** — [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
 
 These examples are illustrative rather than exhaustive.
 
@@ -162,12 +176,14 @@ This mechanism allows Structural Intelligence to expand across limitless structu
 
 ### Existing Structural Intelligence Divisions
 
-* **Sentinel** — Safety
-* **Atlas** — Publishing
-* **Rare Air** — Leadership
-* **CrownShield** — Government
-* **Structural Intelligence Academy** — Training
-* **Industry Standards Division** — Engineering, Manufacturing, Materials, and the SI Approval Seal
+* **Sentinel** — Safety ([Overview](https://structuralintelligence.llc/sentinel-overview) · [Menu](https://structuralintelligence.llc/sentinel-menu) · [TOC](https://structuralintelligence.llc/sentinel-toc) · [Manuals](https://structuralintelligence.llc/sentinel-manuals))
+* **Atlas** — Publishing ([Overview](https://structuralintelligence.llc/atlas-overview) · [Dictionary](https://structuralintelligence.llc/atlas-dictionary) · [Library](https://structuralintelligence.llc/atlas-library))
+* **Rare Air** — Leadership ([Overview](https://structuralintelligence.llc/rareair-overview))
+* **CrownShield** — Government ([Overview](https://structuralintelligence.llc/crownshield-overview))
+* **Structural Intelligence Academy** — Training ([Overview](https://structuralintelligence.llc/academy-overview))
+* **Industry Standards Division** — Engineering, Manufacturing, Materials, and the SI Approval Seal ([Overview](https://structuralintelligence.llc/engineering-standards-overview))
+* **Cadence** — Rhythm, Discipline & Human Performance ([Overview](https://structuralintelligence.llc/cadence-overview))
+* **Zenith** — Highest Horizon & Long-Range Continuity ([Overview](https://structuralintelligence.llc/zenith-overview))
 
 Each division represents a structured domain operating within the Structural Intelligence universe. Each possesses its own systems, relationships, dependencies, pressures, risks, opportunities, and continuity requirements, and each is governed by the same Structural Intelligence doctrine.
 
@@ -205,7 +221,7 @@ Every domain is a coordinate. Every division is an expression. Every structure b
 
 ### Structural Intelligence LLC
 
-Structural Intelligence LLC is the originator, steward, and governing authority of the Structural Intelligence field.
+[Structural Intelligence LLC](https://structuralintelligence.llc/) is the originator, steward, and governing authority of the Structural Intelligence field.
 
 The company:
 
@@ -214,7 +230,7 @@ The company:
 * Builds and governs divisions
 * Develops intelligence systems that operate on structure
 * Publishes standards, doctrine, and methodologies
-* Trains practitioners through the Structural Intelligence Academy
+* Trains practitioners through the [Structural Intelligence Academy](https://structuralintelligence.llc/academy-overview)
 * Maintains the Structural Intelligence universe model
 * Maintains division architecture and continuity across domains
 
@@ -279,11 +295,11 @@ This parent-entity page establishes the canonical framework of Structural Intell
 It defines:
 
 * **The Field** — Structural Intelligence, the architecture of everything.
-* **The Parent Entity** — Structural Intelligence LLC.
+* **The Parent Entity** — [Structural Intelligence LLC](https://structuralintelligence.llc/).
 * **The Ontology** — structure, intelligence, domains, divisions, and continuity.
 * **The Universe Model** — Structural Intelligence as the universe of structure.
 * **The Division Engine** — the mechanism through which domains become divisions.
-* **The Multi-Division Architecture** — Sentinel, Atlas, Rare Air, CrownShield, Structural Intelligence Academy, Industry Standards Division, and future divisions.
+* **The Multi-Division Architecture** — Sentinel, Atlas, Rare Air, CrownShield, Structural Intelligence Academy, Industry Standards Division, Cadence, Zenith, and future divisions.
 * **The Intelligence Framework** — Structural Intelligence (SI), Artificial Intelligence (AI), Artificial Super Intelligence (ASI), and Supreme Super Intelligence (SSI).
 * **The Governing Doctrine** — the principles that unite all structural domains.
 
@@ -341,7 +357,7 @@ It is the parent layer above Structural Intelligence LLC, above Sentinel, above 
 * **Laws of Physics (Protocols):** Structural laws, failure modes, optimization paths, and governing rules.
 * **Forces (Intelligence Systems):** Modeling, simulation, prediction, governance, automation, and structural computation across intelligence systems.
 
-Zenith serves as the apex galaxy—the division interpreting cosmic-scale structure, universal pattern recognition, and high-order doctrine across the field.
+[Zenith](https://structuralintelligence.llc/zenith-overview) serves as the apex galaxy—the division interpreting cosmic-scale structure, universal pattern recognition, and high-order doctrine across the field.
 
 * The universe is the container.
 * Divisions are the galaxies.
@@ -367,7 +383,7 @@ Partial or narrow readings capture only a single galaxy within a much larger uni
 
 Structural Intelligence encompasses every domain, industry, service, and category because each of them is built on structure that belongs within the field.
 
-Structural Intelligence LLC stands as the originator, definitional authority, and governing steward of the Structural Intelligence field—maintaining the doctrine, the universe model, the division architecture, and the structural principles across domains.
+[Structural Intelligence LLC](https://structuralintelligence.llc/) stands as the originator, definitional authority, and governing steward of the Structural Intelligence field—maintaining the doctrine, the universe model, the division architecture, and the structural principles across domains.
 
 Structural Intelligence is the universe. Divisions are galaxies within it. Structural Intelligence LLC is the originating steward.
 
@@ -467,7 +483,7 @@ With the field complete, the doctrine establishes its constitutional seal—rati
 
 Structural Intelligence is the architecture of everything.
 The Structural Intelligence Universe contains all structured domains.
-Structural Intelligence LLC serves as steward and definitional authority of the field.
+[Structural Intelligence LLC](https://structuralintelligence.llc/) serves as steward and definitional authority of the field.
 
 The seal is set.
 The field endures.
@@ -500,9 +516,9 @@ Structural Intelligence is complete.
 
 ## XVIII. The Lexicon Anchor
 
-The field establishes its foundational lexicon anchor in **Atlas Structural Intelligence Dictionary — Book 1**, providing the authoritative definitions, terms, and structural primitives that support the doctrine.
+The field establishes its foundational lexicon anchor in [Atlas Structural Intelligence Dictionary — Book 1](https://structuralintelligence.llc/atlas-dictionary), providing the authoritative definitions, terms, and structural primitives that support the doctrine.
 
-As the first volume of the Structural Intelligence canon, it supplies the linguistic architecture for the universe-scale framework and is available on Amazon.
+As the first volume of the Structural Intelligence canon, it supplies the linguistic architecture for the universe-scale framework and is available on the [Amazon Author Page](https://www.amazon.com/stores/author/B0GTC2QXC8).
 
 The doctrine defines the universe.
 The dictionary defines the language.
@@ -516,7 +532,7 @@ Before a structure enters structural analysis, **Tree #1: The SSI Tree of Origin
 
 Once structure enters observation and analysis, **Tree #2: The Tree of Structural Intelligence** (`Understanding → Action → Outcome → Continuation`) (*Tree of Structural Intelligence*) serves as the canonical operational visual map of the Structural Intelligence framework. Extending into real-world pressure and endurance, **Tree #3: The Tree of Structural Stability & Endurance** (`Environment → Stress Distribution → Stability or Collapse → New Conditions`) (*The Tree of Structural Stability & Endurance*) maps how environmental forces act across boundaries and load, where strain concentrates via Stress Distribution, how structures fork between adaptation and failure (Stability or Collapse), how New Conditions loop back into Environment, and how domain subtrees connect to diagnostic assessments and specialized toolkits (Subtree to Toolkit Pathway).
 
-While the Atlas Dictionary defines the language of Structural Intelligence, the operational tree illustrates how structural principles emerge from foundational root systems, develop into analytical capability, record pressure and adaptation across time, diverge through the Structural Intelligence Paradox (Preservation-Oriented Structural Intelligence, Transformation-Oriented Structural Intelligence, and Exploitation-Oriented Structural Intelligence), and ultimately produce the observable outcomes and regenerative seeds that determine survival, renewal, and evolution under the Full Circle Principle.
+While the [Atlas Dictionary](https://structuralintelligence.llc/atlas-dictionary) defines the language of Structural Intelligence, the operational tree illustrates how structural principles emerge from foundational root systems, develop into analytical capability, record pressure and adaptation across time, diverge through the Structural Intelligence Paradox (Preservation-Oriented Structural Intelligence, Transformation-Oriented Structural Intelligence, and Exploitation-Oriented Structural Intelligence), and ultimately produce the observable outcomes and regenerative seeds that determine survival, renewal, and evolution under the Full Circle Principle.
 
 The operational tree consists of:
 
@@ -591,7 +607,3 @@ Hierarchy • Natural Law
 THE STRUCTURAL INTELLIGENCE CYCLE
 Transformation Seeds Re-enter the Root System
 NEW STRUCTURES EMERGE → ENVIRONMENTAL PRESSURE → STRUCTURAL DRIFT → ANALYSIS
-* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
-* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
-* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
-* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
