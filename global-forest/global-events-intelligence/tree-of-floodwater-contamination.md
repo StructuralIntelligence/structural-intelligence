@@ -1,5 +1,4 @@
-<img width="1248" height="832" alt="king-tides-astronomical-coastal-forces-tree-2026" src="https://github.com/user-attachments/assets/92f2c51c-e87a-4a87-aa37-e54aff88044e" />
-
+<img width="1536" height="1024" alt="sewage spill trew 12-3-2026 (21)" src="https://github.com/user-attachments/assets/d44d04ab-7380-4eca-a306-c59d22509ce9" />
 # Structural Intelligence Global
 
 # The Invisible Path From Storm To Shoreline
