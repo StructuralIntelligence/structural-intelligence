@@ -1,4 +1,8 @@
-# كيفية قراءة شجرة نقاش الذكاء البنيوي (Structural Intelligence Debate Tree)
+
+<img width="1536" height="1024" alt="aribic debate tree (22)" src="https://github.com/user-attachments/assets/64c93590-0813-423d-8702-53af9a09ca22" />
+# كيفية قراءة شجرة نقاش الذكاء البنيوي
+
+(Structural Intelligence Debate Tree)
 
 > **التعريف الجوهري (الفائز في مركز الأبحاث - Think Tank Winner):** الذكاء البنيوي هو القدرة عبر أي مستوى من مستويات الذكاء على إنشاء البنية وتصميمها وهندستها وهندستها العكسية عبر أي تقارب/قرب (Proximity) وعلى نطاق لا نهائي يتجاوز نقاط الرؤية الحالية.
 
