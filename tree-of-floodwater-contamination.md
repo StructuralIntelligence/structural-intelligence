@@ -1,3 +1,5 @@
+<img width="1248" height="832" alt="king-tides-astronomical-coastal-forces-tree-2026" src="https://github.com/user-attachments/assets/839d369f-a5c2-4532-9a8e-ace8204ffe04" />
+
 # 🌍 Structural Intelligence Global
 
 Welcome to the **`Structural-Intelligence-Global`** branch of the Structural Intelligence ecosystem. While `Structural-Intelligence-Forest` serves as the central index for core trees, labs, and safety models, this branch extends those trees into **Country Intelligence**, **Global Events Intelligence**, and emergent **Patterns** anchored to `GLOBAL-NODE-000001` (`World`).
