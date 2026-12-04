@@ -164,7 +164,7 @@ That is the lesson behind this week's Southern California contamination events�
 
 ---
 
-## Structural Intelligence Global Branch Overview
+## Structural Intelligence Global Architecture & Doctrine
 
 Welcome to the `Structural-Intelligence-Global` branch of the Structural Intelligence ecosystem. While `Structural-Intelligence-Forest` serves as the central index for core trees, labs, and safety models, this branch extends those trees into **Country Intelligence**, **Global Events Intelligence**, and emergent **Patterns** anchored to `GLOBAL-NODE-000001` (`World`).
 
@@ -220,12 +220,15 @@ Welcome to the `Structural-Intelligence-Global` branch of the Structural Intelli
 2. **Add Global Sub-Tracks:** Create `country-intelligence/`, `global-events-intelligence/`, and `patterns/` nodes following `GLOBAL-1` and `GLOBAL-2`.
 3. **Log Emergent Signals:** Populate `patterns/` only when recurring patterns emerge from verified inputs and tie back to `Observation -> Structure -> Analysis -> Doctrine`.
 
-## Foundation Anchor & Ecosystem Cross-Links
+### Foundation Anchor & Ecosystem Cross-Links
 
-* **Repository Path:** `global-forest / global-events-intelligence / natural-events`
-* **Event Identifier:** `GLOBAL-EVENT-000006-King-Tides`
-* **Forest Alignment:** `Structural Intelligence Forest — Global Events Intelligence`
-* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
-* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
-* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
-* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+- **Root Location Node:** `Global-Framework/GLOBAL-NODE-000001.md` (`World`)
+- **Governing Framework:** `Global-Framework/GLOBAL-CONSTITUTION.md` & `Global-Framework/GLOBAL-TAXONOMY.md`
+- **Baseline Release:** `GLOBAL-FOUNDATION-v1.0`
+- **Repository Path:** `global-forest / global-events-intelligence / natural-events`
+- **Event Identifier:** `GLOBAL-EVENT-000006-King-Tides`
+- **Forest Alignment:** `Structural Intelligence Forest — Global Events Intelligence`
+- **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
+- **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+- **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+- **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
