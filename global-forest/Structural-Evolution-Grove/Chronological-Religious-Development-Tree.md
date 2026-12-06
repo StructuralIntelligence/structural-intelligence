@@ -1,3 +1,6 @@
+<img width="1024" height="1536" alt="Religious grove tree1 0 (23)" src="https://github.com/user-attachments/assets/814c6c25-a602-4cc9-8710-f4b8c894e185" />
+
+
 # Chronological Religious Development Tree
 
 * **Grove:** Structural Evolution Grove
