@@ -1,3 +1,6 @@
+<img width="1024" height="1536" alt="scentific tree (25)" src="https://github.com/user-attachments/assets/b8386b6e-7690-4097-87d5-bc7af7e497a3" />
+
+
 # Educational Development Tree
 
 * **Grove:** Structural Evolution Grove
