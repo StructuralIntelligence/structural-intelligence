@@ -1,3 +1,5 @@
+<img width="832" height="1248" alt="5edf5962-cfcc-4209-aee7-fca83f5ed6b9" src="https://github.com/user-attachments/assets/39a7f790-0c7b-4140-83a4-0123cb848ea1" />
+
 # Tree of Drowning Risk, Vulnerability & Prevention Architecture (v1.0)
 
 **Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)  
