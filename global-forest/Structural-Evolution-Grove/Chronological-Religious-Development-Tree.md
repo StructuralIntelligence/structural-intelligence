@@ -44,8 +44,41 @@
 
 ---
 
-## Next Chronological Eras (Planned Continuation)
+## 1 CE – 600 CE (Early Common Era, Scriptural Consolidation & Institutionalization)
 
-* **1 CE – 500 CE:** Emergence and early institutionalization of Christianity, rabbinic developments, Mahayana and Theravada currents, and imperial/state interactions.
-* **500 CE – 1500 CE:** Rise of Islam, monastic and cathedral systems, scholasticism, Sufi and sectarian movements, and major schisms (such as East–West splits).
-* **1500 CE – Present:** Reformations, confessionalization, global missionary and trade expansion, modern movements, and pluralization.
+* **Early Christian Movements:** Emergence from Second Temple Jewish roots, apostolic networks, early letters and gospels, New Testament canon consolidation, episcopal and presbyteral governance, and early ecumenical councils.
+* **Rabbinic Judaism:** Post-70 CE transition following the destruction of the Second Temple toward rabbinic leadership, academies, synagogue liturgy, and oral law codification (Mishnah and Jerusalem/Babylonian Talmuds).
+* **Mahayana & Theravada Expansion:** Articulation of Mahayana sutras and philosophical schools alongside Theravada monastic preservation, spreading across South, Central, and East Asia via trade and translation networks.
+* **Imperial & State Patronage:** Formal alignment between religious institutions and empires—including Constantine's Edict of Milan and Roman imperial establishment, Sassanian Zoroastrian state patronage, and early royal sponsorship across Asia.
+
+---
+
+## 600 CE – 1500 CE (Rise of Islam, Monasticism, Scholasticism & Major Schisms)
+
+* **Rise of Islam (7th Century CE onward):** Revelations to Muhammad, Quranic compilation and Hadith preservation, early community governance, caliphal expansion, classical schools of jurisprudence (fiqh), and the Sunni–Shia divergence.
+* **Monastic, Cathedral & Scholastic Systems:** Rule-based Christian monastic orders, cathedral schools, medieval universities, systematic theology and philosophy, and mendicant movements alongside Buddhist and Hindu monastic centers.
+* **Major Schisms & Devotional Currents:** The 1054 East–West Schism separating Roman Catholic and Eastern Orthodox traditions, internal doctrinal and jurisdictional splits, Sufi orders, and Indian Bhakti devotional movements.
+
+---
+
+## 1500 CE – Present (Reformations, Global Expansion & Modern Pluralism)
+
+* **Reformations & Confessionalization:** The 16th-century Protestant Reformation (Lutheran, Reformed, Anglican, and Anabaptist branches), Catholic Counter-Reformation and Council of Trent, and confessional state-church settlements.
+* **Global Expansion & Cross-Cultural Contact:** Maritime trade, colonial empires, global missionary networks, migration, and localized or syncretic religious expressions across the Americas, Africa, Asia, and Oceania.
+* **Modern Movements & Pluralism:** Revivalism, scriptural and institutional reform movements, new religious movements, secularization pressures, interfaith dialogue, and global diasporic networks.
+
+---
+
+## Present-Day Structural Observation
+
+Across multiple millennia, religious traditions demonstrate recurring patterns of:
+
+* Documentation and preservation
+* Canon formation
+* Authority structures
+* Institutional continuity
+* Expansion and transmission
+* Schism and denominational branching
+* Emergence of new institutions
+
+The Religious Development Tree serves as the Primary Historical Demonstration Tree for the Universal Structural Lifecycle (USL) because it provides one of humanity's longest and most documented examples of structural continuity, coordination, adaptation, and reproduction through time.
