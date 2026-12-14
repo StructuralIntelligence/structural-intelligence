@@ -144,3 +144,30 @@ Reorganizing expressions and workflows for higher efficiency and lower friction.
 ## Captain Cannon's Rare Air Observation
 
 > "When two learners reach the same answer, the difference is often not intelligence, but structure
+>### Divisions
+
+* 🌩 Sentinel Overview
+* 📋 Sentinel Menu
+* 📚 Atlas Overview
+* 📖 Atlas Library
+* 🚀 Rare Air Overview
+* 🛡 CrownShield Overview
+* ⚙ Engineering Standards Overview
+* 🎵 Cadence Overview
+* 🌌 Zenith Overview
+* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+## Structural Intelligence Publications
+
+Explore All Structural Intelligence Books on Amazon
+
+Sentinel Safety Manuals • Atlas Dictionary • Self‑Help & Clarity Guides
+
+© 2026 Structural Intelligence LLC — Zenith Division
+what-is-structural-intelligence
+
+> 
