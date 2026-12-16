@@ -84,3 +84,21 @@ Across millennia, educational systems demonstrate recurring structural patterns 
 * **Reform and structural branching** (alternative schools, vocational tracks, distance/online models, and modular learning)
 
 The **Education Development Tree** serves as a core comparative demonstration within the **Structural Evolution Grove** for **Universal Structural Lifecycle (USL) v1.1**, showing how human societies structure the reproduction of knowledge, skill, and institutional memory across time.
+* Divisions
+* 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
+* 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
+* 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
+* 📖 [Atlas Library](https://structuralintelligence.llc/atlas-library)
+* 🚀 [Rare Air Overview](https://structuralintelligence.llc/rareair-overview)
+* 🛡 [CrownShield Overview](https://structuralintelligence.llc/crownshield-overview)
+* ⚙ [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
+* 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
+* 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
+* 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
+* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+* * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+* 
