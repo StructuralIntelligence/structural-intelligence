@@ -90,6 +90,7 @@ This case study examines the China Economic System (1978–2018) inside the [Str
 * **Structural Drift (1990s–2010s):** SOE restructuring and employment displacement, coastal-vs.-inland and urban-vs.-rural gaps, hukou barriers to full urban integration, local-government spending vs. own-source revenue mismatch and off-budget borrowing pressures (highlighted in 2018 IMF research), land-transfer reliance (¥6.510 trillion in 2018), rising property prices, credit/debt expansion, and environmental/resource strain.
 * **Economic Crisis or Adaptation (1997–1998 Asian Financial Crisis, 2008 Global Financial Crisis, & Mid-2010s Rebalancing):** Absorbed external shocks via fiscal/credit stimulus, infrastructure pushes, and structural adjustments toward domestic demand, deleveraging/credit risk control, and poverty programs.
 * **Stabilization, Transformation, or Collapse (By 2018):** Reached upper-middle-income scale, recorded ¥18.335 trillion general public budget revenue against ¥22.091 trillion expenditure (¥8.545 trillion central and ¥9.791 trillion local own-source revenue, plus ¥6.510 trillion land-use
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
