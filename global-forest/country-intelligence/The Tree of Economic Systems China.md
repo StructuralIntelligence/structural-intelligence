@@ -90,3 +90,21 @@ Because individuals and households frequently span more than one analytical cate
 | **Working Class** | Real wages, employment & migrant/hukou access | Target: 1978–2018 | **Pending** | Track real industrial/service/migrant wages and *hukou* service/benefit gaps; keep distinct from lower-income poverty counts and government/SOE control. |
 | **Government** | Fiscal revenue, public/local debt & state asset authority | Target: 1978–2018 | **Pending** | Track fiscal capacity, debt obligations, and state/policy steering; keep separate from household income and private wealth ledgers. |
 | **Businesses & Institutions** | State vs. private ownership, output, jobs & credit share | Target: 1978–2018 | **Pending** | Separate SOE, collective, private, and foreign enterprise metrics; do not double-count corporate assets as individual household wealth. |
+Divisions
+* 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
+* 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
+* 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
+* 📖 [Atlas Library](https://structuralintelligence.llc/atlas-library)
+* 🚀 [Rare Air Overview](https://structuralintelligence.llc/rareair-overview)
+* 🛡 [CrownShield Overview](https://structuralintelligence.llc/crownshield-overview)
+* ⚙ [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
+* 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
+* 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
+* 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
+* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+* 
