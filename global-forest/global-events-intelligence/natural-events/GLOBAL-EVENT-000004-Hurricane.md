@@ -19,14 +19,6 @@
 * **Source Authority:** Official Meteorological Sources
 * **Revision Date:** 2026-11-29
 
----
-
-## Summary
-
-A hurricane is a recurring large-scale tropical cyclone that can affect multiple regions, countries, and transportation systems.
-```[cite: 11]
-Move Hurricane into Natural Events
-
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
@@ -45,3 +37,13 @@ Divisions
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
 * 
+
+---
+
+## Summary
+
+A hurricane is a recurring large-scale tropical cyclone that can affect multiple regions, countries, and transportation systems.
+```[cite: 11]
+Move Hurricane into Natural Events
+
+
