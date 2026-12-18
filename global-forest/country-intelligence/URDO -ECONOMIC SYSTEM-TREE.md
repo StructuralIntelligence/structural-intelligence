@@ -1,4 +1,4 @@
-<img width="1248" height="832" alt="fa2)" src="https://github.com/user-attachments/assets/0466648a-9d88-43f2-9324-ecdff9dd9f6f" />
+<img width="1248" height="832" alt="ur4" src="https://github.com/user-attachments/assets/d76cb518-e80e-47e5-b321-edd23835fd2d" />
 
 
 # URDU (LINGUISTIC, CULTURAL, HISTORICAL & STRUCTURAL SYSTEM): STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
