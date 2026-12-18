@@ -90,6 +90,7 @@ Because individuals and households frequently span more than one analytical cate
 | **Working Class** | Real wages, employment & migrant/hukou access | Target: 1978–2018 | **Pending** | Track real industrial/service/migrant wages and *hukou* service/benefit gaps; keep distinct from lower-income poverty counts and government/SOE control. |
 | **Government** | Fiscal revenue, public/local debt & state asset authority | Target: 1978–2018 | **Pending** | Track fiscal capacity, debt obligations, and state/policy steering; keep separate from household income and private wealth ledgers. |
 | **Businesses & Institutions** | State vs. private ownership, output, jobs & credit share | Target: 1978–2018 | **Pending** | Separate SOE, collective, private, and foreign enterprise metrics; do not double-count corporate assets as individual household wealth. |
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
