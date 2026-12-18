@@ -29,20 +29,7 @@ The Olympic Games are a recurring international multi-sport event bringing toget
 ```[cite: 10]
 
 
-Divisions
-* 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
-* 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
-* 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
-* 📖 [Atlas Library](https://structuralintelligence.llc/atlas-library)
-* 🚀 [Rare Air Overview](https://structuralintelligence.llc/rareair-overview)
-* 🛡 [CrownShield Overview](https://structuralintelligence.llc/crownshield-overview)
-* ⚙ [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
-* 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
-* 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
-* 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
-* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
-* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
-* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+
 
 Create GLOBAL-EVENT-000002 Olympic Games
 Move Olympic Games into Sporting Events
