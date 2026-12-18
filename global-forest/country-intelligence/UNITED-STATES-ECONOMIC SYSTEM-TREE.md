@@ -1,3 +1,4 @@
+<img width="1248" height="832" alt="usa3" src="https://github.com/user-attachments/assets/5f8f153b-5804-4d91-84da-d29b6be83ac3" />
 
 
 # UNITED STATES ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
