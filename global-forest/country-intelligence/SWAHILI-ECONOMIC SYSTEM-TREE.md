@@ -1,25 +1,25 @@
 
-[swahili-economic-system-case-study.md](https://github.com/user-attachments/files/36567121/swahili-economic-system-case-study.md)
-# SWAHILI ECONOMIC SYSTEM: STRUCTURAL, HYBRID \& DIAGNOSTIC CASE STUDY
+[swahili-economic-system-case-study-v2.md](https://github.com/user-attachments/files/36567193/swahili-economic-system-case-study-v2.md)# SWAHILI ECONOMIC SYSTEM: STRUCTURAL, HYBRID \& DIAGNOSTIC CASE STUDY
 
 **Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)  
 **Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under Mixed Economic Systems \& Cultural/Regional Integration, with Public-Policy, Social \& Post-Colonial Transition Links to The Tree of Socialism \& The Tree of Capitalism) \& Structural Evolution Grove (Applied Regional, Cultural \& Historical Case Study)  
 **Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)  
-**Last Updated:** December 18, 2026
+**Last Updated:** December 18, 2026  
+**Visual Asset (Local Repo Path):** `sw3).jpg` (recommended rename in repo to `sw3.jpg` to avoid parentheses in URLs/Markdown links)
 
 \---
 
 ## Table of Contents
 
-1. Case Study Scope \& Structural Classification Rule
-2. Roots: Historical Origins, Indian Ocean \& Post-Colonial Transitions \& Institutional Variants
-3. Trunk: Regional/EAC-SADC, Market/Trade, Social, Media \& Institutional Mechanics
-4. Branches: Six-Stratum Audit Across the Swahili System (With Overlap Safeguard)
-5. Core Rings: Historical Evolution Across Six Cycles
-6. Fruit \& Seeds: Measurable Outcomes \& Structural Seeds
-7. The Recursive Economic Cycle \& Four Universal Diagnostic Questions
-8. Visual Diagram Map \& Documentary Prompt
-9. Swahili Stratum Audit Ledger
+1. [Case Study Scope \& Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
+2. [Roots: Historical Origins, Indian Ocean \& Post-Colonial Transitions \& Institutional Variants](#2-roots-historical-origins-indian-ocean--post-colonial-transitions--institutional-variants)
+3. [Trunk: Regional/EAC-SADC, Market/Trade, Social, Media \& Institutional Mechanics](#3-trunk-regionaleac-sadc-markettrade-social-media--institutional-mechanics)
+4. [Branches: Six-Stratum Audit Across the Swahili System (With Overlap Safeguard)](#4-branches-six-stratum-audit-across-the-swahili-system-with-overlap-safeguard)
+5. [Core Rings: Historical Evolution Across Six Cycles](#5-core-rings-historical-evolution-across-six-cycles)
+6. [Fruit \& Seeds: Measurable Outcomes \& Structural Seeds](#6-fruit--seeds-measurable-outcomes--structural-seeds)
+7. [The Recursive Economic Cycle \& Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
+8. [Visual Diagram Map \& Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
+9. [Swahili Stratum Audit Ledger](#9-swahili-stratum-audit-ledger)
 
 \---
 
@@ -48,7 +48,7 @@ This case study examines the **Swahili Economic System** inside the Structural I
 
 ### Structural Variants \& Policy Shifts Mapped on This Case Study
 
-* **Maritime \& Caravan Era:** Coastal entrepôts, monsoon trade, craft production, and lingua-franca commercial mediation.
+* **Maritime \& Caravan Era:** Coastal entrepots, monsoon trade, craft production, and lingua-franca commercial mediation.
 * **Colonial, Independence \& State-Socialist Era:** Administrative fragmentation, commodity export structures, cooperative/Ujamaa experimentation, and post-independence state institutions.
 * **Digital, Regional \& Creative-Economy Era:** Mobile money, EAC/SADC integration, Swahili media/music/film expansion, port/corridor modernization, and debt/fiscal balancing.
 
@@ -118,7 +118,7 @@ This case study examines the **Swahili Economic System** inside the Structural I
 
 ### The Recursive Economic Cycle Applied to the Swahili System
 
-> `Economic Conditions → Swahili Economic System (Mixed Regional/National Institutions + Trade, Media \& Market Core) → Policies \& Institutions (Fiscal, Trade/Customs, Language/Education, Telecom \& Regulatory Rules) → Production (Corridors, Agriculture, Tourism, Services, SMEs \& Creative/Media Output) → Wealth Distribution (Wages, Informality, Remittances/Transfers, Business/Media Gains \& Land/Savings Assets) → Social \& Economic Outcomes (Purchasing Power, Debt/Fiscal \& Youth/Demographic Strain, Spatial Gaps \& Stability) → New Conditions → Economic Conditions`
+> Economic Conditions -> Swahili Economic System (Mixed Regional/National Institutions + Trade, Media \& Market Core) -> Policies \& Institutions (Fiscal, Trade/Customs, Language/Education, Telecom \& Regulatory Rules) -> Production (Corridors, Agriculture, Tourism, Services, SMEs \& Creative/Media Output) -> Wealth Distribution (Wages, Informality, Remittances/Transfers, Business/Media Gains \& Land/Savings Assets) -> Social \& Economic Outcomes (Purchasing Power, Debt/Fiscal \& Youth/Demographic Strain, Spatial Gaps \& Stability) -> New Conditions -> Economic Conditions
 
 ### Four Universal Diagnostic Questions
 
@@ -136,33 +136,33 @@ This case study examines the **Swahili Economic System** inside the Structural I
 ```text
            \[ CANOPY: TRADE, MEDIA \& REGIONAL MIX, VITALITY VS. DRIFT \& EAC/SADC PIVOTS ]
     Corridors, Fintech \& Culture  |  Debt, Informality \& Rights Drift  |  Regional, Fiscal \& Policy Pivots
-                                               ▲
-                                               │ (New Conditions feed back)
-         ┌─────────────────────────────────────┼─────────────────────────────────────┐
-         ▼                                     ▼                                     ▼
+                                               ^
+                                               | (New Conditions feed back)
+         +-------------------------------------+-------------------------------------+
+         v                                     v                                     v
   \[ MARKET, TRADE \& MEDIA CORE ]         \[ SOCIAL, STATE \& REGIONAL MIX ]      \[ DEBT, INFORMALITY \& DRIFT ]
-  • Cross-border trade, tourism, SMEs    • National/county \& EAC/SADC rules   • Debt service \& fiscal constraints
-  • Mobile money \& creative/music IP     • Ports, rail, utilities \& schools   • Informality \& spatial gaps
-  • Private \& diaspora capital           • Social funds \& public balance      • Climate \& commodity exposure
-         │                                     │                                     │
-         └─────────────────────────────────────┼─────────────────────────────────────┘
-                                               │
+  \* Cross-border trade, tourism, SMEs    \* National/county \& EAC/SADC rules   \* Debt service \& fiscal constraints
+  \* Mobile money \& creative/music IP     \* Ports, rail, utilities \& schools   \* Informality \& spatial gaps
+  \* Private \& diaspora capital           \* Social funds \& public balance      \* Climate \& commodity exposure
+         |                                     |                                     |
+         +-------------------------------------+-------------------------------------+
+                                               |
             \[ BRANCHES: SIX STRATA (Overlap Safeguard: Headcount / Income / Wealth) ]
-     Upper Class  •  Middle Class  •  Working Class  •  Lower-Income  •  Government  •  Business/Institutions
-                                               ▲
-                                               │
-            \[ CORE RINGS: Original Structure → Expansion → Wealth Distribution →
-                       Structural Drift → Crisis/Adaptation → Stabilization/Transformation/Collapse ]
-                                               ▲
-                                               │
-               \[ TRUNK: Ownership • Authority • Markets • Production • Institutions ]
-                                               ▲
-                                               │
-               \[ ROOTS: Preceding Conditions • Pressures • Principles • Objectives ]
-                                               ▲
-                                               │
-       \[ RECURSIVE LOOP: Economic Conditions → System → Policies/Institutions →
-          Production → Wealth Distribution → Social \& Economic Outcomes → New Conditions → Economic Conditions ]
+     Upper Class  \*  Middle Class  \*  Working Class  \*  Lower-Income  \*  Government  \*  Business/Institutions
+                                               ^
+                                               |
+            \[ CORE RINGS: Original Structure -> Expansion -> Wealth Distribution ->
+                       Structural Drift -> Crisis/Adaptation -> Stabilization/Transformation/Collapse ]
+                                               ^
+                                               |
+               \[ TRUNK: Ownership \* Authority \* Markets \* Production \* Institutions ]
+                                               ^
+                                               |
+               \[ ROOTS: Preceding Conditions \* Pressures \* Principles \* Objectives ]
+                                               ^
+                                               |
+       \[ RECURSIVE LOOP: Economic Conditions -> System -> Policies/Institutions ->
+          Production -> Wealth Distribution -> Social \& Economic Outcomes -> New Conditions -> Economic Conditions ]
 ```
 
 ### Documentary Visual Prompt (16:9 — Bing Image Creator / Video Slide)
@@ -182,5 +182,24 @@ This case study examines the **Swahili Economic System** inside the Structural I
 |**Government**|How do national/regional revenues, public/debt-service spending, deficits/debt, and public assets evolve?|Separate budgets, social funds, regional grants, and liabilities so totals are not inflated.|||
 |**Businesses \& Institutions**|How do regional/foreign firms, SMEs, cooperatives, banks/fintechs, and media/civic bodies share output, jobs, and credit?|Distinguish ownership/legal form from operational control; keep distinct series separate.|||
 
+\---
 
+## Divisions \& Reference Links
+
+* [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
+* [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
+* [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
+* [Atlas Library](https://structuralintelligence.llc/atlas-library)
+* [Rare Air Overview](https://structuralintelligence.llc/rareair-overview)
+* [CrownShield Overview](https://structuralintelligence.llc/crownshield-overview)
+* [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
+* [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
+* [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
+* [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
+* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
+* **Doctrine \& Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
 
