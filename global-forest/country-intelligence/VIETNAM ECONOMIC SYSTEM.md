@@ -187,3 +187,18 @@ Applied at the end of every historical period or policy cycle:
 
 
 
+### Divisions
+
+* 🌩 Sentinel Overview
+* 📋 Sentinel Menu
+* 📚 Atlas Overview
+* 📖 Atlas Library
+* 🚀 Rare Air Overview
+* 🛡 CrownShield Overview
+* ⚙ Engineering Standards Overview
+* 🎵 Cadence Overview
+* 🌌 Zenith Overview
+
+## Structural Intelligence Publications
+
+Explore All Structural Intelligence Books on Amazon
