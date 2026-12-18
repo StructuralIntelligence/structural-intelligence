@@ -7,7 +7,34 @@
 **Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with State/Social/Intervention Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)  
 **Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)  
 **Last Updated:** December 17, 2026
+---
 
+<details open>
+<summary><strong>At a Glance: Disposable Income Consumed &amp; System Trade-Offs</strong> <em>(Illustrative Model — click to toggle)</em></summary>
+
+> Customize per file: Replace bars and tags with dated local/OECD/Eurostat/World Bank data when available.
+
+~~~text
+Lower Class   | ████████████████████  ~85-100%+  (Food + rent/utilities)
+Middle Class  | ███████████████░░░░░  ~65-80%    (Housing/mortgage + taxes + care)
+Upper Class   | ██████░░░░░░░░░░░░░░  ~20-40%    (Discretionary + wealth retention)
+~~~
+
+| Tier | Share Used | Food | Healthcare | Rent/Housing |
+| :--- | :---: | :---: | :---: | :---: |
+| Lower Class | `~85-100%+` | Heavy | Heavy/Risk | Heavy |
+| Middle Class | `~65-80%` | Moderate | Mod-Heavy | Heavy |
+| Upper Class | `~20-40%` | Light | Light/Opt | Light/Owned |
+
+- **Capitalism:** + Innovation, choice, upside | - Housing, healthcare, inequality
+- **Socialism:** + Safety nets, lower tail shock | - Tax drag, fiscal/aging strain
+- **Communism:** + Baseline guarantees | - Shortages, weak mobility
+
+</details>
+
+---
+
+## Table of Contents
 ---
 
 ## Table of Contents
