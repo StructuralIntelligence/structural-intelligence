@@ -101,6 +101,7 @@ An **equatorial Kelvin wave** is a massive, slow-moving pulse of warm water that
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
