@@ -1,3 +1,4 @@
+<img width="1248" height="832" alt="china1" src="https://github.com/user-attachments/assets/694a22b4-be70-4ea0-a48d-8985424c6135" />
 
 # CASE STUDY #1 (EVIDENCE-REFINED MASTER): CHINA — FROM CENTRAL PLANNING TO A MIXED MARKET ECONOMY (1978–2018)
 **Framework:** The Tree of Economic Systems (Structural Intelligence Forest)  
