@@ -1,3 +1,5 @@
+<img width="1248" height="832" alt="china1" src="https://github.com/user-attachments/assets/00ec1f47-d9b3-4a4a-ac46-44b80979ec6b" />
+
 # China Economic System: Structural, Hybrid & Diagnostic Case Study (1978–2018)
 
 **Organization:** Structural Intelligence LLC ([structuralintelligence.llc](https://structuralintelligence.llc))  
