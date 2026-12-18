@@ -174,6 +174,7 @@ Applied at the end of every historical period or policy cycle:
 | **Lower-Income Population** | How do poverty/hardship rates, displacement impacts, and real pension/transfer/aid adequacy change under defined thresholds? | Keep distinct poverty/hardship/transfer definitions separate; note provisional status, territory/displacement scope, and cutoff dates. | | |
 | **Government** | How do domestic/external revenues, defense/social/reconstruction spending, debt/deficits, and state/public assets evolve? | Separate budgets, pension/social funds, external grants/loans, transfers, and liabilities so totals are not inflated. | | |
 | **Businesses & Institutions** | How do agribusiness/export firms, SMEs/IT/service enterprises, state-owned enterprises, banks, and civic/international bodies share output, jobs, and credit? | Distinguish state/public/private/mixed ownership and logistics/operating impacts from household wealth; keep distinct series separate. | | |
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
