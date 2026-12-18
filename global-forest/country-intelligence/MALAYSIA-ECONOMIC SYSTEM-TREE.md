@@ -174,6 +174,7 @@ Applied at the end of every historical period or policy cycle:
 | **Lower-Income Population** | How do poverty/hardship rates and real cash-transfer/subsidy/wage floor adequacy change under defined thresholds? | Keep distinct poverty/transfer/subsidy definitions separate; note provisional status, state/household scope, and cutoff dates. | | |
 | **Government** | How do tax/oil-and-gas/dividend revenues, operating/development/subsidy/transfer/debt-service spending, fiscal balance, and debt evolve? | Separate federal/state/local budgets, EPF/social funds, GLICs/GLCs, transfers, and debt/liabilities so totals are not inflated. | | |
 | **Businesses & Institutions** | How do MNC/export firms, GLICs/GLCs, domestic conglomerates, SMEs/plantations, banks, and institutions share output, jobs, and trade? | Distinguish ownership/size/control (MNC vs. GLC vs. domestic private, large vs. SME) from household wealth; keep distinct series separate. | | |
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
