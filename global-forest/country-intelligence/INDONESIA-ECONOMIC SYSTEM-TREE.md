@@ -175,6 +175,7 @@ Applied at the end of every historical period or policy cycle:
 | **Lower-Income Population** | How do poverty/near-poverty rates and real transfer/subsidy/wage floor adequacy change under defined thresholds? | Keep distinct poverty/transfer/subsidy definitions separate; note provisional status, household/regional scope, and cutoff dates. | | |
 | **Government** | How do tax/resource/SOE revenues, public-infrastructure/wage/subsidy/social/debt-service spending, fiscal balance, and debt evolve? | Separate central/decentralized budgets, social/health funds, SOEs, transfers, and debt/liabilities so totals are not inflated. | | |
 | **Businesses & Institutions** | How do SOEs, private conglomerates/export firms, SMEs/micro/informal/farm businesses, banks, and institutions share output, jobs, and investment? | Distinguish ownership/size/sector structure (SOE vs. private conglomerate vs. SME/informal) from household wealth; keep distinct series separate. | | |
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
