@@ -174,6 +174,7 @@ Applied at the end of every historical period or policy cycle:
 | **Lower-Income Population** | How do poverty/deprivation rates and real transfer/pension/wage floor adequacy change under defined thresholds? | Keep distinct poverty/transfer definitions separate; note provisional status, survey/tax basis, and cutoff dates. | | |
 | **Government** | How do national/social/local revenues, social/pension/security/investment spending, debt/deficits, and public assets evolve? | Separate budgets, social funds, transfers, and debt/liabilities so totals are not inflated. | | |
 | **Businesses & Institutions** | How do domestic SMEs/firms, foreign-invested/export enterprises, state/mixed entities, banks, and civic/labor bodies share output, jobs, and credit? | Distinguish ownership/legal/institutional form from control; keep distinct series separate. | | |
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
