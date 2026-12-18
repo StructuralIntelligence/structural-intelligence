@@ -6,6 +6,33 @@
 **Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with Mixed/Public-Sector, Social-Welfare/Inclusion & Planned-Transition Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)  
 **Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)  
 **Last Updated:** December 17, 2026
+---
+
+<details open>
+<summary><strong>Disposable Income &amp; System Trade-Offs</strong> <em>(Illustrative Model — click to toggle)</em></summary>
+
+> Illustrative command-economy model: Replace with dated archival/state-budget figures when available.
+
+~~~text
+Lower Class   | ████████████████████  ~85-100%+  (State housing/rations + queues/scarcity)
+Middle Class  | █████████████████░░░  ~75-90%    (Fixed wages + state bills + scarce goods)
+Upper Class   | ██████████░░░░░░░░░░  ~40-60%    (Party/admin perks + non-cash access)
+Mixed Econ    | ██████████████░░░░░░  ~60-80%    (Market + welfare/tax buffer reference)
+~~~
+
+| Tier | Share Used | Food | Healthcare | Rent/Housing |
+| :--- | :---: | :---: | :---: | :---: |
+| **Lower Class** | `~85-100%+` | Rationed/Low | State/Basic | State/Crowded |
+| **Middle Class** | `~75-90%` | Rationed/Mixed | State/Basic | State/Assigned |
+| **Upper Class** | `~40-60%` | Priority/Spec | Priority/Spec | Special/Villa |
+| **Mixed Econ** | `~60-80%` | Mod-High | Mod/Public | Mod-Heavy |
+
+- **Capitalism:** + Innovation, choice, upside | - Housing, healthcare, inequality
+- **Mixed Econ:** + Practical trade-offs, market + buffer | - Policy drift, fiscal balancing
+- **Socialism:** + Safety nets, lower tail shock | - Tax drag, fiscal/aging strain
+- **Communism:** + Baseline guarantees | - Shortages, weak mobility
+
+</details>
 
 ---
 
