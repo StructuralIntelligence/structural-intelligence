@@ -38,9 +38,7 @@ Mixed Econ    | ██████████████░░░░░░  ~6
 ---
 
 ## Table of Contents
----
 
-## Table of Contents
 
 1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
 2. [Roots: Historical Origins, Post-Command Transition & EU Foundations & Variants](#2-roots-historical-origins-post-command-transition--eu-foundations--variants)
