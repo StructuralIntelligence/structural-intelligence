@@ -177,6 +177,7 @@ Applied at the end of every historical period or policy cycle:
 | **Lower-Income Population** | How do poverty/low-income rates and real benefit/pension/housing-support adequacy change under defined thresholds? | Keep distinct poverty/benefit/integration definitions separate; note provisional status, survey/tax basis, and cutoff dates. | | |
 | **Government** | How do national/regional/municipal revenues, public-service/social/pension/defense spending, fiscal balance, and debt evolve? | Separate national/regional/municipal budgets, pension/social funds, transfers, and debt/liabilities so totals are not inflated. | | |
 | **Businesses & Institutions** | How do global/export corporations, tech/service/industrial firms, SMEs, banks, pension funds, and unions/civic bodies share output, jobs, and credit? | Distinguish ownership/legal/institutional form from control; keep distinct series separate. | | |
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
