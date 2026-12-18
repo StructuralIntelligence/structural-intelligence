@@ -1,4 +1,156 @@
-<img width="1248" height="832" alt="china1" src="https://github.com/user-attachments/assets/694a22b4-be70-4ea0-a48d-8985424c6135" />
+CHINA ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY (1978–2018)
+
+Organization: Structural Intelligence LLC (structuralintelligence.llc)
+Forest / Grove Placement: Structural Intelligence Forest (Primary Subtree under Mixed Economic Systems, with comparative interfaces across State Planning / Tree of Communism & Market & Capital Formation / Tree of Capitalism) & Structural Evolution Grove (Applied National & Historical Case Study)
+Doctrine Status: Evidence-Refined Master Case Study — Permanent Tree Numbers Unassigned (Upper Class, Middle Class, Working Class, Lower-Income & Government Partially Populated; Businesses & Institutions Pending; Preserves Existing Core Doctrine Sequence)
+Last Updated: December 17, 2026
+Table of Contents
+
+    Case Study Scope & Structural Classification Rule
+    Roots: Historical Origins, Constitutional & Market Foundations & Variants
+    Trunk: Federal, Market & Institutional Mechanics
+    Branches: Six-Stratum Audit Across the China Economy (With Overlap Safeguard)
+    Core Rings: Historical Evolution Across Six Cycles
+    Fruit & Seeds: Measurable Outcomes & Structural Seeds
+    The Recursive Economic Cycle & Four Universal Diagnostic Questions
+    Visual Diagram Map & Documentary Prompt
+    China Stratum Audit Ledger
+
+1. Case Study Scope & Structural Classification Rule
+
+This case study examines the China Economic System (1978–2018) inside the Structural Intelligence Forest and Structural Evolution Grove. Rather than treating China's 1978–2018 transition as a static textbook model or a single unchanging formula, this study maps how Mixed Economic Systems (state-guided policy, public/SOE ownership, fiscal/budgetary steering, land/hukou rules, and social/poverty programs) interacted with State Planning / Tree of Communism legacies and Market & Capital Formation / Tree of Capitalism mechanisms (private/foreign enterprises, export/trade integration, urban real estate, and capital/asset accumulation).
+Governing Rules for This Case Study
+
+    Observable Outcomes Over Ideological Labels: Evaluate performance across output and productivity, real wages and purchasing power, wealth and income dispersion, poverty benchmarks, fiscal/debt trajectories, and institutional continuity rather than political slogans alone.
+    Separation of Growth, Distribution & Endurance: Rapid GDP/export growth and poverty reduction can coincide with rising inequality, housing/service gaps, or local fiscal/off-budget debt pressures—each dimension is tracked separately.
+    Separation of Income & Accumulated Wealth: Distinguish ongoing labor wages, salaries, business/proprietor income, and transfers from accumulated net wealth, real estate/home equity, equities/retirement holdings, and public/SOE balance sheets.
+    Anti-Double-Counting & Overlapping-Strata Safeguard: Because individuals and households frequently span more than one analytical category (such as an entrepreneur who is both a business owner and middle/upper class, or a public-sector/SOE worker who is also middle or working class), population headcount/share, income/consumption, and wealth/assets are recorded on separate ledgers. Each unit is assigned a primary ledger tag for additive totals while overlaps are documented explicitly without double-counting subgroups (such as migrant workers against total/urban employment), non-equivalent series, or corporate/public vs. household balance sheets.
+    Permanent Tree Numbers Unassigned: Preserves the established core doctrine sequence while subtrees and applied case studies are developed.
+
+2. Roots: Historical Origins, Constitutional & Market Foundations & Variants
+Core Root Dimensions
+
+    Preceding Economic Conditions: Centralized state planning, heavy-industry prioritization, rural communes, and hukou household registration separating urban and rural tiers. Under China's 2010 national poverty standard, rural poverty stood at 97.5% in 1978; under the World Bank international extreme poverty benchmark ($1.90/day PPP), 88.1% is retained as a provisional 1981 reference pending explicit source/methodology verification.
+    Adoption Pressures: Stagnation in household living standards, agricultural bottlenecks, fiscal strain, and recognition that strict central command alone was not delivering broad material prosperity.
+    Foundational Principles: Pragmatic "reform and opening up" (gaige kaifang)—testing market mechanisms, household incentives, special zones, and external trade while preserving dominant state/party political and strategic control.
+    Original Objectives: Lift agricultural and industrial output, expand export and investment capacity, modernize technology, and raise living standards without surrendering foundational state authority.
+
+Structural Variants & Policy Shifts Mapped on This Case Study
+
+    Market / Liberal Enterprise Orientation: Expanded private enterprises, joint ventures, foreign-invested firms, dual-track pricing transition, export-oriented manufacturing, and global trade integration (culminating in WTO entry in 2001).
+    Regulated / Mixed-Policy & Social-Buffer Orientation: Preserved collective rural land under household contract responsibility, SOE oversight, five-year plans, hukou registration rules, and poverty-reduction/fiscal programs alongside market pricing.
+    Crisis-Response & Industrial/Monetary Intervention Phases: Absorbed external shocks (1997–1998 Asian Financial Crisis, 2008 Global Financial Crisis, mid-2010s rebalancing) via fiscal/credit stimulus, infrastructure pushes, deleveraging/credit risk control, and targeted poverty programs.
+
+3. Trunk: Federal, Market & Institutional Mechanics
+
+    Ownership of Productive Resources: Shifted from near-total state/collective control toward a hybrid model: rural land remained collectively owned under household contract responsibility, while urban real estate, private enterprises, joint ventures, and foreign-invested firms expanded alongside state-owned enterprises (SOEs) in strategic sectors. Per Piketty, Yang, and Zucman, the public share of national wealth shifted from roughly 70% in 1978 to below 35% by 2015, while the national wealth-to-income ratio rose from 350% in 1978 to nearly 700% by 2015.
+    Government Authority: High central and local state steering power—exercised through five-year plans, industrial policy, fiscal budgets, land/hukou rules, SOE oversight, and state-backed banking. Central government fiscal revenue share rose from 15.5% in 1978 to 55.7% by 1994 following fiscal-system shifts, while local governments carried substantial spending responsibilities alongside revenue constraints and off-budget borrowing pressures noted in 2018 IMF research.
+    Market Mechanisms: Dual-track pricing in early reform gradually gave way to broader domestic product markets, export-oriented manufacturing, and global trade integration (culminating in WTO entry in 2001), paired with state-influenced credit and factor allocation.
+    Production & Distribution: Evolved from quota/ration-driven allocation to export-led manufacturing, infrastructure investment, urbanization, and growing domestic services/consumption.
+    Institutional Control: Coordinated by the Communist Party and state apparatus alongside central ministries, state-owned banks, SOE leadership, local governments competing for investment/GDP, and an increasingly influential private corporate sector.
+
+4. Branches: Six-Stratum Audit Across the China Economy (With Overlap Safeguard)
+Overlap & Accounting Protocol
+
+    Headcount vs. Income vs. Wealth: Never combine population shares, income/wage series, and net-worth/asset totals into a single composite metric. Supporting population-wide income figures (such as urban or rural disposable income across all residents) stay distinct from class-specific headcount definitions.
+    Primary vs. Secondary Tags: Assign each group or household a primary ledger tag for additive totals and note cross-stratum overlaps explicitly. Subgroups such as migrant workers are not added on top of total or urban employment headcounts, and distinct wage/earnings averages are not added together.
+    Nominal vs. Real: Flag nominal wages, incomes, fiscal revenues, and budget figures until adjusted for inflation, GDP normalization, regional cost-of-living differences, and explicit definition/benchmark dates.
+
+Six Strata Across the China Economy (1978–2018)
+
+    Upper Class: High-income earners, senior executives, major equity/property holders, and affluent insiders saw substantial relative and asset expansion. Under Piketty, Yang, and Zucman's estimates (1978–2015), the top 10% income share rose from 26% to 41% while the bottom 50% income share fell from 28% to 15%, alongside surging aggregate wealth relative to national income and a shrinking public share of national wealth.
+    Middle Class: Expanded substantially over the four decades—from 3% of the population in 2000 to approximately 707 million (over half the population) in 2018 under the CSIS/Pew consumption-based definition—accompanied by rising nominal urban disposable income (¥343.4 per person annually in 1978 to ¥39,251 in 2018) and rural disposable income (¥14,617 per person annually in 2018). Household survey evidence from 2002, 2007, 2013, and 2018 indicates that the expanding prosperous middle class contributed less to aggregate consumption growth than expected.
+    Working Class: By 2018, total employed population reached 775.86 million and urban employed population reached 434.19 million, alongside 288.36 million migrant workers (including 172.66 million employed outside their home locality), average migrant-worker monthly earnings of ¥3,721 (nominal, up 6.8% nominal from 2017–2018), average annual urban private-sector wages of ¥49,575 (nominal), and average annual urban non-private-sector wages of ¥82,461 (nominal). World Bank research highlights labor and capital reallocation as important contributors to growth while noting hukou restrictions as an obstacle to labor mobility and urban integration across housing, education, and social services; earlier real-wage series, SOE restructuring/displacement figures, and quantified hukou benefit/service gaps remain pending.
+    Lower-Income Population: Experienced historic extreme poverty reduction—with the World Bank confirming nearly 800 million people lifted out of poverty over roughly four decades and extreme poverty below 0.5% in 2018 under the $1.90 international benchmark—while keeping the 1978 national rural poverty figure (97.5%, 2010 standard) and the 1981 (88.1%) international figure clearly separated and marked provisional where pending source verification.
+    Government: Nominal fiscal revenue rose from ¥113.226 billion in 1978 to ¥521.81 billion in 1994, and by 2018 general public budget revenue reached ¥18.335 trillion against ¥22.091 trillion in general public budget expenditure, split into ¥8.545 trillion central budget revenue and ¥9.791 trillion local own-source budget revenue, alongside ¥6.510 trillion in government land-use-rights transfer revenue and ¥290 billion in state-capital operating budget revenue. Central fiscal revenue share moved from 15.5% (1978) to 55.7% (1994), while 2018 IMF research highlights substantial local-government spending burdens alongside revenue constraints and off-budget borrowing pressures—subject to GDP/inflation normalization and strict separation of general public budget, government-managed funds/land revenue, state-capital operating budget, transfers, and debt/liabilities.
+    Businesses & Institutions: Transitioned from state/collective monopolies to a hybrid structure of state-owned enterprises and private/foreign firms—requiring explicit series on state vs. private ownership, output, employment, and credit share through 2018 (pending).
+
+5. Core Rings: Historical Evolution Across Six Cycles (1978–2018)
+
+    Original Economic Structure (Late 1970s–Early 1980s): Launch of household responsibility system in agriculture, early price/enterprise experiments, and initial Special Economic Zones; government fiscal revenue at ¥113.226 billion (15.5% central share in 1978); nominal urban disposable income at ¥343.4 per person annually (1978); World Bank Gini index at 28.2 (1981); 1978 rural poverty at 97.5% (2010 national standard); 1981 international poverty at 88.1% (provisional).
+    Economic Expansion (1980s–2000s): Rapid industrialization, fiscal-system restructuring (government fiscal revenue at ¥521.81 billion and central revenue share at 55.7% by 1994), labor/capital reallocation, township/village enterprise growth, coastal export boom, WTO accession (2001), and massive urban/infrastructure expansion; World Bank Gini index at 32.2 (1990), No observation (2000), and 42.9 (2008); CSIS/Pew consumption-based middle class at 3% (2000).
+    Wealth Distribution (Across 1978–2018): Broad rise in nominal/real incomes and employment across cohorts—reaching 775.86 million total employed, 434.19 million urban employed, 288.36 million migrant workers (172.66 million outside home locality), ¥3,721 nominal monthly migrant earnings (+6.8% nominal YoY in 2017–2018), ¥49,575 nominal annual urban private-sector wage, ¥82,461 nominal annual urban non-private-sector wage, nominal urban disposable income of ¥39,251 and rural disposable income of ¥14,617 per person annually by 2018, and a CSIS/Pew consumption-based middle class of roughly 707 million (over half the population)—alongside shifting income inequality (World Bank Gini at 43.7 in 2010 and 38.5 in 2018), Piketty, Yang, and Zucman shifts through 2015 (top 10% income share 26% -> 41%, bottom 50% 28% -> 15%, national wealth-to-income 350% -> nearly 700%, public wealth share ~70% -> less than 35%), 2002–2018 survey findings on middle-class vs. aggregate consumption growth, and hukou frictions in mobility and service access.
+    Structural Drift (1990s–2010s): SOE restructuring and employment displacement, coastal-vs.-inland and urban-vs.-rural gaps, hukou barriers to full urban integration, local-government spending vs. own-source revenue mismatch and off-budget borrowing pressures (highlighted in 2018 IMF research), land-transfer reliance (¥6.510 trillion in 2018), rising property prices, credit/debt expansion, and environmental/resource strain.
+    Economic Crisis or Adaptation (1997–1998 Asian Financial Crisis, 2008 Global Financial Crisis, & Mid-2010s Rebalancing): Absorbed external shocks via fiscal/credit stimulus, infrastructure pushes, and structural adjustments toward domestic demand, deleveraging/credit risk control, and poverty programs.
+    Stabilization, Transformation, or Collapse (By 2018): Reached upper-middle-income scale, recorded ¥18.335 trillion general public budget revenue against ¥22.091 trillion expenditure (¥8.545 trillion central and ¥9.791 trillion local own-source revenue, plus ¥6.510 trillion land-use-rights transfer revenue and ¥290 billion state-capital operating budget revenue), brought extreme poverty under the World Bank $1.90 international benchmark below 0.5% by 2018, and maintained high institutional continuity, while carrying forward local fiscal/off-budget debt pressures, inequality, demographic aging, hukou/service gaps, and external trade friction as new structural pressures.
+
+6. Fruit & Seeds: Measurable Outcomes & Structural Seeds (1978–2018)
+Fruit (Observed Cycle Results)
+
+    Wealth Concentration: Piketty, Yang, and Zucman (1978–2015, original definitions; endpoints at 2015, not 2018): top 10% income share 26% -> 41%, bottom 50% income share 28% -> 15%, national wealth-to-income ratio 350% -> nearly 700%, public wealth share ~70% -> less than 35% (tracked separately from income).
+    Income Distribution: World Bank Gini index (0–100 scale via FRED): 28.2 (1981), 32.2 (1990), No observation (2000), 42.9 (2008), 43.7 (2010), 38.5 (2018), with explicit benchmark definitions noted.
+    Purchasing Power: Nominal urban disposable income rose from ¥343.4 (1978) to ¥39,251 (2018) per person annually and rural disposable income reached ¥14,617 (2018) per person annually (all nominal figures require inflation adjustment; covers all residents rather than middle class exclusively).
+    Living Standards: Historic poverty reduction (~800 million lifted out of poverty over roughly four decades; 97.5% rural in 1978 under China's 2010 standard; less than 0.5% in 2018 under $1.90 PPP; 88.1% in 1981 provisional) alongside hukou-linked differences in housing, education, and social-service integration.
+    Social Mobility: Middle class grew from 3% (2000) to roughly 707 million (over half the population, 2018, CSIS/Pew consumption-based), while 2002–2018 surveys showed modest aggregate consumption lift and hukou rules constrained mobility.
+    Government Stability: Nominal fiscal revenue moved from ¥113.226B (1978) to ¥521.81B (1994), central share 15.5% -> 55.7%, and 2018 general public budget revenue/expenditure stood at ¥18.335T / ¥22.091T (plus ¥6.510T land-transfer and ¥290B state-capital revenues), tempered by 2018 IMF local off-budget borrowing warnings.
+    Economic Productivity & Endurance: Total employed 775.86M and urban employed 434.19M in 2018; 288.36M migrant workers (172.66M outside home locality) at ¥3,721/month nominal (+6.8% YoY); urban private wages ¥49,575 and non-private wages ¥82,461 nominal; growth, distribution, and endurance tracked separately.
+
+Seeds (Continuation & Transition Inputs)
+
+    Institutional & Legal Seeds: State-guided mixed market rules, SOE/party-state coordination, five-year planning, WTO/trade architecture, and hukou/land-tenure frameworks carried forward.
+    Balance-Sheet & Distributional Seeds: Local fiscal/off-budget debt pressures, land-transfer reliance, credit/debt leverage, real-estate dependence, and wealth/regional disparities inherited by post-2018 cycles.
+    Policy & Technological Seeds: Rebalancing toward domestic consumption, deleveraging/credit controls, demographic aging, industrial/technological upgrading, and heightened external trade/geopolitical friction.
+
+7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
+The Recursive Economic Cycle Applied to China (1978–2018)
+
+    Economic Conditions (1978 scarcity & reform pressure) -> Economic System (State-guided mixed market transition) -> Policies & Institutions (De-collectivization, SEZs, 1994 fiscal shift, SOE/market reforms, WTO, hukou & credit rules) -> Production (Surging agricultural, manufacturing & export output + labor/capital reallocation) -> Wealth Distribution (Broad employment/income gains, middle-class growth, wage & central-local fiscal shifts + shifting Gini, top/bottom income shares & wealth-to-income ratio) -> Social & Economic Outcomes (Historic poverty drop, middle-class expansion with modest aggregate consumption lift, hukou/service & local fiscal/off-budget debt/inequality strain) -> New Conditions (Higher baseline income, urban scale, fiscal/debt & structural imbalances) -> Economic Conditions (Post-2018 starting baseline)
+
+Each pass around the cycle modifies real economic, fiscal, and distributional conditions, setting the starting baseline for the next cycle.
+Four Universal Diagnostic Questions
+
+Applied at the end of the 1978–2018 cycle:
+
+    Who gained? Almost every stratum gained in absolute material terms relative to 1978, with nearly 800 million exiting poverty over roughly four decades, a middle class expanding to roughly 707 million (over half the population by 2018 under the CSIS/Pew consumption-based measure), millions moving into urban and industrial/service employment with rising nominal earnings, central fiscal share rising from 15.5% (1978) to 55.7% (1994) alongside large 2018 public/land budget revenues, and upper-income/asset holders and export/urban hubs capturing substantial relative wealth and income gains.
+    Who lost? Relative standing, job security, or fair access was strained by SOE restructuring and displacement, by hukou barriers affecting labor mobility and urban access to housing, education, and social services (including among the 288.36 million migrant workers and 172.66 million working outside their home locality), by local-government spending vs. revenue constraints and off-budget borrowing pressures, by higher cost burdens, and by lagging regions.
+    Who controlled the resources? The state and ruling party retained core authority over land, fiscal/budgetary frameworks, strategic industries, state banks, and macro policy (including institutional rules such as hukou), while private/foreign firms and market mechanisms expanded significantly across production, employment, and wealth creation.
+    Did the system become more stable or less stable? Through 2018, the system showed strong institutional continuity and shock-absorption capacity while generating new internal and external stresses—including local fiscal/off-budget borrowing pressures alongside expanded nominal fiscal capacity, debt, inequality, property/demographic shifts, consumption composition, hukou/service gaps, and trade friction—that reshaped the conditions of subsequent cycles.
+
+8. Visual Diagram Map & Documentary Prompt
+ASCII Subtree Map: China Economic System (1978–2018)
+
+           [ CANOPY: MIXED MARKET TRANSITION, STATE STEERING & STRUCTURAL ENDURANCE ]
+    Export/Scale & Poverty Drop  |  Inequality, Hukou & Land Drift  |  Crisis & Rebalancing Pivots
+                                               ▲
+                                               │ (New Conditions feed back)
+         ┌─────────────────────────────────────┼─────────────────────────────────────┐
+         ▼                                     ▼                                     ▼
+ [ MARKET & CAPITAL CORE ]             [ MIXED / STATE-GUIDED CORE ]          [ CRISIS & POLICY STEERING ]
+  • Private/foreign firms & SEZs       • Central/local budgets & SOEs       • 1997–98, 2008 & stimulus pivots
+  • WTO & export manufacturing         • Land tenure & hukou rules          • Deleveraging & credit controls
+  • Dual-track pricing transition      • 1994 fiscal-share shift            • Poverty & rebalancing programs
+         │                                     │                                     │
+         └─────────────────────────────────────┼─────────────────────────────────────┘
+                                               │
+            [ BRANCHES: SIX STRATA (Overlap Safeguard: Headcount / Income / Wealth) ]
+     Upper Class  •  Middle Class  •  Working Class  •  Lower-Income  •  Government  •  Business/Institutions
+                                               ▲
+                                               │
+            [ CORE RINGS: Original Structure -> Expansion -> Wealth Distribution ->
+                       Structural Drift -> Crisis/Adaptation -> Stabilization/Transformation/Collapse ]
+                                               ▲
+                                               │
+               [ TRUNK: Ownership • Authority • Markets • Production • Institutions ]
+                                               ▲
+                                               │
+               [ ROOTS: Preceding Conditions • Pressures • Principles • Objectives ]
+                                               ▲
+                                               │
+       [ RECURSIVE LOOP: Economic Conditions -> System -> Policies/Institutions ->
+          Production -> Wealth Distribution -> Social & Economic Outcomes -> New Conditions -> Economic Conditions ]
+
+Documentary Visual Prompt (16:9 — Bing Image Creator / Video Slide)
+
+    16:9 cinematic documentary illustration in the style of a Structural Intelligence Forest poster, showing "CHINA ECONOMIC SYSTEM (1978–2018)" rising from rich dark soil in a wide mountain valley at dawn. Glowing roots form a circular "RECURSIVE ECONOMIC CYCLE" feeding up into a sturdy trunk labeled "MIXED MARKET ARCHITECTURE" with core rings along the trunk. Six branches spread out labeled "UPPER CLASS", "MIDDLE CLASS", "WORKING CLASS", "LOWER-INCOME", "GOVERNMENT", and "BUSINESSES & INSTITUTIONS". The upper canopy branches into three distinct boughs labeled "MARKET CORE", "STATE STEERING", and "GROWTH VS DRIFT", with returning arrows showing "NEW CONDITIONS" feeding back into "ECONOMIC CONDITIONS". Crisp, bold, legible typography, rich natural lighting, high-detail editorial poster art, no watermarks.
+
+9. China Stratum Audit Ledger
+Structural Stratum 	Primary Metric / Question 	Overlap & Accounting Note 	Observed Shift (Gain / Hold / Strain / Loss) 	Documented Evidence & Source (Dates, Units & Definitions)
+Upper Class 	How do top incomes, equity/property wealth, and return shares evolve (1978–2015)? 	Separate wealth/assets from income; avoid double-counting corporate equity, executive pay, and overlapping roles. 	Gain (relative/asset share) / Strain (dispersion) 	Piketty, Yang, & Zucman (1978–2015; endpoints at 2015, not 2018): top 10% income 26% -> 41%, bottom 50% 28% -> 15%, wealth/income 350% -> ~700%, public wealth share ~70% -> less than 35%.
+Middle Class 	How do consumption-based class size (2000–2018) and supporting disposable income shift? 	Keep urban/rural all-resident disposable income separate from class headcount; adjust nominal figures for inflation. 	Gain (size) / Hold-Strain (consumption lift) 	CSIS/Pew consumption-based middle class: 3% (2000) -> ~707M (2018, >50% pop.). Nominal disposable income/yr: urban ¥343.4 (1978) -> ¥39,251 (2018); rural ¥14,617 (2018). Surveys (2002, 2007, 2013, 2018): modest aggregate consumption lift.
+Working Class 	How do employment headcounts, migrant earnings, and hukou access evolve through 2018? 	Migrant workers (288.36M) are a subgroup, not added to total/urban employment; do not sum separate wage averages. 	Gain (employment/nominal pay) / Strain (hukou/SOE) 	2018: total employed 775.86M, urban 434.19M, migrant 288.36M (172.66M outside home locality); migrant pay ¥3,721/mo (+6.8% YoY); urban private ¥49,575/yr, non-private ¥82,461/yr. World Bank hukou/reallocation notes; earlier real wages, SOE displacement & benefit gaps pending.
+Lower-Income Population 	How do poverty rates and headcount reductions shift across defined benchmarks? 	Keep distinct poverty lines separate; mark provisional figures and survey/cutoff dates explicitly. 	Gain (poverty reduction) / Provisional (1981) 	World Bank: ~800M lifted out of poverty (~4 decades), less than 0.5% at $1.90 PPP (2018). 1978 rural: 97.5% (2010 national line). 1981: 88.1% ($1.90 line, provisional pending source verification).
+Government 	How do fiscal revenues, central/local shares, budgets, and off-budget pressures evolve? 	Keep general budget, land-transfer funds, state-capital budget, transfers, and debt separate; normalize for GDP/inflation. 	Gain (capacity) / Strain (local/off-budget) 	Fiscal revenue: ¥113.226B (1978) -> ¥521.81B (1994); central share 15.5% -> 55.7%. 2018: general revenue ¥18.335T, expenditure ¥22.091T (central ¥8.545T, local own-source ¥9.791T), land transfers ¥6.510T, state-capital ¥290B. IMF (2018) notes local off-budget borrowing pressures.
+Businesses & Institutions 	How do SOE, private, and foreign firms shape ownership, jobs, and credit through 2018? 	Distinguish legal/ownership form from control; keep corporate assets separate from household net worth. 	Pending 	State vs. private ownership, output, employment, and credit share series through 2018 pending.<img width="1248" height="832" alt="china1" src="https://github.com/user-attachments/assets/694a22b4-be70-4ea0-a48d-8985424c6135" />
 
 # CASE STUDY #1 (EVIDENCE-REFINED MASTER): CHINA — FROM CENTRAL PLANNING TO A MIXED MARKET ECONOMY (1978–2018)
 **Framework:** The Tree of Economic Systems (Structural Intelligence Forest)  
