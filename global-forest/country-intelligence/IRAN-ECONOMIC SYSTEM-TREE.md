@@ -174,6 +174,7 @@ Applied at the end of every historical period or policy cycle:
 | **Lower-Income Population** | How do poverty/hardship rates and real cash-transfer/subsidy/pension floor adequacy change under defined thresholds? | Keep distinct poverty/transfer/subsidy definitions separate; note provisional status, survey/budget basis, and cutoff dates. | | |
 | **Government** | How do oil/tax/other revenues, public-wage/subsidy/transfer/capital spending, budget/monetary imbalances, and public assets evolve? | Separate government budgets, pension/social funds, state/para-statal entities, transfers, and liabilities so totals are not inflated. | | |
 | **Businesses & Institutions** | How do state-owned and para-statal/foundation enterprises, private firms/bazaars/SMEs, banks, and institutions share output, jobs, and trade? | Distinguish state/para-statal vs. private ownership/control and oil vs. non-oil/informal activity from household wealth; keep distinct series separate. | | |
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
