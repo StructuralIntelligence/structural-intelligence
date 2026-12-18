@@ -27,8 +27,8 @@
 
 The Olympic Games are a recurring international multi-sport event bringing together athletes and nations from around the world across summer and winter editions.
 ```[cite: 10]
-Create GLOBAL-EVENT-000002 Olympic Games
-Move Olympic Games into Sporting Events
+
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
@@ -43,6 +43,10 @@ Divisions
 * **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
 * **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
 * **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+
+Create GLOBAL-EVENT-000002 Olympic Games
+Move Olympic Games into Sporting Events
+
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
