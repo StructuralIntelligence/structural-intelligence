@@ -21,7 +21,8 @@ Global sporting competitions, championships, tournaments, races, and recurring a
 * Daytona 500
 * Wimbledon
 * Tour de France
-* Indianapolis 500 
+* Indianapolis 500
+* 
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
