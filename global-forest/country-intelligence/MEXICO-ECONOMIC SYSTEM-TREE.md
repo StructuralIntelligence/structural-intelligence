@@ -1,3 +1,5 @@
+<img width="1248" height="832" alt="mexico4" src="https://github.com/user-attachments/assets/65c27004-3f6d-47e3-b1e1-6869a2be8fbd" />
+
 # MEXICO ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
 **Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)  
