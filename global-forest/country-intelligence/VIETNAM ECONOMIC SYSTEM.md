@@ -185,8 +185,6 @@ Applied at the end of every historical period or policy cycle:
 |**Government**|How do state/tax/customs revenues, public-investment/wage/social spending, fiscal balance/debt, and public/SOE assets evolve?|Separate budgets, social-insurance funds, SOEs, transfers, and debt/liabilities so totals are not inflated.|||
 |**Businesses \& Institutions**|How do FDI/export firms, domestic private companies/SMEs/households, SOEs, banks, and institutions share output, jobs, and trade?|Distinguish FDI vs. domestic private vs. state ownership/control from household wealth; keep distinct series separate.|||
 
-
-
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
