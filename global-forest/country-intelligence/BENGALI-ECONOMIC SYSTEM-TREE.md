@@ -174,6 +174,7 @@ Applied at the end of every historical period or institutional cycle:
 | **Lower-Income & Marginally Served** | How do Bengali/Bangla educational/literacy access, affordable media/connectivity, and mobility opportunities change under defined thresholds? | Keep distinct literacy/access/threshold definitions separate; note provisional status, geographic scope, and cutoff dates. | | |
 | **Government & Public Institutions** | How do public cultural/educational budgets, curriculum/official-use policies, academies/broadcasters, and archives evolve? | Separate national/state budgets, public broadcasters/academies, transfers, and public assets so totals are not inflated. | | |
 | **Businesses, Media & Civic Institutions** | How do publishers, broadcasters/digital platforms, creators, schools, and civic/diaspora bodies share output, jobs, and reach? | Distinguish commercial/public/civic ownership and platform/print channels from household assets; keep distinct series separate. | | |
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
