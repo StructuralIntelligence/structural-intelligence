@@ -191,7 +191,8 @@ Macy's Thanksgiving Parade
     ├── Moderate physical/spatial resilience constrained by dense city streets and fixed event corridors
     └── Overall resilience is strong when communications, weather monitoring, and crowd/access controls stay synchronized
 
-    Divisions
+
+   Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
 * 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
