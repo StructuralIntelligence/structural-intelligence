@@ -11,7 +11,7 @@
 ---
 
 <details open>
-<summary><strong> — Disposable Income &amp; System Trade-Offs</strong> <em>(Illustrative Model — click to toggle)</em></summary>
+<summary><strong>Disposable Income &amp; System Trade-Offs</strong> <em>(Illustrative Model — click to toggle)</em></summary>
 
 > Illustrative command-economy model: Replace with dated archival/state-budget figures when available.
 
