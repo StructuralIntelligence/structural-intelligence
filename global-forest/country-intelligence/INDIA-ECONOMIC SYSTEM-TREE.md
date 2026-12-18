@@ -173,3 +173,21 @@ Applied at the end of every historical period or policy cycle:
 | **Lower-Income Population** | How do poverty/deprivation/vulnerability rates and real welfare/food/transfer/wage floor adequacy change under defined thresholds? | Keep distinct poverty/consumption/transfer definitions separate; note provisional status, state/household scope, and cutoff dates. | | |
 | **Government** | How do union/state/GST/PSU revenues, capex/welfare/subsidy/wage/debt-service spending, fiscal balance, and debt evolve? | Separate union/state/local budgets, PSUs, transfers, and debt/liabilities so totals are not inflated. | | |
 | **Businesses & Institutions** | How do conglomerates/PSUs, IT/service/export/manufacturing firms, MSMEs/informal/farm units, banks, and institutions share output, jobs, and investment? | Distinguish ownership/size/sector structure (PSU vs. conglomerate vs. MSME/informal) from household wealth; keep distinct series separate. | | |
+Divisions
+* 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
+* 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
+* 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
+* 📖 [Atlas Library](https://structuralintelligence.llc/atlas-library)
+* 🚀 [Rare Air Overview](https://structuralintelligence.llc/rareair-overview)
+* 🛡 [CrownShield Overview](https://structuralintelligence.llc/crownshield-overview)
+* ⚙ [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
+* 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
+* 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
+* 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
+* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+* 
