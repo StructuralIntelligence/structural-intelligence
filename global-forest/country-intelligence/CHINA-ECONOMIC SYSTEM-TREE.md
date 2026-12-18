@@ -9,24 +9,29 @@
 **Repository Links:** [Country Intelligence Index](./README.md) · [Tree of Economic Systems](../Structural-Evolution-Grove/THE-TRE-OF-ECONOMIC%20SYSTEMS.md) · [GitHub Branch (`Structural-Intelligence-Global`)](https://github.com/StructuralIntelligence/structural-intelligence/tree/Structural-Intelligence-Global/global-forest/country-intelligence)
 ---
 
-<details open>
-<summary><strong>At a Glance: Disposable Income Consumed &amp; System Trade-Offs</strong> <em>(Illustrative Model — click to toggle)</em></summary>
+---
 
-> Customize per file: Replace bars and tags with dated local/OECD/Eurostat/World Bank data when available.
+<details open>
+<summary><strong>Disposable Income &amp; System Trade-Offs</strong> <em>(Illustrative Model — click to toggle)</em></summary>
+
+> Illustrative command-economy model: Replace with dated archival/state-budget figures when available.
 
 ~~~text
-Lower Class   | ████████████████████  ~85-100%+  (Food + rent/utilities)
-Middle Class  | ███████████████░░░░░  ~65-80%    (Housing/mortgage + taxes + care)
-Upper Class   | ██████░░░░░░░░░░░░░░  ~20-40%    (Discretionary + wealth retention)
+Lower Class   | ████████████████████  ~85-100%+  (State housing/rations + queues/scarcity)
+Middle Class  | █████████████████░░░  ~75-90%    (Fixed wages + state bills + scarce goods)
+Upper Class   | ██████████░░░░░░░░░░  ~40-60%    (Party/admin perks + non-cash access)
+Mixed Econ    | ██████████████░░░░░░  ~60-80%    (Market + welfare/tax buffer reference)
 ~~~
 
 | Tier | Share Used | Food | Healthcare | Rent/Housing |
 | :--- | :---: | :---: | :---: | :---: |
-| Lower Class | `~85-100%+` | Heavy | Heavy/Risk | Heavy |
-| Middle Class | `~65-80%` | Moderate | Mod-Heavy | Heavy |
-| Upper Class | `~20-40%` | Light | Light/Opt | Light/Owned |
+| **Lower Class** | `~85-100%+` | Rationed/Low | State/Basic | State/Crowded |
+| **Middle Class** | `~75-90%` | Rationed/Mixed | State/Basic | State/Assigned |
+| **Upper Class** | `~40-60%` | Priority/Spec | Priority/Spec | Special/Villa |
+| **Mixed Econ** | `~60-80%` | Mod-High | Mod/Public | Mod-Heavy |
 
 - **Capitalism:** + Innovation, choice, upside | - Housing, healthcare, inequality
+- **Mixed Econ:** + Practical trade-offs, market + buffer | - Policy drift, fiscal balancing
 - **Socialism:** + Safety nets, lower tail shock | - Tax drag, fiscal/aging strain
 - **Communism:** + Baseline guarantees | - Shortages, weak mobility
 
@@ -34,7 +39,6 @@ Upper Class   | ██████░░░░░░░░░░░░░░  ~2
 
 ---
 
-## Table of Contents
 ## Table of Contents
 
 1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
