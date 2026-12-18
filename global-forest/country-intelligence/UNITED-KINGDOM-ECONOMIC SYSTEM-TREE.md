@@ -174,6 +174,7 @@ Applied at the end of every historical period or policy cycle:
 | **Lower-Income Population** | How do poverty/low-income rates and real benefit/pension floor adequacy change under defined thresholds? | Keep distinct poverty/benefit definitions separate; note provisional status, survey/tax basis, and cutoff dates. | | |
 | **Government** | How do central/devolved/local revenues, health/welfare/pension/debt-interest spending, debt/deficits, and public assets evolve? | Separate budgets, social/pension funds, transfers, and debt/liabilities so totals are not inflated. | | |
 | **Businesses & Institutions** | How do corporations, financial/business-service firms, SMEs/sole traders, utilities, banks, and pension funds share output, jobs, and credit? | Distinguish ownership/legal/institutional form from control; keep distinct series separate. | | |
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
