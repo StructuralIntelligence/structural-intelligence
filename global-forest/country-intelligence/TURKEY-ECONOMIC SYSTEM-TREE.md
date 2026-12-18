@@ -174,6 +174,7 @@ Applied at the end of every historical period or policy cycle:
 | **Lower-Income Population** | How do poverty/deprivation rates and real pension/benefit/minimum-wage floor adequacy change under defined thresholds? | Keep distinct poverty/benefit/deprivation definitions separate; note provisional status, household/regional scope, and cutoff dates. | | |
 | **Government** | How do tax/indirect/SOE revenues, public-investment/wage/pension/social/debt-service spending, fiscal balance, and debt evolve? | Separate central/provincial/municipal budgets, social/pension funds, SOEs, transfers, and debt/liabilities so totals are not inflated. | | |
 | **Businesses & Institutions** | How do holding groups/export firms, SMEs/informal/construction/tourism/farm businesses, SOEs, banks, and institutions share output, jobs, and trade? | Distinguish ownership/size/control (holding/export vs. SME/informal, private vs. SOE) from household wealth; keep distinct series separate. | | |
+
 Divisions
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
