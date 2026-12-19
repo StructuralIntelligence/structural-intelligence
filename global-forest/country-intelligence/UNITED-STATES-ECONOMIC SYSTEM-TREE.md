@@ -1,18 +1,84 @@
 <img width="1248" height="832" alt="usa2" src="https://github.com/user-attachments/assets/6125ac04-65df-4c88-86d7-8434247ca12f" />
 
-
-
 # UNITED STATES ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
 **Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)  
 **Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *The Tree of Capitalism* & *Mixed Economic Systems*) & Structural Evolution Grove (Applied National & Historical Case Study)  
 **Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)  
-**Last Updated:** December 17, 2026
+**Last Updated:** December 18, 2026
+
+---
+
+## SECTION 0: WHAT DOES THIS ECONOMIC SYSTEM MEAN FOR ORDINARY PEOPLE?
+
+The United States produces enormous economic wealth, but how much of that prosperity reaches ordinary households after they pay for daily life? In plain terms, the U.S. runs a **mixed capitalist economy**: private companies, banks, and stock markets drive most business and innovation, while federal, state, and local governments set laws, collect taxes, build roads and schools, and run programs like Social Security, Medicare, and Medicaid.
+
+### 1. How much money do people make?
+Official 2025 U.S. government data shows a wide gap across consumer-unit income groups, alongside a separate national household median reference:
+* **Lower-income consumer units (lowest 20%):** $18,125 average annual income before taxes ([BLS 2025 Table 1101](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-income-quintiles-before-taxes-2025.xlsx); [BLS 2025 Consumer Expenditure Release](https://www.bls.gov/news.release/archives/cesan_10292026.htm)).
+* **Middle-income consumer units (third 20% quintile):** $78,584 average annual income before taxes ([BLS 2025 Table 1101](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-income-quintiles-before-taxes-2025.xlsx); [BLS Aggregate Group Share Tables](https://www.bls.gov/cex/tables/calendar-year/aggregate-group-share/cu-income-quintiles-before-taxes-2025.xlsx)). *(Separate national reference: Census Bureau 2025 median household income is $87,460 per [Census Income Report P60-289](https://www.census.gov/library/publications/2026/demo/p60-289.html).)*
+* **Upper-income consumer units (highest 20%):** $286,188 average annual income before taxes ([BLS 2025 Table 1101](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-income-quintiles-before-taxes-2025.xlsx); [BLS 2025 Consumer Expenditure Release](https://www.bls.gov/news.release/archives/cesan_10292026.htm)).
+
+### 2. Where does their money go?
+BLS 2025 Consumer Expenditure Survey averages show very different income-to-spending gaps across the three quintiles (differences are not verified savings or after-tax disposable income):
+* **Lowest 20%:** $18,125 pre-tax income vs. $37,935 total reported spending (**209.34%** of pre-tax income) = **−$19,810** shortfall (**−109.34%** vs. pre-tax income).
+* **Third 20% (middle):** $78,584 pre-tax income vs. $68,983 total reported spending (**87.78%** of pre-tax income) = **+$9,601** difference (**+12.22%** vs. pre-tax income).
+* **Highest 20%:** $286,188 pre-tax income vs. $159,512 total reported spending (**55.74%** of pre-tax income) = **+$126,676** difference (**+44.26%** vs. pre-tax income).
+
+**Verified 2025 National Expenditure Reference (separate from income-quintile breakdowns):** Per [BLS 2025 Consumer Expenditure Release](https://www.bls.gov/news.release/archives/cesan_10292026.htm) and [BLS 2025 Table 1101](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-income-quintiles-before-taxes-2025.xlsx), national shares of total average annual expenditures are **Housing 33.9%**, **Transportation 16.5%**, **Food 13.0%**, and **Personal insurance and pensions 12.4%**.
+
+**Verified 2025 Quintile Food Shares (Share of Each Quintile's Total Expenditures):** In [BLS 2025 Table 1101](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-income-quintiles-before-taxes-2025.xlsx), Food is **13.6%** of expenditures ($5,156) for the lowest 20%, **14.1%** ($9,701) for the third 20%, and **11.5%** ($18,415) for the highest 20%.
+
+### 3. How much money is left?
+The three mandatory horizontal bar charts below use **one consistent measurement scale**: every bar is a percentage of that group's **average annual pre-tax income** (100.00% = 30 blocks, so each block = 3.33% of pre-tax income; bars above 100% are capped at 30 blocks with exact percentages noted). **Taxes Paid** are excluded from the expenditure bars to avoid double-counting. Where exact 2025 quintile-level means exist in [BLS 2025 Table 1101](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-income-quintiles-before-taxes-2025.xlsx), Food is shown as a **verified % of pre-tax income**; Housing, Healthcare, Transportation, and Other Expenses remain **ESTIMATE / ILLUSTRATIVE** until all sub-lines are extracted from the workbook.
+
+```text
+LOWER-INCOME HOUSEHOLDS (Lowest 20%: $18,125 pre-tax income; scale = % of pre-tax income; taxes separate)
+Food (ver.)    |█████████░░░░░░░░░░░░░░░░░░░░░|  28.45% ($5,156 / $18,125; 13.6% of exp.)
+Housing        |██████████████████░░░░░░░░░░░░|  70.95% (estimate; share of pre-tax income)
+Healthcare     |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  20.93% (estimate; share of pre-tax income)
+Transportation |██████░░░░░░░░░░░░░░░░░░░░░░░░|  34.54% (estimate; share of pre-tax income)
+Other Exp.     |████████████████░░░░░░░░░░░░░░|  54.47% (estimate; combined exp. = 209.34%)
+Shortfall      |██████████████████████████████| -109.34% (-$19,810 shortfall; separate bar, not an expense)
+
+MIDDLE-INCOME HOUSEHOLDS (Third 20%: $78,584 pre-tax income; scale = % of pre-tax income; taxes separate)
+Food (ver.)    |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  12.34% ($9,701 / $78,584; 14.1% of exp.)
+Housing        |█████████░░░░░░░░░░░░░░░░░░░░░|  29.85% (estimate; share of pre-tax income)
+Healthcare     |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   7.03% (estimate; share of pre-tax income)
+Transportation |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.49% (estimate; share of pre-tax income)
+Other Exp.     |███████░░░░░░░░░░░░░░░░░░░░░░░|  24.07% (estimate; combined exp. = 87.78%)
+Money Left     |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  12.22% (+$9,601 diff. vs. pre-tax income)
+
+UPPER-INCOME HOUSEHOLDS (Highest 20%: $286,188 pre-tax income; scale = % of pre-tax income; taxes separate)
+Food (ver.)    |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   6.43% ($18,415 / $286,188; 11.5% of exp.)
+Housing        |██████░░░░░░░░░░░░░░░░░░░░░░░░|  18.89% (estimate; share of pre-tax income)
+Healthcare     |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.90% (estimate; share of pre-tax income)
+Transportation |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|   9.19% (estimate; share of pre-tax income)
+Other Exp.     |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  17.33% (estimate; combined exp. = 55.74%)
+Money Left     |█████████████░░░░░░░░░░░░░░░░░|  44.26% (+$126,676 diff. vs. pre-tax income)
+```
+
+### 4. Who owns the wealth?
+Private households, corporations, and asset managers hold most U.S. business equity, real estate, and financial wealth, with heavy concentration in top wealth tiers tracked by the [Federal Reserve Distributional Financial Accounts](https://www.federalreserve.gov/releases/z1/dataviz/dfa/index.html). Public infrastructure, parks, schools, and federal/state balance sheets belong to the public.
+
+### 5. What does the government provide?
+Federal, state, and local governments provide public education, roads, defense, courts, and social-insurance and transfer programs analyzed by the [Congressional Budget Office Income Distribution](https://www.cbo.gov/topics/income-distribution). In 2025, Census reporting also recorded a **10.2%** official poverty rate, **13.1%** supplemental poverty rate, and **7.9%** uninsured rate (**26.7 million** people) ([Census Poverty & Health Insurance Release](https://www.census.gov/newsroom/press-releases/2026/income-poverty-health-insurance-coverage.html)).
+
+### 6. Which economic system delivers better results?
+Observed U.S. outcomes (large output, high median income, steep upper-tier wealth, and lower-tier spending shortfalls) must be separated from general system traits:
+* **Mixed economies (like the U.S.):** Pair market pricing and capital formation with taxes, regulation, and transfers; they sustain innovation and scale, while leaving housing, healthcare, and debt pressures uneven.
+* **Capitalism:** Emphasizes private property and equity markets; strong on productivity and investment, but prone to wealth concentration and care-cost gaps.
+* **Socialism:** Expands public ownership or universal tax-funded services; can lower out-of-pocket care barriers, though often constrained by tax limits and fiscal trade-offs.
+* **Communism:** Centralizes major assets and planning under state control; historically associated with limited price signals, consumer rationing, and sluggish adaptation.
+
+### 7. The Bottom Line
+The U.S. generates massive output and a $78,584 third-quintile pre-tax income ($87,460 Census median household income), yet the lowest 20% reports spending ($37,935) equal to 209.34% of pre-tax income ($18,125)—a −$19,810 (−109.34%) shortfall—while the third quintile shows +$9,601 (+12.22%) and the top quintile shows +$126,676 (+44.26%). Section 0 keeps all three charts on one shared pre-tax-income scale while separating observed facts from system interpretation.
 
 ---
 
 ## Table of Contents
 
+0. [Section 0: What Does This Economic System Mean for Ordinary People?](#section-0-what-does-this-economic-system-mean-for-ordinary-people)
 1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
 2. [Roots: Historical Origins, Constitutional & Market Foundations & Variants](#2-roots-historical-origins-constitutional--market-foundations--variants)
 3. [Trunk: Federal, Market & Institutional Mechanics](#3-trunk-federal-market--institutional-mechanics)
@@ -33,7 +99,7 @@ This case study examines the **United States Economic System** inside the **Stru
 * **Observable Outcomes Over Ideological Labels:** Evaluate performance across output and productivity, real wages and purchasing power, wealth and income dispersion, housing/healthcare/education affordability, fiscal/debt trajectories, and institutional stability rather than political slogans alone.
 * **Separation of Growth, Distribution & Endurance:** GDP growth, technological innovation, or equity-market gains can coincide with widening wealth concentration, housing or care-cost strain, rising public/private debt, or regional/industrial displacement—each dimension is tracked separately.
 * **Separation of Income & Accumulated Wealth:** Distinguish ongoing labor wages, salaries, business/proprietor income, and government transfers from accumulated net wealth, real estate/home equity, equities/retirement holdings, and institutional/public balance sheets.
-* **Anti-Double-Counting & Overlapping-Strata Safeguard:** Because households, workers, business owners, investors, and public entities frequently span multiple positions (such as a household earning wage/salary income while holding retirement/index funds or home equity, or an owner-operator earning both business and labor income), **population headcount/share**, **income/consumption**, and **wealth/assets** are recorded on separate ledgers. Each unit is assigned a **primary ledger tag** for additive totals while overlaps are documented explicitly without double-counting population, subgroups, non-equivalent series, or corporate/public vs. household balance sheets.
+* **Anti-Double-Counting & Overlapping-Strata Safeguard:** Because households, workers, business owners, investors, and public entities frequently span multiple positions (such as a household earning wage/salary income while holding retirement/index funds or home equity, or an owner-operator earning both business and labor income), population headcount/share, income/consumption, and wealth/assets are recorded on separate ledgers. Each unit is assigned a primary ledger tag for additive totals while overlaps are documented explicitly without double-counting population, subgroups, non-equivalent series, or corporate/public vs. household balance sheets.
 * **Permanent Tree Numbers Unassigned:** Preserves the established core doctrine sequence while subtrees and applied case studies are developed.
 
 ---
@@ -169,28 +235,27 @@ Applied at the end of every historical period or policy cycle:
 
 | Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Upper Class** | How do top incomes, equity/business/property wealth, and return shares evolve? | Separate wealth/assets from income; avoid double-counting corporate equity, executive pay, and overlapping roles. | | |
-| **Middle Class** | How do real purchasing power, net worth/debt, and housing/healthcare/education costs shift? | Separate class counts from all-resident averages; adjust nominal series for inflation and regional costs. | | |
-| **Working Class** | How do real wages, job/schedule stability, and benefits compare to living costs and productivity? | Keep subgroups non-additive to parent totals; do not sum distinct wage/benefit series. | | |
-| **Lower-Income Population** | How do poverty rates and real wage/benefit/transfer adequacy change under defined thresholds? | Keep distinct poverty definitions separate; note provisional status, survey/tax basis, and cutoff dates. | | |
-| **Government** | How do federal/state/local revenues, spending/transfers, public debt, and public assets evolve? | Separate budgets, funds, transfers, and debt/liabilities so totals are not inflated. | | |
-| **Businesses & Institutions** | How do firms, financial institutions, and market concentration shape investment, jobs, and credit? | Distinguish legal/ownership form from control; keep distinct series separate. | | |
+| **Upper Class** | How do top incomes, equity/business/property wealth, and return shares evolve? | Separate wealth/assets from income; avoid double-counting corporate equity, executive pay, and overlapping roles. | **Gain / Concentrate** | [BLS 2025 Table 1101](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-income-quintiles-before-taxes-2025.xlsx) & [BLS Aggregate Group Share Tables](https://www.bls.gov/cex/tables/calendar-year/aggregate-group-share/cu-income-quintiles-before-taxes-2025.xlsx): highest 20% avg. pre-tax income $286,188 vs. $159,512 spending (+$126,676 diff., +44.26%), food $18,415 (11.5% of exp.). Wealth concentration tracked via [Federal Reserve DFA](https://www.federalreserve.gov/releases/z1/dataviz/dfa/index.html) (2025/2026 series). |
+| **Middle Class** | How do real purchasing power, net worth/debt, and housing/healthcare/education costs shift? | Separate class counts from all-resident averages; adjust nominal series for inflation and regional costs. | **Hold / Strain (Mixed)** | [BLS 2025 Table 1101](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-income-quintiles-before-taxes-2025.xlsx): 2025 third-quintile avg. pre-tax income $78,584 vs. $68,983 spending (+$9,601 diff., +12.22%), food $9,701 (14.1% of exp.). Separate national reference: [Census Income Report P60-289](https://www.census.gov/library/publications/2026/demo/p60-289.html) ($87,460 median household income). National expenditure shares ([BLS 2025 Consumer Expenditure Release](https://www.bls.gov/news.release/archives/cesan_10292026.htm)): housing 33.9%, transportation 16.5%, food 13.0%, personal insurance/pensions 12.4%. |
+| **Working Class** | How do real wages, job/schedule stability, and benefits compare to living costs and productivity? | Keep subgroups non-additive to parent totals; do not sum distinct wage/benefit series. | **Hold / Strain** | Evaluated via [BLS 2025 Table 1101](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-income-quintiles-before-taxes-2025.xlsx), [BLS Aggregate Group Share Tables](https://www.bls.gov/cex/tables/calendar-year/aggregate-group-share/cu-income-quintiles-before-taxes-2025.xlsx), and [Census Income Report P60-289](https://www.census.gov/library/publications/2026/demo/p60-289.html) (2025 baselines); wage-tier and benefit-series breakdowns require separate BLS OEWS/NCS reconciliation. |
+| **Lower-Income Population** | How do poverty rates and real wage/benefit/transfer adequacy change under defined thresholds? | Keep distinct poverty definitions separate; note provisional status, survey/tax basis, and cutoff dates. | **Strain** | [BLS 2025 Table 1101](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-income-quintiles-before-taxes-2025.xlsx) & [BLS 2025 Consumer Expenditure Release](https://www.bls.gov/news.release/archives/cesan_10292026.htm): lowest 20% avg. pre-tax income $18,125 vs. $37,935 spending (209.34% of income; −$19,810 / −109.34% shortfall), food $5,156 (13.6% of exp.). [Census Poverty & Health Insurance Release](https://www.census.gov/newsroom/press-releases/2026/income-poverty-health-insurance-coverage.html): 2025 official poverty 10.2%, supplemental poverty 13.1%, uninsured 7.9% (26.7M people). |
+| **Government** | How do federal/state/local revenues, spending/transfers, public debt, and public assets evolve? | Separate budgets, funds, transfers, and debt/liabilities so totals are not inflated. | **Hold / Fiscal Pressure** | Pre- vs. post-tax/transfer distributional baselines tracked via [CBO Income Distribution](https://www.cbo.gov/topics/income-distribution); federal/state/local debt and balance-sheet totals require separate Treasury/OMB reconciliation. |
+| **Businesses & Institutions** | How do firms, financial institutions, and market concentration shape investment, jobs, and credit? | Distinguish legal/ownership form from control; keep distinct series separate. | **Gain / Concentrate** | Capital-market and balance-sheet concentration tracked via [Federal Reserve DFA](https://www.federalreserve.gov/releases/z1/dataviz/dfa/index.html), [BLS 2025 Table 1101](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-income-quintiles-before-taxes-2025.xlsx), and [BLS Aggregate Group Share Tables](https://www.bls.gov/cex/tables/calendar-year/aggregate-group-share/cu-income-quintiles-before-taxes-2025.xlsx); firm-size and credit-spread series pending direct lock-in. |
 
-Divisions
-* 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
-* 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
-* 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
-* 📖 [Atlas Library](https://structuralintelligence.llc/atlas-library)
-* 🚀 [Rare Air Overview](https://structuralintelligence.llc/rareair-overview)
-* 🛡 [CrownShield Overview](https://structuralintelligence.llc/crownshield-overview)
-* ⚙ [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
-* 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
-* 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
-* 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
-* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
-* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
-* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
-* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
-* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
-* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
-* 
+### Divisions & Reference Links
+* [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
+* [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
+* [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
+* [Atlas Library](https://structuralintelligence.llc/atlas-library)
+* [Rare Air Overview](https://structuralintelligence.llc/rareair-overview)
+* [CrownShield Overview](https://structuralintelligence.llc/crownshield-overview)
+* [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
+* [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
+* [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
+* [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
+* [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* [Doctrine & Ontology](https://structuralintelligence.llc/structural-intelligence)
+* [English Mirror (Home)](https://structuralintelligence.llc/en/)
+* [GitHub Wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* [Substack](https://structuralintelligence.substack.com)
+* [LinkedIn](https://www.linkedin.com/in/scott-angell-1884a83b6/)
