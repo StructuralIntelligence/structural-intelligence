@@ -4,76 +4,74 @@
 **Organization:** Structural Intelligence LLC ([https://structuralintelligence.llc/](https://structuralintelligence.llc/))  
 **Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with State/Social/Intervention Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)  
 **Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)  
-**Last Updated:** December 18, 2026  
-**Scope Note:** Tagalog (Filipino) is a language rather than a sovereign state; macroeconomic and household-survey indicators in this case study map to the **Philippines** (with Metro Manila / NCR, CALABARZON, and Central Luzon noted as primary Tagalog-speaking regional benchmarks).
+**Last Updated:** December 19, 2026
 
 ---
 
 ## SECTION 0: WHAT DOES THIS ECONOMIC SYSTEM MEAN FOR ORDINARY PEOPLE?
 
-In plain terms, the Philippines (primary Tagalog-speaking market) runs a **mixed capitalist economy**—market-led and newly industrialized—where private enterprises, farms, banks, and services operate alongside national and local governments that tax, deliver public health and education, fund pensions and social assistance, and adjust monetary and tariff policy.
+In plain terms, the Tagalog-speaking market (tracked nationally as the **Philippines**) runs a **mixed capitalist, market-led newly industrialized economy**: private enterprise, services, exports, and remittances operate alongside national/local government regulation, public health financing (PhilHealth / DOH), pension/social funds (SSS, GSIS, MUP, 4Ps), and Bangko Sentral ng Pilipinas (BSP) monetary policy.
 
 ### 1. How much money do people make?
-Official data does not publish a single standardized national median household income headline, so international PPP benchmarks are separated from PSA FIES survey series:
-* **GDP per capita (PPP):** 12,577.0 current international dollars (World Bank, 2025; 10,747.55 in constant 2021 international dollars).
-* **Average annual family income (2025 preliminary):** ₱411,350/year (~₱34,279/month), up 16.5% from ₱353,230 in 2023 (PSA FIES).
-* **Estimated median household income:** ~₱18,500/month (₱222,000/year) in the 2023 baseline from independent microdata analyses (~₱20,000–₱20,500/month inflation-adjusted).
-* **Tagalog-speaking regional averages (2025 annual):** NCR (Metro Manila) ₱574,370; CALABARZON (Region IV-A) ₱526,070; Central Luzon (Region III) ₱447,310.
-* **Decile anchors (PSA 2025 preliminary FIES):** Bottom 10% (1st decile) ₱170,580/year; Top 10% (10th decile) ₱1,035,410/year.
+Official data separates international PPP benchmarks from Philippine Statistics Authority (PSA) Family Income and Expenditure Survey (FIES) averages:
+* **GDP per capita (PPP):** **$12,577.0** in current international dollars (2025, World Bank WDI; **$10,747.55** in constant 2021 international dollars).
+* **Average annual family income (2025p FIES):** **₱411,350/year** (~₱34,279/month, up 16.5% from ₱353,230 in 2023). Tagalog-speaking hubs: NCR **₱574,370**, CALABARZON **₱526,070**, Central Luzon **₱447,310**.
+* **Median household income context:** PSA emphasizes means; independent FIES estimates place the national median around **₱18,500/month** (₱222,000/year, 2023 baseline; ~₱20,000–₱20,500/month inflation-adjusted).
+* **Bracket anchors (2025p FIES deciles):** Lowest 10% (D1) **₱170,580/yr** income vs. **₱155,600/yr** spend; National mean **₱411,350/yr** income vs. **₱321,850/yr** spend; Top 10% (D10) **₱1,035,410/yr** income vs. **₱693,810/yr** spend.
 
 ### 2. Where does their money go?
-National average family expenditure in the 2025 preliminary PSA FIES was ₱321,850/year (~₱26,821/month), up 24.7% from 2023:
-* **Food and non-alcoholic beverages:** **33.3%** nationally (**25.7%** in NCR; bottom 30% spent **58.2%** on food in 2018 FIES context).
-* **Housing, water, electricity, gas & other fuels:** **21.6%** nationally (~₱69,520/year; **27.3%** in NCR).
-* **Restaurants and accommodation services:** **7.0%** (~40.3% combined food-and-hospitality share when added to at-home food).
-* **Transport:** **6.9%** (~₱22,208/year, ~₱1,851/month).
-* **Personal care, miscellaneous goods & services:** **4.2%**.
-* **Health:** **3.5%** (~₱11,265/year out-of-pocket direct FIES share; households still fund **41.2%** of total 2025 Current Health Expenditure).
+From the PSA **2025 Preliminary FIES** (national average expenditure **₱321,850/year**, ~₱26,821/month):
+* **Food & non-alcoholic beverages:** **33.3%** of total spending (at-home groceries; **+7.0%** restaurants & accommodation = **40.3%** combined; NCR at-home food is **25.7%**).
+* **Housing, water, electricity, gas & other fuels:** **21.6%** (~₱69,520/yr; **27.3%** in NCR, overtaking food).
+* **Transport:** **6.9%** (~₱22,208/yr, ~₱1,851/mo).
+* **Personal care & misc.:** **4.2%**.
+* **Health:** **3.5%** (~₱11,265/yr direct household share; households still fund **41.2%** of 2025 Current Health Expenditure out-of-pocket).
 
 ### 3. How much money is left?
-Across all Filipino families, the 2025 preliminary implied annual income-minus-spending gap was ₱89,500 (down from ₱95,180 in 2023). Because Q1/Q3/Q5 combined decile averages are pending Table A/3/6 aggregation, the three horizontal bar charts below use a **20-block share/budget reference scale** (non-additive cash-buffer note):
+Because PSA's headline tables report **deciles (D1, D10)** and national averages rather than full **Q1/Q3/Q5** category-by-category shares, the three 30-block charts below preserve the U.S. lock-in row structure and keep unsplit decile/quintile cells explicitly tagged as `est. ref.` / `pending PSA decile XLSX`:
 
 ```text
-LOWER-INCOME HOUSEHOLDS (D1 ref.: ₱170,580/yr inc.; ₱155,600/yr spend; scale = % of avg. inc.; taxes separate)
-Food           |███████████████████████████░░░|  91.22% (est. ref.; national 33.3% share not decile-split)
-Housing        |██████████████████████████████|  pending (est.; pending PSA decile XLSX)
-Healthcare     |██████████████████████████████|  pending (est.; pending PSA decile XLSX)
-Transportation |██████████████████████████████|  pending (est.; pending PSA decile XLSX)
-Other Exp.     |██████████████████████████████|  pending (est.; pending PSA decile XLSX)
+LOWER-INCOME HOUSEHOLDS (D1 ref.: ₱170,580/yr inc.; ₱155,600/yr spend; scale = % of ref. inc.; taxes separate)
+Food           |██████████░░░░░░░░░░░░░░░░░░░░|  33.30% (nat'l spend ref.; D1 split pending XLSX)
+Housing        |██████░░░░░░░░░░░░░░░░░░░░░░░░|  21.60% (nat'l spend ref.; D1 split pending XLSX)
+Healthcare     |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.50% (nat'l spend ref.; D1 split pending XLSX)
+Transportation |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   6.90% (nat'l spend ref.; D1 split pending XLSX)
+Other Exp.     |████████████░░░░░░░░░░░░░░░░░░|  28.92% (implied ref. to match ₱155,600 D1 spend)
 Income - Exp.  |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|   8.78% (+₱14,980 diff. vs. D1 spend)
 
-MIDDLE-INCOME HOUSEHOLDS (Nat'l avg. ref.: ₱411,350/yr inc.; ₱321,850/yr spend; scale = % of avg. inc.; taxes separate)
+MIDDLE-INCOME HOUSEHOLDS (Nat'l avg. ref.: ₱411,350/yr inc.; ₱321,850/yr spend; scale = % of ref. inc.; taxes separate)
 Food           |██████████░░░░░░░░░░░░░░░░░░░░|  33.30% (of spend ref.; PSA 2025p)
 Housing        |██████░░░░░░░░░░░░░░░░░░░░░░░░|  21.60% (of spend ref.; 27.3% NCR)
 Healthcare     |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.50% (of spend ref.; 41.2% OOP CHE)
 Transportation |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   6.90% (of spend ref.; PSA 2025p)
-Other Exp.     |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  15.94% (est. ref.; incl. 7.0% rest./accom.)
+Other Exp.     |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  12.94% (4.2% care/misc + 7.0% rest./accom. + 1.74% bal.)
 Income - Exp.  |███████░░░░░░░░░░░░░░░░░░░░░░░|  21.76% (+₱89,500 diff. vs. nat'l spend)
 
-UPPER-INCOME HOUSEHOLDS (D10 ref.: ₱1,035,410/yr inc.; ₱693,810/yr spend; scale = % of avg. inc.; taxes separate)
-Food           |██████████████████████████████|  pending (est.; pending PSA D10 XLSX)
-Housing        |██████████████████████████████|  pending (est.; pending PSA D10 XLSX)
-Healthcare     |██████████████████████████████|  pending (est.; pending PSA D10 XLSX)
-Transportation |██████████████████████████████|  pending (est.; pending PSA D10 XLSX)
-Other Exp.     |██████████████████████████████|  pending (est.; pending PSA D10 XLSX)
+UPPER-INCOME HOUSEHOLDS (D10 ref.: ₱1,035,410/yr inc.; ₱693,810/yr spend; scale = % of ref. inc.; taxes separate)
+Food           |██████████░░░░░░░░░░░░░░░░░░░░|  33.30% (nat'l spend ref.; D10 split pending XLSX)
+Housing        |██████░░░░░░░░░░░░░░░░░░░░░░░░|  21.60% (nat'l spend ref.; D10 split pending XLSX)
+Healthcare     |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.50% (nat'l spend ref.; D10 split pending XLSX)
+Transportation |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   6.90% (nat'l spend ref.; D10 split pending XLSX)
+Other Exp.     |█████████████░░░░░░░░░░░░░░░░░|   1.70% (implied ref. to match ₱693,810 D10 spend)
 Income - Exp.  |██████████░░░░░░░░░░░░░░░░░░░░|  32.99% (+₱341,600 diff. vs. D10 spend)
 ```
 
 ### 4. Who owns the wealth?
-Private land, real estate, corporate equity, and financial wealth are heavily concentrated at the top: WID (2024 series) estimates the top 1% of adults hold **29.5%** of net personal wealth (modeled 2026 entry threshold ~$294,000 / ~₱17M), while the bottom 50% hold under **5%** (and capture **14%** of income vs. **17%** for the top 1%).
+World Inequality Database (WID) reports the top **1%** of adults hold **29.5%** of net personal wealth (2024 series; ~₱17M / $294k modeled entry threshold), while the bottom **50%** hold **less than 5%**; top-20% income share was **46.9%** (World Bank, 2023).
 
 ### 5. What does the government provide?
-Universal Health Care (RA 11223) establishes statutory PhilHealth eligibility, though survey-reported uninsured rates sit at **29.7%** (PSA NDHS). Total health expenditure is **6.7%** of GDP in 2025 (₱1.87T), with public/compulsory schemes funding **46.5%** of Current Health Expenditure (~2.5–2.9% of GDP). Pensions (SSS, GSIS, MUP, social pension) represent roughly **2.3–2.6%** of GDP, and non-pension social assistance (e.g., 4Ps) roughly **0.8–1.2%** of GDP.
+* **Health coverage:** **0%** statutory uninsured under RA 11223 (PhilHealth), though **29.7%** self-reported no coverage in PSA NDHS survey data (69.7% PhilHealth, 39.2% other).
+* **Fiscal footprint:** Combined public social/health/pension spending sits around **~5–6% of GDP** (total health spending **6.7% / ₱1.87T** in 2025, public/compulsory share **46.5%** of CHE / ~**2.5–2.9%** of GDP; pensions ~**2.3–2.6%** across SSS, GSIS, MUP, social pensions; non-pension social protection ~**0.8–1.2%**).
 
 ### 6. Which economic system delivers better results?
-Observed Philippine outcomes (9.7% individual poverty in 2025, 39.3 Gini in 2023, 60.5% IMF 2026 general government gross debt-to-GDP, and the 2026 oil/inflation surge peaking at 7.8% in October with GDP growth slowing to 2.1% in Q3 2026) must be separated from general system traits:
-* **Mixed economies (like the Philippines):** Pair export/service markets with targeted transfers and healthcare expansion, while remaining exposed to oil/FX shocks and fiscal constraints.
-* **Capitalism:** Drives investment and productivity, but can widen wealth concentration and out-of-pocket care burdens.
+Observed outcomes (**9.7%** official 2025 poverty / **6.4%** families, **39.3** World Bank Gini in 2023, **60.5%** IMF 2026 general government gross debt-to-GDP, **4.17%** fiscal deficit, and the 2026 energy/inflation shock) must be separated from general system traits:
+* **Mixed economies (like the Philippines):** Pair export/service/remittance dynamism with expanding health and transfer programs, while managing OOP health costs and energy/FX shocks.
+* **Capitalism:** Drives investment and productivity, but can widen wealth concentration and care-cost gaps.
 * **Socialism:** Expands public/universal buffers, but faces tax, productivity, and fiscal-sustainability limits.
 * **Communism:** Centralizes major assets and planning under state control; historically linked to rationing, shortages, and weak mobility.
 
 ### 7. The Bottom Line
-Falling headline poverty (15.5% in 2023 to 9.7% in 2025) and moderate-to-high inequality (39.3 Gini) coexist with out-of-pocket health burdens (41.2% of CHE), a 29.7% survey-reported uninsured gap, and renewed stagflationary pressure in 2026 (7.8% peak inflation in October; 2.1% Q3 GDP growth; BSP rate at 5.75%).
+Single-digit poverty (**9.7%** in 2025) and moderate-to-high inequality (**39.3** Gini) sit alongside a **2026 energy/stagflation shock**—headline inflation hitting **7.8%** (Oct 2026) and **7.4%** (Nov 2026), GDP slowing to **2.1%** (Q3 2026), PHP depreciating **>8%**, and BSP hiking its policy rate to **5.75%** (Dec 17, 2026).
 
 ---
 
@@ -94,89 +92,88 @@ Falling headline poverty (15.5% in 2023 to 9.7% in 2025) and moderate-to-high in
 
 ## 1. Case Study Scope & Structural Classification Rule
 
-Maps the **Tagalog / Philippines Economic System** inside the **Structural Intelligence Forest** and **Structural Evolution Grove**, tracking how **Mixed Economic Systems** (national and LGU governance, PhilHealth/4Ps/pension programs, BSP monetary policy, tariff/trade measures) interact with **The Tree of Capitalism** (private conglomerates, BPO/services, agriculture, remittances, real estate) and **The Tree of Socialism** (social-protection and public-service commitments).
+Maps the **Tagalog / Philippines Economic System** inside the **Structural Intelligence Forest** and **Structural Evolution Grove**, tracking how **Mixed Economic Systems** (RA 11223/PhilHealth, SSS/GSIS/MUP, 4Ps, BSP inflation targeting, tariff relief) interact with **The Tree of Capitalism** and **The Tree of Socialism**.
 
-* **Observable Outcomes Over Ideological Labels:** Separate nominal/real indicators, dates, and survey definitions.
-* **Anti-Double-Counting Safeguard:** Keep headcount/share, income/expenditure, and wealth/debt on separate ledgers; do not combine statutory vs. survey health-coverage rates into one total.
+* **Anti-Double-Counting Safeguard:** Separate general government gross debt (**60.5%**) from national government gross debt (**64.5%**), statutory PhilHealth eligibility from NDHS self-reported coverage (**29.7%** uninsured), and at-home food (**33.3%**) from restaurants/accommodation (**7.0%**).
 * **Permanent Tree Numbers Unassigned:** Preserves the core doctrine sequence.
 
 ---
 
 ## 2. Roots: Historical Origins, Institutional/Commodity Foundations & Variants
 
-* **Preceding Conditions:** Archipelagic trade, colonial/post-independence institutions, agrarian/export foundations, and regional disparities across Luzon, Visayas, and Mindanao.
-* **Adoption Pressures:** Post-war industrialization, liberalization and BPO/remittance integration, disaster/commodity shocks, and fiscal/debt stabilization.
-* **Foundational Principles:** Unitary republic with decentralized local government units (LGUs) operating a market-led mixed economy.
-* **Variants Mapped:** Export/remittance-led market expansion, targeted subsidy/tariff intervention (e.g., EO 62 rice tariff cut), and monetary-tightening stabilization cycles.
+* **Preceding Conditions:** Archipelagic trade routes, agricultural/export foundations, and colonial/post-independence institutional layers.
+* **Adoption Pressures:** Import/export cycles, remittance-led consumption, rice/energy shocks, and fiscal/debt stabilization.
+* **Foundational Principles:** Market-led republic with constitutional social/health provisions and independent central banking.
+* **Variants Mapped:** Regional hub concentration (NCR/CALABARZON/Central Luzon), remittance/BPO expansion, and emergency tariff/subsidy responses.
 
 ---
 
 ## 3. Trunk: Federal, Market, Intervention & Institutional Mechanics
 
-* **Ownership:** Predominantly private/corporate across industry, real estate, banking, and services, alongside public infrastructure, GOCCs, and statutory funds (SSS, GSIS, PhilHealth).
-* **Authority:** National government (Congress, Executive, GAA) and LGUs, with BSP monetary/FX authority.
-* **Markets & Distribution:** Market pricing, remittances, BPO/services, and agriculture, buffered by targeted cash transfers, food tariffs, and fuel/transport relief during shocks.
+* **Ownership:** Predominantly private across services, BPO, real estate, banking, and manufacturing, alongside GOCCs and LGU/national infrastructure.
+* **Authority:** Unitary republic with LGU service delivery, legislative appropriations (GAA), and BSP monetary policy (2–4% target band).
+* **Markets & Distribution:** Domestic consumption and remittances buffered by tariff/subsidy tools and rate adjustments.
 
 ---
 
 ## 4. Branches: Six-Stratum Audit Across the Tagalog / Philippine Economy
 
-1. **Upper Class:** Top decile/1% wealth and income holders; track asset concentration (29.5% WID wealth) separately from wage series.
-2. **Middle Class:** Salaried/professional, NCR/CALABARZON/Central Luzon earners, and remittance-linked households facing housing/utility inflation.
-3. **Working Class:** Formal/informal wage earners, service/BPO/transport workers; track spending growth (24.7%) vs. income growth (16.5%).
-4. **Lower-Income Population:** Bottom deciles and poverty-line households (9.7% individuals / 6.4% families in 2025); track food shares and uninsured gaps.
-5. **Government:** National government, LGUs, BSP, and statutory funds; track 60.5% IMF 2026 general government gross debt-to-GDP and 4.17% fiscal deficit.
-6. **Businesses & Institutions:** Conglomerates, SMEs, informal microenterprises, banks, and health/pension institutions under credit and FX shifts.
+1. **Upper Class:** D10 **₱1,035,410/yr** income vs. **₱693,810** spend; top-1% wealth **29.5%** (WID).
+2. **Middle Class:** Salaried/NCR-CALABARZON households facing **27.3%** NCR housing share and rate/fuel pass-through.
+3. **Working Class:** Transit-dependent wage earners exposed to **6.9%** transport share, **>8%** PHP slide, and **41.2%** OOP health share.
+4. **Lower-Income Population:** D1 **₱170,580/yr** income vs. **₱155,600** spend; **9.7%** official poverty (2025; **0.6%** NCR, **16.8%** Bicol).
+5. **Government:** **60.5%** IMF 2026 gross debt/GDP, **4.17%** deficit, **~5–6% GDP** combined social/health/pension footprint, and BSP **5.75%** rate.
+6. **Businesses & Institutions:** Importers, contractors, and banks navigating public-construction slowdown (**-30% to -40%** real drop) and **7.4–7.8%** inflation.
 
 ---
 
 ## 5. Core Rings: Historical Evolution Across Six Cycles
 
-1. **Original Structure:** Archipelagic/agrarian and institutional foundations.
-2. **Expansion:** Remittance, services/BPO, and post-pandemic poverty reduction (15.5% to 9.7%).
-3. **Wealth Distribution:** Persistent wealth gap (29.5% top-1% wealth) alongside moderating Gini (39.3 in 2023).
-4. **Structural Drift:** Out-of-pocket health reliance (41.2% of CHE), informality, and public-construction bottlenecks.
-5. **Crisis / Adaptation:** 2022–2024 food/rice shock and 2026 Strait of Hormuz oil/inflation shock (7.8% Oct peak; 2.1% Q3 GDP growth).
-6. **Stabilization / Transformation:** BSP hikes (5.75% RRP), tariff/energy measures, and fiscal consolidation.
+1. **Original Structure:** Archipelagic trade and agrarian/institutional base.
+2. **Expansion:** Services, remittances, and NCR/CALABARZON urban scaling.
+3. **Wealth Distribution:** Persistent concentration (**29.5%** top-1% wealth; **39.3** Gini in 2023).
+4. **Structural Drift:** Debt buildup (**37.0%** in 2019 → **60.5%** in 2026) and OOP health reliance (**41.2%**).
+5. **Crisis / Adaptation:** **2022–2024 rice/food shock** (EO 62 tariff cut 35% → 15%) followed by the **2026 energy & stagflation shock** (Strait of Hormuz disruptions + 2025 flood-control construction freeze; CPI **6.4%** Jun → **7.8%** Oct → **7.4%** Nov 2026; Q3 GDP **2.1%**).
+6. **Stabilization / Transformation:** Five consecutive BSP hikes to **5.75%** (Dec 17, 2026), March 2026 energy emergency, fuel/transport subsidies, and staple-food tariff relief.
 
 ---
 
 ## 6. Fruit & Seeds: Measurable Outcomes & Structural Seeds
 
-* **Fruit:** 9.7% poverty (2025), 39.3 Gini (2023), 60.5% IMF 2026 debt/GDP, 6.7% total health/GDP, 29.7% survey-reported uninsured.
-* **Seeds:** Multi-year tariff relief (EO 62 through 2028), PhilHealth registration expansion, pension/MUP fiscal reform, and energy-security resilience.
+* **Fruit:** **$12,577.0** PPP/capita (2025); **9.7%** official poverty (2025); **39.3** Gini (2023); **60.5%** gross debt/GDP (2026); **7.4%** Nov 2026 CPI (**5.4%** core); **5.75%** BSP rate.
+* **Seeds:** OOP health reduction, public-construction governance reform, energy-supply diversification, and regional productivity outside NCR.
 
 ---
 
 ## 7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
 
-> `External & Domestic Shocks (Oil/Tariffs/Remittances) → Mixed Market System → Fiscal/BSP/LGU Policies → Output & Wages → Distribution & Out-of-Pocket Costs → Poverty, Debt & Stability Outcomes → New Conditions`
+> `Energy & Construction Shocks → Mixed Market System → BSP Hikes (5.75%) & Emergency Subsidies → Growth Slowdown (2.1%) → Disinflation Test (7.4%) → New Conditions`
 
-1. **Who gained?** Households and sectors capturing disinflation/remittance rebounds or tariff-lowered staples; creditors during tightening phases.
-2. **Who lost?** Lower-income and fixed-budget households during 2022–2024 food and 2026 fuel inflation spikes; borrowers facing 5.75% RRP tightening.
-3. **Who controlled the resources?** Private conglomerates, landowners, and banks alongside national/BSP/LGU policy and statutory fund stewards.
-4. **More or less stable?** Institutionally resilient with improving poverty trends, yet vulnerable to external energy shocks, debt drift (60.5%), and out-of-pocket care gaps.
+1. **Who gained?** Higher-yield/FX-linked savers and select tariff-sheltered suppliers during tightening.
+2. **Who lost?** Food/fuel-exposed households (**33.3%** food, **41.2%** OOP health), construction-linked workers, and borrowers under **5.75%** rates.
+3. **Who controlled the resources?** Private conglomerates/landholders, SSS/GSIS/GOCCs, and national/BSP policymakers.
+4. **More or less stable?** Poverty fell to **9.7%**, yet debt (**60.5%**), external oil/FX shocks, and construction freezes weigh on near-term stability.
 
 ---
 
 ## 8. Visual Diagram Map & Documentary Prompt
 
 ```text
-         [ CANOPY: REMITTANCES, BPO & MARKET CORE  |  SHOCKS & BSP/TARIFF PIVOTS ]
+         [ CANOPY: NCR & ARCHIPELAGO HUBS  |  OIL, FX & BSP RATE CYCLE ]
                                            ▲
          ┌─────────────────────────────────┼─────────────────────────────────┐
          ▼                                 ▼                                 ▼
-  [ MARKET & TRADE BASE ]          [ STATE & SOCIAL BUFFER ]         [ SHOCK & DRIFT LOOP ]
-  • Services/BPO, firms & FX       • GAA, PhilHealth, SSS/GSIS       • Oil/food spikes & peso lag
+  [ MARKET & REMITTANCE BASE ]        [ SOCIAL & HEALTH BUFFER ]        [ FISCAL & RATE LOOP ]
+  • Services, BPO & trade            • PhilHealth, 4Ps & SSS/GSIS     • 60.5% debt, 5.75% BSP
          └─────────────────────────────────┼─────────────────────────────────┘
                                            │
          [ BRANCHES: Upper • Middle • Working • Lower-Income • Government • Business ]
          [ CORE RINGS: Structure → Expansion → Distribution → Drift → Shock → Pivot ]
-         [ TRUNK: Mixed Capitalist Unitary Republic + BSP/LGU Mechanics ]
-         [ ROOTS: Archipelagic Trade, Remittances & Reform Pressures ]
+         [ TRUNK: Mixed Capitalist Republic + BSP Mechanics ]
+         [ ROOTS: Maritime Trade, Remittances & Regional Gaps ]
 ```
 
-> 16:9 editorial documentary poster showing "TAGALOG / PHILIPPINES ECONOMIC SYSTEM" rising from tropical valley terraces at dawn, linking roots, trunk, six branches, and canopy boughs (Market Core, Social/Fiscal Buffer, Shock & Stabilization Cycle) with crisp legible typography.
+> 16:9 editorial documentary poster showing "TAGALOG / PHILIPPINES ECONOMIC SYSTEM" rising from Manila Bay and volcanic highlands at dawn, linking roots, trunk, six branches, and canopy boughs with crisp legible typography.
 
 ---
 
@@ -184,12 +181,12 @@ Maps the **Tagalog / Philippines Economic System** inside the **Structural Intel
 
 | Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) | Reference Links |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Upper Class** | Top income/wealth shares & asset concentration | Separate wealth (WID) from income/FIES deciles; avoid double-counting corporate holdings. | **Gain / Concentrate** | Top 1% ~29.5% net personal wealth (WID 2024); Q5 income share 46.9% (World Bank 2023); D10 avg income ₱1,035,410 vs. spend ₱693,810 (PSA 2025p). | [WID Philippines](https://wid.world/country/philippines/), [World Bank PIP](https://pip.worldbank.org/country-profiles/PHL) |
-| **Middle Class** | Real purchasing power & NCR/regional cost pressure | Separate mean vs. median; adjust for inflation and regional housing/utility weights. | **Strain** | Nat'l avg income ₱411,350 vs. spend ₱321,850 (PSA 2025p); NCR housing/utilities 27.3% (CALABARZON ₱526,070; Central Luzon ₱447,310). | [PSA](https://psa.gov.ph/), [World Bank Data](https://data.worldbank.org/country/philippines) |
-| **Working Class** | Wage/expenditure squeeze & formal/informal split | Keep FIES spending shares non-additive across overlapping earners. | **Strain** | Nat'l spending +24.7% vs. income +16.5% (2023–2025p); food 33.3%, transport 6.9%, out-of-pocket health 41.2% of CHE. | [PSA](https://psa.gov.ph/), [ILO Social Protection](https://www.social-protection.org/) |
-| **Lower-Income Population** | Poverty incidence, food burden & health coverage | Distinguish statutory PhilHealth eligibility from survey-reported uninsured rates. | **Mixed / Strain** | Poverty fell from 15.5% (2023) to 9.7% (2025, PSA); D1 avg income ₱170,580; 29.7% survey uninsured (NDHS). | [PSA](https://psa.gov.ph/), [World Bank PIP](https://pip.worldbank.org/country-profiles/PHL) |
-| **Government** | Debt/GDP, fiscal balance & social/pension outlays | Consolidate national vs. general government debt definitions and statutory funds. | **Strain / Adjustment** | IMF WEO (Oct 2026) gross debt 60.5% of GDP (deficit 4.17%); health ~2.5–2.9% public, pensions ~2.3–2.6%, 4Ps ~0.8–1.2%. | [IMF DataMapper](https://www.imf.org/external/datamapper/profile/PHL), [BSP](https://www.bsp.gov.ph/) |
-| **Businesses & Institutions** | Output growth, credit conditions & shock resilience | Separate real GDP deceleration from inflation and rate-hike transmission. | **Mixed / Adjustment** | GDP/capita PPP $12,577.0 (WB 2025); Gini 39.3 (2023); Q3 2026 GDP 2.1%, Oct 2026 CPI 7.8%, BSP RRP 5.75% (Dec 2026). | [BSP](https://www.bsp.gov.ph/), [World Bank Data](https://data.worldbank.org/country/philippines) |
+| **Upper Class** | Top wealth/income shares & gap | Separate wealth (**29.5%** WID) from income share (**46.9%** Q5 WB). | **Gain / Concentrate** | D10 **₱1,035,410/yr** inc. vs. **₱693,810** spend (2025p FIES); top-1% wealth **29.5%** (WID 2024). | [WID Philippines](https://wid.world/country/philippines/), [PSA](https://psa.gov.ph/) |
+| **Middle Class** | Regional income vs. housing/CPI | Separate NCR (**₱574,370**) from national mean (**₱411,350**). | **Strain** | Nat'l mean **₱411,350/yr** inc. vs. **₱321,850** spend; NCR housing **27.3%**; CPI **7.4%** Nov 2026. | [PSA](https://psa.gov.ph/), [BSP](https://www.bsp.gov.ph/) |
+| **Working Class** | Transport/food/OOP health load | Separate at-home food (**33.3%**) from dining (**7.0%**). | **Strain / Loss** | Food **33.3%**, housing **21.6%**, transport **6.9%**, health **3.5%** (**41.2%** OOP CHE); PHP **>8%** slide. | [PSA](https://psa.gov.ph/), [BSP](https://www.bsp.gov.ph/) |
+| **Lower-Income Population** | Poverty rate & coverage gap | Separate statutory PhilHealth (**0%** gap) from NDHS (**29.7%**). | **Mixed / Strain** | D1 **₱170,580/yr** inc. vs. **₱155,600** spend; poverty **9.7%** (2025; **0.6%** NCR, **16.8%** Bicol). | [PSA](https://psa.gov.ph/), [World Bank PIP](https://pip.worldbank.org/country/PHL) |
+| **Government** | Debt/GDP, deficit & BSP rate | Distinguish general (**60.5%**) from national (**64.5%**) debt. | **Strain / Adjustment** | IMF WEO (Oct 2026) gross debt **60.5%**, deficit **4.17%**; **~5–6%** social/health GDP; BSP **5.75%**. | [IMF DataMapper](https://www.imf.org/external/datamapper/profile/PHL), [BSP](https://www.bsp.gov.ph/) |
+| **Businesses & Institutions** | GDP/capita PPP, Gini & growth | Separate construction freeze from 2026 energy shock. | **Strain / Adjustment** | GDP/capita PPP **$12,577.0** (WB 2025); Gini **39.3** (2023); Q3 2026 GDP **2.1%**. | [World Bank Data](https://data.worldbank.org/country/philippines), [IMF DataMapper](https://www.imf.org/external/datamapper/profile/PHL) |
 
 ### Divisions & Reference Links
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
