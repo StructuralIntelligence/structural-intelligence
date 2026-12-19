@@ -47,29 +47,28 @@ BLS 2025 Consumer Expenditure Survey averages show very different income-to-spen
 
 The three horizontal bar charts below use **one consistent measurement scale**: every bar is a percentage of that group's **average annual pre-tax income** (100.00% = 30 blocks, so each block = 3.33% of pre-tax income; bars above 100% are capped at 30 blocks with exact percentages noted). **Taxes Paid** are excluded from the expenditure bars to avoid double-counting. Verified Food-to-income shares from [BLS Consumer Expenditure Tables](https://www.bls.gov/cex/tables.htm) are marked **(verified)**; Housing, Healthcare, Transportation, and Other Expenses remain **ESTIMATE / ILLUSTRATIVE** until every non-food sub-line is directly parsed from the XLSX workbook:
 
-```text
 LOWER-INCOME HOUSEHOLDS (Lowest 20%: $18,125 pre-tax income; scale = % of pre-tax income; taxes separate)
 Food           |█████████░░░░░░░░░░░░░░░░░░░░░|  28.45% (verified; $5,156 / $18,125)
-Housing        |█████████████████████░░░░░░░░░|  70.95% (est.; pending XLSX)
-Healthcare     |██████░░░░░░░░░░░░░░░░░░░░░░░░|  20.93% (est.; pending XLSX)
-Transportation |██████████░░░░░░░░░░░░░░░░░░░░|  34.54% (est.; pending XLSX)
-Other Exp.     |████████████████░░░░░░░░░░░░░░|  54.47% (est.; total exp. = 209.34%)
+Housing        |█████████████████████░░░░░░░░░|  70.95% (est.; BLS Table 1 all-CU baseline $27,790 / 33.9% of total spend)
+Healthcare     |██████░░░░░░░░░░░░░░░░░░░░░░░░|  20.93% (est.; BLS Table 1 all-CU baseline $6,470 / 7.9% of total spend)
+Transportation |██████████░░░░░░░░░░░░░░░░░░░░|  34.54% (est.; BLS Table 1 all-CU baseline $13,492 / 16.5% of total spend)
+Other Exp.     |████████████████░░░░░░░░░░░░░░|  54.47% (est.; total exp. = 209.34%, $37,935)
 Shortfall      |██████████████████████████████| -109.34% (-$19,810 diff.; separate bar, not an expense)
 
 MIDDLE-INCOME HOUSEHOLDS (Third 20%: $78,584 pre-tax income; scale = % of pre-tax income; taxes separate)
 Food           |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  12.34% (verified; $9,701 / $78,584)
-Housing        |█████████░░░░░░░░░░░░░░░░░░░░░|  29.85% (est.; pending XLSX)
-Healthcare     |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   7.03% (est.; pending XLSX)
-Transportation |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.49% (est.; pending XLSX)
-Other Exp.     |███████░░░░░░░░░░░░░░░░░░░░░░░|  24.07% (est.; total exp. = 87.78%)
+Housing        |█████████░░░░░░░░░░░░░░░░░░░░░|  29.85% (est.; BLS Table 1 all-CU baseline $27,790 / 33.9% of total spend)
+Healthcare     |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   7.76% (verified; $6,099 / $78,584)
+Transportation |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.49% (est.; BLS Table 1 all-CU baseline $13,492 / 16.5% of total spend)
+Other Exp.     |███████░░░░░░░░░░░░░░░░░░░░░░░|  23.34% (est.; total exp. = 87.78%, $68,983)
 Income - Exp.  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  12.22% (+$9,601 diff. vs. pre-tax income)
 
 UPPER-INCOME HOUSEHOLDS (Highest 20%: $286,188 pre-tax income; scale = % of pre-tax income; taxes separate)
 Food           |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   6.43% (verified; $18,415 / $286,188)
-Housing        |██████░░░░░░░░░░░░░░░░░░░░░░░░|  18.89% (est.; pending XLSX)
-Healthcare     |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.90% (est.; pending XLSX)
-Transportation |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|   9.19% (est.; pending XLSX)
-Other Exp.     |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  17.33% (est.; total exp. = 55.74%)
+Housing        |██████░░░░░░░░░░░░░░░░░░░░░░░░|  18.89% (est.; BLS Table 1 all-CU baseline $27,790 / 33.9% of total spend)
+Healthcare     |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.90% (est.; BLS Table 1 all-CU baseline $6,470 / 7.9% of total spend)
+Transportation |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|   9.19% (est.; BLS Table 1 all-CU baseline $13,492 / 16.5% of total spend)
+Other Exp.     |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  17.33% (est.; total exp. = 55.74%, $159,512)
 Income - Exp.  |█████████████░░░░░░░░░░░░░░░░░|  44.26% (+$126,676 diff. vs. pre-tax income)
 
 ```
