@@ -30,20 +30,29 @@ From the latest revised Statistics Canada **Survey of Household Spending (Table 
 Because disposable income (2025 DHEA) and consumption spending (latest full SHS) come from distinct Statistics Canada tables, the three horizontal bar charts below use a **20-block share/budget reference scale** (not audited post-tax single-year savings totals):
 
 ```text
-LOWER-INCOME (Q1: CA$32,802/yr disp. inc. [2025]; CA$40,080/yr consumption [SHS])
-Shelter (SHS)  |███████░░░░░░░░░░░░░|  34.8% (of consumption)
-Transp./Food   |██████░░░░░░░░░░░░░░|  13.3% transp. + 17.9% food (31.2% combined)
-Buffer/Gap     |░░░░░░░░░░░░░░░░░░░░|  Persistent deficit (borrowing/drawdown; transfer-reliant)
+LOWER-INCOME HOUSEHOLDS (Q1: CA$32,802 disp. inc. [2025]; CA$40,080 SHS; scale = % of disp. inc. / SHS ref.)
+Food           |██████████████████████████████|  17.90% (of SHS; ~CA$7,174 est. ref.)
+Housing        |██████████████████████████████|  34.80% (of SHS; ~CA$13,948 est. ref.)
+Healthcare     |██████████████████████████████|   4.00% (nat'l SHS ref.; Q1 split unstated)
+Transportation |██████████████████████████████|  13.30% (of SHS; ~CA$5,331 est. ref.)
+Other Exp.     |██████████████████████████████|  30.00% (implied SHS remainder; taxes separate)
+Shortfall      |███████░░░░░░░░░░░░░░░░░░░░░░░| -22.20% (-CA$7,278 diff. vs. CA$40,080 SHS)
 
-MIDDLE-INCOME (Q3: CA$87,705/yr disp. inc. [2025]; ~CA$70k-73k est. consumption [SHS])
-Shelter (SHS)  |██████░░░░░░░░░░░░░░|  31.9% (of consumption)
-Transp./Food   |██████░░░░░░░░░░░░░░|  16.0% transp. + 15.6% food (31.6% combined)
-Buffer/Gap     |███░░░░░░░░░░░░░░░░░|  ~Break-even / modest net saving buffer
+MIDDLE-INCOME HOUSEHOLDS (Q3: CA$87,705 disp. inc. [2025]; ~CA$70k–73k SHS; scale = % of disp. inc. / SHS ref.)
+Food           |██████████████████████████████|  15.60% (of SHS; Q3 Table 11-10-0223-01)
+Housing        |██████████████████████████████|  31.90% (of SHS; Q3 Table 11-10-0223-01)
+Healthcare     |██████████████████████████████|   6.80% (health & personal care; Q3 SHS)
+Transportation |██████████████████████████████|  16.00% (of SHS; Q3 Table 11-10-0223-01)
+Other Exp.     |██████████████████████████████|  29.70% (12.4% HH ops + 6.4% rec + 2.0% ed + 8.9% misc)
+Income - Exp.  |█████░░░░░░░░░░░░░░░░░░░░░░░░░| ~18.00% (est. ref. vs. ~CA$70k–73k SHS)
 
-UPPER-INCOME (Q5: CA$219,061/yr disp. inc. [2025]; CA$123,447/yr consumption [SHS])
-Shelter (SHS)  |██████░░░░░░░░░░░░░░|  32.2% (of consumption)
-Transp./Food   |██████░░░░░░░░░░░░░░|  15.9% transp. + 14.6% food (30.5% combined)
-Buffer/Gap     |█████████░░░░░░░░░░░|  Largest net savings surplus (+3.9% net saving in 2025)
+UPPER-INCOME HOUSEHOLDS (Q5: CA$219,061 disp. inc. [2025]; CA$123,447 SHS; scale = % of disp. inc. / SHS ref.)
+Food           |██████████████████████████████|  14.60% (of SHS; ~CA$18,023 est. ref.)
+Housing        |██████████████████████████████|  32.20% (of SHS; ~CA$39,750 est. ref.)
+Healthcare     |██████████████████████████████|   6.00% (health & personal care; Q5 SHS)
+Transportation |██████████████████████████████|  15.90% (of SHS; ~CA$19,628 est. ref.)
+Other Exp.     |██████████████████████████████|  31.30% (11.9% HH ops + 7.7% rec + 2.9% ed + 8.8% misc)
+Income - Exp.  |█████████████░░░░░░░░░░░░░░░░░|  43.65% (+CA$95,614 diff. vs. CA$123,447 SHS)
 ```
 
 ### 4. Who owns the wealth?
