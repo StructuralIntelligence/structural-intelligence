@@ -1,4 +1,4 @@
-[tagalog-filipino-case-study-complete-v6.md](https://github.com/user-attachments/files/36578575/tagalog-filipino-case-study-complete-v6.md)<img width="1248" height="832" alt="tl1" src="https://github.com/user-attachments/assets/223efb4f-48da-4a07-a637-b96392f2659f" />
+(https://github.com/user-attachments/files/36578575/tagalog-filipino-case-study-complete-v6.md)<img width="1248" height="832" alt="tl1" src="https://github.com/user-attachments/assets/223efb4f-48da-4a07-a637-b96392f2659f" />
 # TAGALOG / PHILIPPINES ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
 **Organization:** Structural Intelligence LLC ([https://structuralintelligence.llc/](https://structuralintelligence.llc/))  
