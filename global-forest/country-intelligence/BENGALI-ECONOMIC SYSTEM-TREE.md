@@ -1,209 +1,185 @@
 
 
 <img width="1248" height="832" alt="bn4)" src="https://github.com/user-attachments/assets/71f5fc68-5874-4803-90d5-30f2436d87a4" />
-# BENGALI / BANGLA (LINGUISTIC, CULTURAL, HISTORICAL & STRUCTURAL SYSTEM): STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
+# BENGALI / BANGLADESH ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
-**Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)  
-**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed / Hybrid Systems* & *The Tree of Capitalism* [Cultural/Media/Publishing/Commerce & Global Diaspora Markets], with Historical Literary/Public-Institution/Collective Links to *The Tree of Socialism* & *Comparative Institutional Trees*) & Structural Evolution Grove (Applied Language, Cultural & Historical Case Study)  
+**Organization:** Structural Intelligence LLC ([https://structuralintelligence.llc/](https://structuralintelligence.llc/))  
+**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with State/Social/Intervention Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)  
 **Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)  
-**Last Updated:** December 17, 2026
----
+**Last Updated:** December 18, 2026  
+**Scope Note:** Bengali (Bangla) is a language rather than a sovereign state; macroeconomic and household-survey indicators in this case study map to **Bangladesh** as the primary Bengali-speaking country.
 
 ---
 
-<details open>
-<summary><strong> Disposable Income &amp; System Trade-Offs</strong> <em>(Illustrative Model — click to toggle)</em></summary>
+## SECTION 0: WHAT DOES THIS ECONOMIC SYSTEM MEAN FOR ORDINARY PEOPLE?
 
-> Illustrative command-economy model: Replace with dated archival/state-budget figures when available.
+In plain terms, Bangladesh (primary Bengali-speaking market) runs a **mixed capitalist economy**—a developing market system where private-sector production operates alongside state regulation, targeted subsidies, and state-owned enterprises in strategic infrastructure and finance.
 
-~~~text
-Lower Class   | ████████████████████  ~85-100%+  (State housing/rations + queues/scarcity)
-Middle Class  | █████████████████░░░  ~75-90%    (Fixed wages + state bills + scarce goods)
-Upper Class   | ██████████░░░░░░░░░░  ~40-60%    (Party/admin perks + non-cash access)
-Mixed Econ    | ██████████████░░░░░░  ~60-80%    (Market + welfare/tax buffer reference)
-~~~
+### 1. How much money do people make?
+Official data does not publish a single standardized national median household income headline, so international PPP benchmarks are separated from BBS survey series:
+* **GDP per capita (PPP):** $10,153.71 in current international dollars (2025, World Bank WDI; $8,676.76 in constant 2021 international dollars; IMF 2026 WEO projection $10,880; nominal GDP per capita $2,597.34 in 2025).
+* **Average monthly household income (2025 Living Standard Survey):** Tk 33,513/month (Tk 402,156/year) vs. average monthly expenses of Tk 35,311.
+* **Full-scale national benchmark (BBS HIES 2022):** Tk 32,422/month overall (Tk 45,757 urban; Tk 26,163 rural; Dhaka Tk 42,696; Rangpur Tk 21,674).
+* **Estimated median household income:** ~Tk 22,000–Tk 25,000/month in local currency (per-capita median $1,131 in 2020 international dollars vs. $1,414 mean).
 
-| Tier | Share Used | Food | Healthcare | Rent/Housing |
-| :--- | :---: | :---: | :---: | :---: |
-| **Lower Class** | `~85-100%+` | Rationed/Low | State/Basic | State/Crowded |
-| **Middle Class** | `~75-90%` | Rationed/Mixed | State/Basic | State/Assigned |
-| **Upper Class** | `~40-60%` | Priority/Spec | Priority/Spec | Special/Villa |
-| **Mixed Econ** | `~60-80%` | Mod-High | Mod/Public | Mod-Heavy |
+### 2. Where does their money go?
+* **Food share:** **45.76%** (45.8%) of total consumption expenditure in HIES 2022 (~Tk 14,414 of Tk 31,500), splitting roughly **50/50** with non-food in the 2025 Living Standard Survey; low-income households spend **55–60%** on food.
+* **Housing & house rent:** **10.25%** of consumption expenditure in HIES 2022 (utilities/fuel tracked separately; Dhaka renters face heavy rent burdens).
+* **Healthcare:** **6.91%** of consumption expenditure in HIES 2022 (BIDS follow-up modeling ~11% / Tk 3,454; households fund roughly **68.5–79.3%** out of pocket).
+* **Transportation:** **5.3%** of household spending nationally (SANEM/HIES 2022; ~4.8% rural, higher urban).
 
-- **Capitalism:** + Innovation, choice, upside | - Housing, healthcare, inequality
-- **Mixed Econ:** + Practical trade-offs, market + buffer | - Policy drift, fiscal balancing
-- **Socialism:** + Safety nets, lower tail shock | - Tax drag, fiscal/aging strain
-- **Communism:** + Baseline guarantees | - Shortages, weak mobility
+### 3. How much money is left?
+Because Q3/middle-quintile peso totals were not included in the pasted notes and average monthly expenses (Tk 35,311) exceeded income (Tk 33,513) in the 2025 Living Standard Survey, the three horizontal bar charts below use a **20-block share/budget reference scale** (non-additive cash-buffer note):
 
-</details>
+```text
+LOWER-INCOME / BOTTOM 20% (D1+D2: 1.68% income share; ~Tk 2,723/mo est. in HIES 2022)
+Food (est.)    |████████████░░░░░░░░|  55-60% (est. food share)
+Other/Deficit  |████████████████████|  Borrowing/transfer-reliant (47.42% HH borrow in 2025 LSS)
+Buffer         |░░░░░░░░░░░░░░░░░░░░|  Negative / near-zero
+
+MIDDLE / NATIONAL AVG (2025 LSS: Tk 33,513/mo inc; Tk 35,311/mo exp)
+Food (ref.)    |█████████░░░░░░░░░░░|  ~45.8-50% (HIES 2022 / 2025 LSS split)
+Housing/Other  |███████████░░░░░░░░░|  ~50-54.2% (incl. 10.25% rent, 6.91% health, 5.3% trans)
+Buffer         |░░░░░░░░░░░░░░░░░░░░|  -Tk 1,798/mo avg gap (2025 LSS)
+
+UPPER-INCOME / TOP 10% (D10: 40.92% income share; ~Tk 132,671/mo est. in HIES 2022)
+Food (ref.)    |██████░░░░░░░░░░░░░░|  Lower share of budget
+Non-Food/Asset |██████████████░░░░░░|  Housing, education, private care, durables & savings
+Buffer         |████████████░░░░░░░░|  Bulk of positive household savings
+```
+
+### 4. Who owns the wealth?
+World Inequality Report 2026 (WID) estimates put the top 1% of adults at **~24.0%** of net personal wealth (~€723,238 avg), the top 10% at **58.0–58.4%**, the middle 40% at **36.9%**, and the bottom 50% at **4.7%** (~€1,422 avg).
+
+### 5. What does the government provide?
+Formal health insurance covers only **0.4–2.5%** of the population (**97.5–99.6%** uninsured in formal terms), driving high out-of-pocket medical costs. Total public spending across social security (including pensions) and healthcare equals roughly **2.5–2.7%** of GDP (social security 1.87% of GDP in FY 2025–26, including ~0.57% civil-service pensions; public health ~0.6–0.75% of GDP; combined subsidies and social protection ~3.5% of GDP per World Bank Oct 2026).
+
+### 6. Which economic system delivers better results?
+Observed Bangladeshi outcomes (18.7% official HIES poverty with 2026 estimates of 22.5–24.6%, 30.9 consumption Gini in 2022 vs. ~0.50–0.54 income Gini, 40.5% IMF 2026 gross debt-to-GDP, and 2022–2026 inflation/FX/fuel shocks) must be separated from general system traits:
+* **Mixed economies (like Bangladesh):** Combine private export/industrial activity with targeted transfers, though low tax capacity and out-of-pocket burdens constrain buffers.
+* **Capitalism:** Drives investment and productivity, but can widen wealth concentration and care-cost gaps.
+* **Socialism:** Expands public/universal buffers, but faces tax, productivity, and fiscal-sustainability limits.
+* **Communism:** Centralizes major assets and planning under state control; historically linked to rationing, shortages, and weak mobility.
+
+### 7. The Bottom Line
+Moderate public debt (40.5% of GDP in 2026) and lower consumption Gini (30.9) coexist with steep out-of-pocket health costs, heavy food budgets, borrowing pressure (47.42% of households in 2025), and stagflationary strain from the 2022–2026 inflation, FX, and fuel shocks.
 
 ---
 
 ## Table of Contents
+
+0. [Section 0: What Does This Economic System Mean for Ordinary People?](#section-0-what-does-this-economic-system-mean-for-ordinary-people)
 1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
-2. [Roots: Historical Origins, Bengal Delta Foundations & Institutional Variants](#2-roots-historical-origins-bengal-delta-foundations--institutional-variants)
-3. [Trunk: Constitutional/State, Market/Media, Social & Institutional Mechanics](#3-trunk-constitutionalstate-marketmedia-social--institutional-mechanics)
-4. [Branches: Six-Stratum Audit Across the Bengali / Bangla Ecosystem (With Overlap Safeguard)](#4-branches-six-stratum-audit-across-the-bengali--bangla-ecosystem-with-overlap-safeguard)
+2. [Roots: Historical Origins, Institutional/Commodity Foundations & Variants](#2-roots-historical-origins-institutionalcommodity-foundations--variants)
+3. [Trunk: Federal, Market, Intervention & Institutional Mechanics](#3-trunk-federal-market-intervention--institutional-mechanics)
+4. [Branches: Six-Stratum Audit Across the Bengali / Philippine-Style Economy](#4-branches-six-stratum-audit-across-the-bengali--bangladesh-economy)
 5. [Core Rings: Historical Evolution Across Six Cycles](#5-core-rings-historical-evolution-across-six-cycles)
 6. [Fruit & Seeds: Measurable Outcomes & Structural Seeds](#6-fruit--seeds-measurable-outcomes--structural-seeds)
-7. [The Recursive Economic & Cultural Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic--cultural-cycle--four-universal-diagnostic-questions)
+7. [The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
 8. [Visual Diagram Map & Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
-9. [Bengali / Bangla Stratum Audit Ledger](#9-bengali--bangla-stratum-audit-ledger)
+9. [Bengali / Bangladesh Stratum Audit Ledger](#9-bengali--bangladesh-stratum-audit-ledger)
 
 ---
 
 ## 1. Case Study Scope & Structural Classification Rule
 
-This case study examines the **Bengali / Bangla System** (as a living South Asian and global diaspora language, literary/poetic/musical/dramatic tradition, media/entertainment/publishing/digital ecosystem, and educational/administrative medium—centered across Bangladesh and West Bengal in India, alongside broader regional and global diaspora communities) inside the **Structural Intelligence Forest** and **Structural Evolution Grove**. Rather than treating Bengali/Bangla as a static dictionary label or a single unchanging formula, this study maps how **Mixed / Hybrid Institutional Systems** (state/national/provincial official or co-official recognition, language academies/boards/curricula/public broadcasting, and public administration alongside market-driven publishing, film/television/music/theater/digital media, advertising, and diaspora commerce) interact with **The Tree of Capitalism** (commercial publishing, cinema/TV/music/digital entertainment industries, localization/digital platforms, commercial advertising, and private schooling/coaching markets) alongside historical literary/cultural movements, public institutions, and progressive/collective cultural traditions intersecting **The Tree of Socialism** (without reducing a living language or cultural system to an ideology).
+Maps the **Bengali / Bangladesh Economic System** inside the **Structural Intelligence Forest** and **Structural Evolution Grove**, tracking how **Mixed Economic Systems** (central fiscal/subsidy/pension budgets, SOEs, monetary/FX management) interact with **The Tree of Capitalism** (private industry, exports, remittances, banking) and **The Tree of Socialism** (social safety nets and public-service commitments).
 
-### Governing Rules for This Case Study
-* **Observable Outcomes Over Ideological Labels:** Evaluate vitality across speaker/learner reach, literacy and educational/administrative utility, literary/media/digital output, economic/career value, and cross-border/diaspora endurance rather than political or linguistic slogans alone.
-* **Separation of Reach, Vitality & Endurance:** Large speaker populations, deep literary/poetic/musical heritage, or popular entertainment/digital reach can coincide with uneven higher-education/scientific/corporate terminology adoption, English/regional-language competition, or generational/diaspora language-shift pressures—each dimension is tracked separately.
-* **Separation of Flow/Income & Accumulated Capital:** Distinguish ongoing creative/media/publishing/teaching/commercial flows and household/creator earnings from accumulated literary/cultural canon, institutional/archival collections, brand/media catalogs, and human/linguistic capital.
-* **Anti-Double-Counting & Overlapping-Strata Safeguard:** Because speakers, writers, educators, media producers, businesses, and institutions frequently span multiple positions (such as multilingual individuals combining Bengali/Bangla with English, Hindi, Assamese, Chakma, Santali, or diaspora host languages, or creators/firms operating across print, broadcast, digital, and educational channels), **speaker/participant headcount/share**, **activity/income flows**, and **cultural/institutional/asset stocks** are recorded on separate ledgers. Each unit is assigned a **primary ledger tag** for additive totals while overlaps (across Bangladesh, West Bengal/India, and global diaspora contexts, as well as colloquial vs. standard/literary registers) are documented explicitly without double-counting speakers, works, or institutions.
-* **Permanent Tree Numbers Unassigned:** Preserves the established core doctrine sequence while subtrees and applied case studies are developed.
+* **Anti-Double-Counting Safeguard:** Keep consumption Gini (30.9) separate from income Gini (~0.50–0.54), decile income shares separate from welfare shares, and official HIES poverty separate from 2026 estimates.
+* **Permanent Tree Numbers Unassigned:** Preserves the core doctrine sequence.
 
 ---
 
-## 2. Roots: Historical Origins, Bengal Delta Foundations & Institutional Variants
+## 2. Roots: Historical Origins, Institutional/Commodity Foundations & Variants
 
-### Core Root Dimensions
-* **Preceding Economic & Cultural Conditions:** Ganges–Brahmaputra–Meghna deltaic, riverine, agricultural/rice/jute, and Bay-of-Bengal maritime/trade endowments, classical/medieval regional kingdoms and bhakti/sufi/folk/literary traditions, Bengali Renaissance/print/modernization shifts, colonial/partition transitions (1947), the 1952 language movement and 1971 state formation of Bangladesh alongside West Bengal's state/cultural trajectory, and broadcast/digital/diaspora globalization shaping linguistic and cultural institutions.
-* **Adoption Pressures:** Demands for literary, educational, administrative, and public communication, print/book/press expansion and modern schooling, national/state identity and language-status/standardization movements, and adaptation to television/cinema/music, digital/social media, and global migration/diaspora life.
-* **Foundational Principles:** A rich, expressive, and widely shared linguistic and cultural system combining everyday spoken/regional varieties and standard/literary registers with the Bengali–Assamese script, deep poetic/prose/musical/dramatic traditions, and multi-channel educational and media institutions.
-* **Original Objectives:** Enable shared communication, literary and artistic expression, cultural identity and continuity, educational/public participation, and commercial/media exchange across diverse communities and generations.
-
-### Structural Variants & Policy Shifts Mapped on This Case Study
-1. **Classical/Medieval, Folk & Bengali Renaissance / Print Era:** Flourished through poetic/ballad/prose traditions, print/publishing expansion, modern literature, and cultural/educational awakening.
-2. **Post-1947 / Post-1971 State, Academy & Educational/Broadcast Era:** Shaped by state/official recognition and institutionalization in Bangladesh, state/cultural/educational roles in West Bengal and neighboring areas, and radio/television/cinema/publishing expansion.
-3. **Digital, Media, Global Diaspora & Multilingual-Market Tension:** Navigates rapid growth in digital video, music/drama/publishing, and diaspora/global connectivity alongside English-medium dominance in higher education, science, and corporate/tech domains, regional/economic shifts, and generational/diaspora fluency dynamics.
+* **Preceding Conditions:** Deltaic agriculture, colonial/post-1971 institutional transitions, and labor-intensive export foundations.
+* **Adoption Pressures:** Balance-of-payments and FX constraints, garment/remittance integration, climate/commodity shocks, and fiscal stabilization.
+* **Foundational Principles:** Unitary republic with mixed market development, targeted subsidies, and strategic public enterprises.
+* **Variants Mapped:** Export/remittance-led growth, subsidy/safety-net intervention, and crisis-driven FX/monetary stabilization.
 
 ---
 
-## 3. Trunk: Constitutional/State, Market/Media, Social & Institutional Mechanics
+## 3. Trunk: Federal, Market, Intervention & Institutional Mechanics
 
-* **Ownership of Productive & Cultural Resources:** Predominantly private and commercial ownership across book/print publishing houses, television/film/music/drama/digital production studios, advertising/media agencies, private schools/academies, and commercial platforms, alongside public/state ownership or funding in state broadcasters, language/literary academies and textbook/examination boards, public schools/universities, libraries/archives, and cultural institutions, plus public-domain/commons literary and folk heritage.
-* **Government & Institutional Authority:** Shaped by national/state language laws and official-use mandates, educational curricula and examination systems, language academies and cultural ministries, public broadcasting, and cross-border/diaspora legal and media frameworks.
-* **Market & Cultural Mechanisms:** Driven by audience demand, literacy and book/media purchasing, advertising and subscription/platform economics, educational/career signaling, and cultural/community prestige, shaped by script/Unicode/digital-font/localization standards, translation/publishing economics, and competition with English and regional languages.
-* **Production & Distribution:** Driven by literature, poetry, novels/short stories, journalism, drama/natok/film/music, digital/social video, textbooks/education, and cultural/community events, distributed via print, broadcast, cinema, streaming/social platforms, classrooms, and community networks.
-* **Institutional Control:** Distributed across state language/cultural/educational bodies, broadcasters and publishers, media/entertainment/tech platforms, writers/poets/scholars/educators, cultural/civic associations, and everyday speakers/households.
+* **Ownership:** Private enterprises across garments, trade, banking, and services alongside SOEs in infrastructure/finance and public land.
+* **Authority:** Central government (Ministry of Finance, budget/GAA), central bank, and local administration.
+* **Markets & Distribution:** Market pricing, remittances, and informal labor (85% context), buffered by social safety nets, agricultural/fuel subsidies, and debt-service trade-offs.
 
 ---
 
-## 4. Branches: Six-Stratum Audit Across the Bengali / Bangla Ecosystem (With Overlap Safeguard)
+## 4. Branches: Six-Stratum Audit Across the Bengali / Bangladesh Economy
 
-### Overlap & Accounting Protocol
-* **Headcount vs. Flow vs. Stock:** Never combine speaker/audience headcounts, publishing/media/income flows, and archival/literary/brand asset stocks into a single blended metric.
-* **Primary vs. Secondary Tags:** Assign each group, entity, or work a primary stratum tag for additive totals and note cross-stratum overlaps (such as multilingual speakers, creators working across literature/TV/music/digital/education, or public/private institutions across jurisdictions and diaspora hubs) explicitly without double-counting.
-* **Nominal vs. Real / Scope-Bound:** Flag nominal counts, revenues, circulation, or reach figures until adjusted for inflation/purchasing power (where monetary), bilingual/multilingual overlap, geographic/jurisdictional/diaspora scope, and explicit definition/benchmark dates.
-
-### Six Strata Across the Bengali / Bangla Ecosystem
-1. **Upper Class:** Prominent media/entertainment/publishing proprietors and executives, major literary/cultural patrons and senior academic/cultural figures, high-reach creators/stars, and affluent households/institutions; track concentrated media/cultural capital, brand/catalog ownership, and high-tier influence separately from broad speakers.
-2. **Middle Class:** Educated professionals, teachers/lecturers, writers/journalists/editors, civil servants/administrators, small/medium publishers/agencies/businesses, and literate urban/semi-urban households using Bengali/Bangla in work, schooling, media, and family life; measure reading/media/educational engagement, income/career value, and bilingual/cost pressures.
-3. **Working Class:** Wage and hourly workers in printing/publishing, production/studio/technical crews, retail/book/media trade, transport/services, and everyday urban/semi-urban households; track everyday communicative/livelihood use, wage/job conditions, and access to affordable media, schooling, and digital tools.
-4. **Lower-Income & Marginally Served Population:** Low-income, rural/underserved, limited-literacy, or economically constrained households; measure access to quality Bengali/Bangla schooling/literacy, affordable books/media/connectivity, and practical economic/mobility opportunities under defined thresholds.
-5. **Government & Public Institutions:** National/state ministries, language academies and textbook/education boards, public broadcasters, and public school/university/archive systems; track public cultural/educational budgets, curriculum/official-use policies, institutional output, and archival/public assets without double-counting transfers or overlapping budgets.
-6. **Businesses, Media & Civic Institutions:** Private publishers, broadcasters, film/drama/music producers, digital/social/AI localization platforms, advertisers, bookstores, literary/cultural societies, and diaspora organizations; track commercial/non-profit models, content/employment/market shares, platform/monetization/translation dynamics, and institutional influence without double-counting corporate catalogs as household wealth.
+1. **Upper Class:** Top decile/1% wealth and income holders (~24.0% WID wealth; 40.92% D10 income share in HIES 2022).
+2. **Middle Class:** Urban/salaried and remittance-linked households navigating rent, utility, and inflation pressure.
+3. **Working Class:** Formal/informal wage workers facing food/fuel inflation and borrowing gaps.
+4. **Lower-Income Population:** Bottom deciles and poverty-exposed households (18.7% HIES; 22.5–24.6% 2026 estimates; heavy food share).
+5. **Government:** National budget, debt servicing (40.5% IMF 2026 debt/GDP; 46.4% external / 53.6% domestic), and low tax-to-GDP (~7–8%).
+6. **Businesses & Institutions:** Exporters, SMEs, informal microenterprises, and banks under credit deceleration (6.29% private-sector credit growth) and FX shifts.
 
 ---
 
 ## 5. Core Rings: Historical Evolution Across Six Cycles
 
-1. **Original Economic & Cultural Structure:** Foundational deltaic/riverine/agrarian and historical/literary/folk roots prior to modern print/institutional expansion.
-2. **Expansion & Institutionalization:** Periods of literary/cultural flowering, print/book growth, educational/official adoption, music/drama/cinema/broadcast popularity, and digital/diaspora expansion widening cultural and communicative reach.
-3. **Stratification & Register/Access Shifts:** Differences across literary/formal registers vs. everyday spoken varieties, urban vs. rural/diaspora access, and English-medium vs. Bengali/Bangla-medium educational and economic pathways across the six strata.
-4. **Structural Drift:** Persistent imbalances—such as English-medium prestige/career advantages in higher education, science, and corporate/global sectors, uneven literacy/publishing economics, competition from global/regional media, and generational/diaspora language attrition.
-5. **Crisis, Disruption & Adaptation:** Navigation of historical political/territorial transitions (including 1947 partition and 1971 liberation/state formation), print-to-broadcast and broadcast-to-digital/streaming transitions, economic/cost pressures on publishing/media, and changing migration/media habits through adaptation and new formats.
-6. **Stabilization, Transformation, or Collapse:** Maintenance of deep literary, poetic, musical, cultural, and popular/digital vitality—avoiding cultural/linguistic disappearance while confronting modern educational, economic-incentive, digital/AI, and generational-transmission challenges entering the next cycle.
+1. **Original Structure:** Deltaic agrarian and post-independence institutional base.
+2. **Expansion:** Export/remittance growth and earlier poverty reductions.
+3. **Wealth Distribution:** Persistent wealth concentration (~24.0% top 1%) and urban-rural divergence.
+4. **Structural Drift:** Low tax-to-GDP, banking-sector distress, and out-of-pocket health reliance.
+5. **Crisis / Adaptation:** 2022–2026 inflation, FX (~Tk 122/USD), 2024 upheaval, and September 2026 Tk 20/liter fuel hike (ADB 9.5% / IMF 10.9% forecasts; 3.2–3.5% growth projections).
+6. **Stabilization / Transformation:** Debt/FX management, subsidy/safety-net recalibration, and fiscal reform.
 
 ---
 
 ## 6. Fruit & Seeds: Measurable Outcomes & Structural Seeds
 
-### Fruit (Observed Cycle Results)
-* **Cultural & Asset Concentration:** Rich classical/modern literary/poetic/musical canon and commercial media/publishing catalogs alongside concentration of major media/platform/institutional reach in leading hubs and established entities (tracked separately from everyday speaker use).
-* **Participation & Access Distribution:** Very large spoken/understood reach across hundreds of millions of speakers and diaspora communities alongside uneven formal reading/writing fluency, educational quality, and digital/economic access across regions, income tiers, and generations, with explicit definitions noted.
-* **Economic & Career Value:** Employment and income across media, drama/film/music, journalism, teaching, translation, publishing, and digital content balanced against lower relative market returns compared with English-specialized roles in certain corporate/technical sectors.
-* **Cultural & Social Vitality:** Deep cultural identity, literary/poetic/musical pride, festive/community life, and strong digital/media engagement alongside pressures on formal literary readership and print economics.
-* **Mobility & Opportunity:** Strong cultural cohesion, identity, and creative/media/educational pathways alongside structural barriers when higher-paying technical/global roles require English or specialized digital skills.
-* **Institutional & Policy Continuity:** Sustained state/academy/broadcast/educational recognition in key jurisdictions and active non-profit/cultural/diaspora activity alongside budget, curriculum, and implementation gaps.
-* **Endurance & Adaptability:** High adaptability across literature, music, theater/cinema, television, social media, and diaspora networks alongside ongoing challenges in modern technical/institutional terminology and next-generation fluency.
-
-### Seeds (Continuation & Transition Inputs)
-* **Institutional & Cultural Seeds:** Deep literary, poetic, musical, and cultural heritage, massive speaker and diaspora base, established media/publishing/educational channels, and script/cultural traditions carried forward.
-* **Structural, Economic & Generational Seeds:** English-vs.-Bangla prestige/economic gaps, print/publishing cost and monetization constraints, uneven formal literacy/terminology, and diaspora/youth language-shift trends inherited by the next cycle.
-* **Reform & Transition Seeds:** Educational/curriculum, digital/font/AI-localization, media/publishing, translation/terminology, and family/community transmission choices shaping whether subsequent cycles strengthen vitality or see narrower domains.
+* **Fruit:** $10,153.71 PPP/capita (2025), 30.9 consumption Gini (2022), 40.5% IMF 2026 debt/GDP, ~2.5–2.7% combined social/health public GDP share.
+* **Seeds:** Tax-base expansion, banking/FX credibility, social-protection targeting, and energy-shock resilience.
 
 ---
 
-## 7. The Recursive Economic & Cultural Cycle & Four Universal Diagnostic Questions
+## 7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
 
-### The Recursive Cycle Applied to the Bengali / Bangla System
-> `Social & Economic Conditions → Bengali/Bangla System (Hybrid Spoken/Literary/Script & Media/Institutional Core + Market/Public/Diaspora Mix) → Policies & Institutions (Education/Curriculum, Language/Academy Rules, Media/Broadcast/Platform & Market/Publishing Incentives) → Production (Literature/Poetry/Music, Drama/Film/Digital Media, Journalism/Education & Commercial/Cultural Goods) → Distribution & Value (Audience Reach, Creator/Worker Earnings, Institutional Support & Cultural Capital) → Social & Cultural Outcomes (Identity/Expression, Fluency/Literacy Gaps, Economic/Prestige Trade-Offs & Vitality) → New Conditions → Social & Economic Conditions`
+> `External & Domestic Shocks (Fuel/FX/Politics) → Mixed Market System → Fiscal/Monetary Policies → Output & Credit → Distribution & Out-of-Pocket Burden → Poverty, Debt & Stability Outcomes → New Conditions`
 
-Each pass around the cycle reshapes fluency, media/publishing vitality, economic/career incentives, and generational transmission, setting the starting baseline for the next cycle.
-
-### Four Universal Diagnostic Questions
-Applied at the end of every historical period or institutional cycle:
-1. **Who gained?** Writers, poets, musicians, performers, broadcasters, digital creators, educators, publishers, and media/cultural enterprises reaching broad audiences; speakers/communities enjoying shared cultural expression, identity, and connection; and institutions/platforms scaling Bengali/Bangla content and services saw gains.
-2. **Who lost?** Print/literary outlets and traditional publishers squeezed by changing media/economic conditions; learners/workers disadvantaged where quality Bengali/Bangla education or English/technical access is lacking; and diaspora/younger cohorts losing active fluency experienced strain or losses.
-3. **Who controlled the resources?** Private media/publishing/entertainment/tech enterprises, creators, and cultural/educational institutions shaped commercial production and distribution within market/platform rules, while state/public authorities, academies, broadcasters, and educational bodies exercised major authority over official status, curricula, public media, and institutional funding.
-4. **Did the system become more stable or less stable?** Demonstrated enduring literary, musical, cultural, and popular/digital vitality across major historical and technological shifts, while educational/economic-incentive gaps, uneven formal literacy, and generational/diaspora shift remain key ongoing vitality tests.
+1. **Who gained?** Actors with FX/export hedges or asset buffers during inflation/devaluation cycles.
+2. **Who lost?** Lower-income and borrowing households hit by food/fuel inflation (~8 million pushed back into poverty) and credit tightening.
+3. **Who controlled the resources?** Private conglomerates/asset holders alongside state budget, SOE, and central-bank authorities.
+4. **More or less stable?** Moderate debt/GDP offers an anchor, but low tax capacity, banking stress, and high inflation reduce near-term stability.
 
 ---
 
 ## 8. Visual Diagram Map & Documentary Prompt
 
-### ASCII Subtree Map: Bengali / Bangla System
 ```text
-           [ CANOPY: HYBRID LINGUISTIC/MEDIA CORE, INSTITUTIONAL MIX & VITALITY/DRIFT ]
-    Lit., Music & Diaspora  |  Prestige, Literacy & Gen. Drift  |  Education, Digital & Policy Pivots
-                                               ▲
-                                               │ (New Conditions feed back)
-         ┌─────────────────────────────────────┼─────────────────────────────────────┐
-         ▼                                     ▼                                     ▼
-  [ LINGUISTIC & MEDIA CORE ]            [ INSTITUTIONAL & MARKET MIX ]         [ PRESTIGE, LITERACY & GEN. DRIFT ]
-  • Spoken/literary/script & poetry/mus. • State/academy/curriculum roles       • English/tech vs. Bangla prestige gap
-  • Drama, film, TV & digital/social     • Commercial publishers & media        • Formal literacy & print pressures
-  • Delta hubs & global diaspora         • Public/civic/cultural bodies         • Generational/diaspora fluency shift
-         │                                     │                                     │
-         └─────────────────────────────────────┼─────────────────────────────────────┘
-                                               │
-            [ BRANCHES: SIX STRATA (Overlap Safeguard: Headcount / Flow / Stock) ]
-   Upper Class  •  Middle Class  •  Working Class  •  Lower/Margin.  •  Gov./Public  •  Bus./Media/Civic
-                                               ▲
-                                               │
-            [ CORE RINGS: Original Structure → Expansion → Stratification/Shifts →
-                       Structural Drift → Crisis/Adaptation → Stabilization/Transformation/Collapse ]
-                                               ▲
-                                               │
-               [ TRUNK: Ownership • Authority • Markets • Production • Institutions ]
-                                               ▲
-                                               │
-               [ ROOTS: Preceding Conditions • Pressures • Principles • Objectives ]
-                                               ▲
-                                               │
-       [ RECURSIVE LOOP: Conditions → Bangla System → Policies/Institutions →
-          Production → Distribution/Value → Social/Cultural Outcomes → New Conditions → Conditions ]
+         [ CANOPY: EXPORTS & REMITTANCES  |  FX, FUEL & INFLATION SHOCKS ]
+                                           ▲
+         ┌─────────────────────────────────┼─────────────────────────────────┐
+         ▼                                 ▼                                 ▼
+  [ MARKET & EXPORT BASE ]          [ STATE & SOE BUFFER ]            [ SHOCK & DRIFT LOOP ]
+  • Garments, firms & FX           • Budget, safety nets & SOEs      • Fuel hikes, credit lag & debt
+         └─────────────────────────────────┼─────────────────────────────────┘
+                                           │
+         [ BRANCHES: Upper • Middle • Working • Lower-Income • Government • Business ]
+         [ CORE RINGS: Structure → Expansion → Distribution → Drift → Shock → Pivot ]
+         [ TRUNK: Mixed Capitalist Economy + Fiscal/FX Mechanics ]
+         [ ROOTS: Deltaic Trade, Remittances & Reform Pressures ]
 ```
 
-### Documentary Visual Prompt (16:9 — Bing Image Creator / Video Slide)
-> 16:9 cinematic documentary illustration in the style of a Structural Intelligence Forest poster, showing "BENGALI SYSTEM" rising from rich dark soil in a wide mountain valley at dawn. Glowing roots form a circular "RECURSIVE CYCLE" feeding up into a sturdy trunk labeled "SYSTEM ARCHITECTURE" with core rings along the trunk. Six branches spread out labeled "UPPER CLASS", "MIDDLE CLASS", "WORKING CLASS", "LOWER/MARGINAL", "GOV. & PUBLIC", and "BUSINESSES & MEDIA". The upper canopy branches into three distinct boughs labeled "LIT. & MEDIA", "STATE & MARKET", and "VITALITY VS DRIFT", with returning arrows showing "NEW CONDITIONS" feeding back into "CONDITIONS". Crisp, bold, legible typography, rich natural lighting, high-detail editorial poster art, no watermarks.
+> 16:9 editorial documentary poster showing "BENGALI / BANGLADESH ECONOMIC SYSTEM" rising from river-delta landscapes at dawn, linking roots, trunk, six branches, and canopy boughs with crisp legible typography.
 
 ---
 
-## 9. Bengali / Bangla Stratum Audit Ledger
+## 9. Bengali / Bangladesh Stratum Audit Ledger
 
-| Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Upper Class** | How do media/publishing/cultural ownership, high-reach influence, and elite cultural/institutional assets evolve? | Separate cultural/corporate asset stocks from income/reach flows; avoid double-counting overlapping roles. | | |
-| **Middle Class** | How do professional/educational/media use, reading/literacy engagement, and career/cost dynamics shift? | Separate literate/active cohorts from all-speaker counts; note bilingual overlap and cutoff dates. | | |
-| **Working Class** | How do everyday communicative/livelihood use, media/publishing/service work conditions, and access compare across cycles? | Keep regional/jurisdictional, sectoral, and employment subgroups non-additive to parent totals; do not sum distinct metrics. | | |
-| **Lower-Income & Marginally Served** | How do Bengali/Bangla educational/literacy access, affordable media/connectivity, and mobility opportunities change under defined thresholds? | Keep distinct literacy/access/threshold definitions separate; note provisional status, geographic scope, and cutoff dates. | | |
-| **Government & Public Institutions** | How do public cultural/educational budgets, curriculum/official-use policies, academies/broadcasters, and archives evolve? | Separate national/state budgets, public broadcasters/academies, transfers, and public assets so totals are not inflated. | | |
-| **Businesses, Media & Civic Institutions** | How do publishers, broadcasters/digital platforms, creators, schools, and civic/diaspora bodies share output, jobs, and reach? | Distinguish commercial/public/civic ownership and platform/print channels from household assets; keep distinct series separate. | | |
+| Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) | Reference Links |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Upper Class** | Top wealth/income shares & asset concentration | Separate wealth (WID) from HIES income deciles; avoid double-counting. | **Gain / Concentrate** | Top 1% ~24.0% wealth (WIR 2026); D10 40.92% income share (~Tk 132,671/mo, HIES 2022). | [WID Bangladesh](https://wid.world/country/bangladesh/), [World Bank PIP](https://pip.worldbank.org/country-profiles/BGD) |
+| **Middle Class** | Real income vs. expenses & regional gaps | Separate mean vs. median; track urban/rural and divisional differences. | **Strain** | 2025 LSS avg income Tk 33,513 vs. expenses Tk 35,311; HIES 2022 Dhaka Tk 42,696 vs. Rangpur Tk 21,674. | [BBS](https://bbs.gov.bd/), [World Bank Data](https://data.worldbank.org/country/bangladesh) |
+| **Working Class** | Purchasing power, borrowing & care burden | Keep food/health/transport shares and informal/formal series separate. | **Strain** | 47.42% HH borrow (2025 LSS); food 45.76% (55–60% low-income), health 6.91% (high OOP), transport 5.3%. | [BBS](https://bbs.gov.bd/), [WHO Bangladesh](https://www.who.int/countries/bgd) |
+| **Lower-Income Population** | Poverty incidence & insurance coverage | Distinguish official HIES poverty from 2026 estimates and formal coverage. | **Loss / Strain** | 18.7% HIES poverty (2026 est. 22.5–24.6%); D1+D2 1.68% income share; 97.5–99.6% formally uninsured. | [BBS](https://bbs.gov.bd/), [World Bank PIP](https://pip.worldbank.org/country-profiles/BGD) |
+| **Government** | Debt/GDP, fiscal balance & social outlays | Separate external/domestic debt mix and pension/subsidy lines. | **Strain / Adjustment** | IMF WEO (Oct 2026) gross debt 40.5% of GDP; social security 1.87% (FY 2025–26), health ~0.6–0.75%. | [IMF DataMapper](https://www.imf.org/external/datamapper/profile/BGD), [World Bank Data](https://data.worldbank.org/country/bangladesh) |
+| **Businesses & Institutions** | GDP/capita PPP, credit growth & inflation shock | Keep consumption Gini separate from income Gini and forecast ranges. | **Strain / Adjustment** | GDP/capita PPP $10,153.71 (WB 2025); Gini 30.9 (2022); credit growth 6.29%; ADB 9.5% / IMF 10.9% CPI est. | [World Bank Data](https://data.worldbank.org/country/bangladesh), [IMF DataMapper](https://www.imf.org/external/datamapper/profile/BGD) |
 
-Divisions
+### Divisions & Reference Links
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
 * 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
@@ -214,10 +190,9 @@ Divisions
 * 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
 * 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
 * 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
-* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
 * **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
 * **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
-* 
