@@ -1,8 +1,9 @@
 <img width="1248" height="832" alt="arg1" src="https://github.com/user-attachments/assets/b87287e6-2669-4f2d-9c24-fc32407000a1" />
 
+[argentina-economic-system-case-study-v3.md](https://github.com/user-attachments/files/36580770/argentina-economic-system-case-study-v3.md)
 # ARGENTINA ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
-**Organization:** Structural Intelligence LLC (`https://structuralintelligence.llc/`)  
+**Organization:** Structural Intelligence LLC ([https://structuralintelligence.llc/](https://structuralintelligence.llc/))  
 **Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with State/Social/Intervention Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)  
 **Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)  
 **Last Updated:** December 18, 2026
@@ -251,30 +252,29 @@ Applied at the end of every historical period or policy cycle:
 
 ## 9. Argentina Stratum Audit Ledger
 
-| Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Upper Class** | How do top incomes, land/business/property/FX wealth, and return shares evolve across cycles? | Separate wealth/assets from income; avoid double-counting corporate/asset holdings and overlapping roles. | **Gain / Concentrate** | Q5/Deciles 9–10 capture 38.6% of urban household income (~ARS 3.93M/mo est.; high-stratum per-capita mean ARS 1,672,291, INDEC Q2 2026). WID/WIR 2026: top 1% holds 24.2–25.8% of personal wealth, top 10% ~58.7% (undeclared USD/offshore caveat). |
-| **Middle Class** | How do real purchasing power, savings/property value, and inflation/living-cost pressures shift? | Separate class counts from all-resident averages; adjust nominal series for inflation/CPI and cutoff dates. | **Strain** | Q3/Deciles 5–6 ~ARS 1.74M/mo est. (broader middle stratum per-capita mean ARS 624,276, INDEC Q2 2026); ~22–24% food share with minimal net saving. Annualized median per-capita household income ARS 5.40M (Q4 2025 EPH). |
-| **Working Class** | How do formal/informal real wages, union/benefit coverage, and living costs compare across cycles? | Keep formal, informal, and sectoral subgroups non-additive to parent totals; do not sum distinct wage series. | **Strain** | Median main-job income ARS 900,000/mo (~USD 591, INDEC EPH Q2 2026) vs. registered private-sector gross wage ARS 1,608,683/mo (~USD 1,056, SIPA May 2026), highlighting formal/informal split. |
-| **Lower-Income Population** | How do poverty/deprivation rates and real wage/transfer/subsidy adequacy change under defined thresholds? | Keep distinct poverty/inflation definitions separate; note provisional status, survey/CPI basis, and cutoff dates. | **Strain / Loss** | Q1 income up to ARS 820,000/mo (~100% basic consumption; 34.5% food, INDEC Q2 2026). Official poverty 32.3% individuals / 24.4% households (INDEC H1 2026); 35.5% urban without formal health insurance (46.5% under 18). |
-| **Government** | How do federal/provincial/municipal revenues, spending/subsidies/transfers, public/central-bank/external debt, and public assets evolve? | Separate budgets, funds, transfers, and debt/liabilities so totals are not inflated. | **Strain / Adjustment** | IMF WEO (Oct 2026): 2026 general government gross debt 69.3% of GDP. Pensions/social security ~7–9% of GDP (nearly half of primary federal spending in 2026); stabilization cut annual inflation from ~290% (early 2024) to 31.9% (Nov 2026). |
-| **Businesses & Institutions** | How do agribusiness, industrial/service/retail firms, micro/informal enterprises, and state/financial entities share output, jobs, and credit? | Distinguish ownership/public/private form and formality from control; keep distinct series separate. | **Mixed / Adjustment** | World Bank 2025 GDP per capita PPP: 32,586.6 international dollars; Gini 42.4 (2024) rising to 0.442 (Q1 2026). Shock-therapy disinflation and deregulation altered credit, FX, and domestic-demand conditions. |
+| Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) | Reference Links |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Upper Class** | How do top incomes, land/business/property/FX wealth, and return shares evolve across cycles? | Separate wealth/assets from income; avoid double-counting corporate/asset holdings and overlapping roles. | **Gain / Concentrate** | Q5/Deciles 9–10 capture 38.6% of urban household income (~ARS 3.93M/mo est.; high-stratum per-capita mean ARS 1,672,291, INDEC Q2 2026). WID/WIR 2026: top 1% holds 24.2–25.8% of personal wealth, top 10% ~58.7% (undeclared USD/offshore caveat). | [INDEC](https://www.indec.gob.ar/), [WID Argentina](https://wid.world/country/argentina/) |
+| **Middle Class** | How do real purchasing power, savings/property value, and inflation/living-cost pressures shift? | Separate class counts from all-resident averages; adjust nominal series for inflation/CPI and cutoff dates. | **Strain** | Q3/Deciles 5–6 ~ARS 1.74M/mo est. (broader middle stratum per-capita mean ARS 624,276, INDEC Q2 2026); ~22–24% food share with minimal net saving. Annualized median per-capita household income ARS 5.40M (Q4 2025 EPH). | [INDEC EPH](https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-31-58), [INDEC](https://www.indec.gob.ar/) |
+| **Working Class** | How do formal/informal real wages, union/benefit coverage, and living costs compare across cycles? | Keep formal, informal, and sectoral subgroups non-additive to parent totals; do not sum distinct wage series. | **Strain** | Median main-job income ARS 900,000/mo (~USD 591, INDEC EPH Q2 2026) vs. registered private-sector gross wage ARS 1,608,683/mo (~USD 1,056, SIPA May 2026), highlighting formal/informal split. | [INDEC EPH](https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-31-58), [INDEC About](https://www.indec.gob.ar/indec/web/Institucional-Indec-QuienesSomosEng) |
+| **Lower-Income Population** | How do poverty/deprivation rates and real wage/transfer/subsidy adequacy change under defined thresholds? | Keep distinct poverty/inflation definitions separate; note provisional status, survey/CPI basis, and cutoff dates. | **Strain / Loss** | Q1 income up to ARS 820,000/mo (~100% basic consumption; 34.5% food, INDEC Q2 2026). Official poverty 32.3% individuals / 24.4% households (INDEC H1 2026); 35.5% urban without formal health insurance (46.5% under 18). | [INDEC](https://www.indec.gob.ar/), [World Bank PIP](https://pip.worldbank.org/country-profiles/ARG) |
+| **Government** | How do federal/provincial/municipal revenues, spending/subsidies/transfers, public/central-bank/external debt, and public assets evolve? | Separate budgets, funds, transfers, and debt/liabilities so totals are not inflated. | **Strain / Adjustment** | IMF WEO (Oct 2026): 2026 general government gross debt 69.3% of GDP. Pensions/social security ~7–9% of GDP (nearly half of primary federal spending in 2026); stabilization cut annual inflation from ~290% (early 2024) to 31.9% (Nov 2026). | [IMF DataMapper](https://www.imf.org/external/datamapper/profile/ARG), [INDEC](https://www.indec.gob.ar/) |
+| **Businesses & Institutions** | How do agribusiness, industrial/service/retail firms, micro/informal enterprises, and state/financial entities share output, jobs, and credit? | Distinguish ownership/public/private form and formality from control; keep distinct series separate. | **Mixed / Adjustment** | World Bank 2025 GDP per capita PPP: 32,586.6 international dollars; Gini 42.4 (2024) rising to 0.442 (Q1 2026). Shock-therapy disinflation and deregulation altered credit, FX, and domestic-demand conditions. | [World Bank PIP](https://pip.worldbank.org/country-profiles/ARG), [IMF DataMapper](https://www.imf.org/external/datamapper/profile/ARG) |
 
 ### Divisions & Reference Links
-* 🌩 Sentinel Overview: `https://structuralintelligence.llc/sentinel-overview`
-* 📋 Sentinel Menu: `https://structuralintelligence.llc/sentinel-menu`
-* 📚 Atlas Overview: `https://structuralintelligence.llc/atlas-overview`
-* 📖 Atlas Library: `https://structuralintelligence.llc/atlas-library`
-* 🚀 Rare Air Overview: `https://structuralintelligence.llc/rareair-overview`
-* 🛡 CrownShield Overview: `https://structuralintelligence.llc/crownshield-overview`
-* ⚙ Engineering Standards Overview: `https://structuralintelligence.llc/engineering-standards-overview`
-* 🎵 Cadence Overview: `https://structuralintelligence.llc/cadence-overview`
-* 🌌 Zenith Overview: `https://structuralintelligence.llc/zenith-overview`
-* 📦 Full Inventory: `https://structuralintelligence.llc/full-inventory.html`
-* **Structural Intelligence LLC:** `https://structuralintelligence.llc/`
-* **Doctrine & Ontology:** `https://structuralintelligence.llc/structural-intelligence`
-* **English Mirror (Home):** `https://structuralintelligence.llc/en/`
-* **GitHub Wiki:** `https://github.com/StructuralIntelligence/structural-intelligence/wiki`
-* **Substack:** `https://structuralintelligencellc.substack.com`
-* **LinkedIn:** `https://www.linkedin.com/in/scott-angell-1884a83b6/`
-* 
+* 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
+* 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
+* 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
+* 📖 [Atlas Library](https://structuralintelligence.llc/atlas-library)
+* 🚀 [Rare Air Overview](https://structuralintelligence.llc/rareair-overview)
+* 🛡 [CrownShield Overview](https://structuralintelligence.llc/crownshield-overview)
+* ⚙ [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
+* 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
+* 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
+* 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
+* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
+* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
+* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
