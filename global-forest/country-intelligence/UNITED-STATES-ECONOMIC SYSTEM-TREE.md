@@ -31,32 +31,32 @@ BLS 2025 Consumer Expenditure Survey averages show very different income-to-spen
 
 ### 3. How much money is left?
 The three mandatory horizontal bar charts below use **one consistent measurement scale**: every bar is a percentage of that group's **average annual pre-tax income** (100.00% = 30 blocks, so each block = 3.33% of pre-tax income; bars above 100% are capped at 30 blocks with exact percentages noted). **Taxes Paid** are excluded from the expenditure bars to avoid double-counting. Verified Food-to-income shares from [BLS 2025 Mean Item Share Table 1101](https://www.bls.gov/cex/tables/calendar-year/mean-item-share-average-standard-error/cu-income-quintiles-before-taxes-2025.xlsx) are marked **(verified)**; Housing, Healthcare, Transportation, and Other Expenses remain **ESTIMATE / ILLUSTRATIVE** until every non-food sub-line is directly parsed from the XLSX workbook:
-
 ```text
 LOWER-INCOME HOUSEHOLDS (Lowest 20%: $18,125 pre-tax income; scale = % of pre-tax income; taxes separate)
 Food           |█████████░░░░░░░░░░░░░░░░░░░░░|  28.45% (verified; $5,156 / $18,125)
-Housing        |██████████████████░░░░░░░░░░░░|  70.95% (estimate; share of pre-tax income)
-Healthcare     |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  20.93% (estimate; share of pre-tax income)
-Transportation |██████░░░░░░░░░░░░░░░░░░░░░░░░|  34.54% (estimate; share of pre-tax income)
-Other Exp.     |████████████████░░░░░░░░░░░░░░|  54.47% (estimate; combined exp. = 209.34%)
-Shortfall      |██████████████████████████████| -109.34% (-$19,810 shortfall; separate bar, not an expense)
+Housing        |█████████████████████░░░░░░░░░|  70.95% (est.; pending XLSX)
+Healthcare     |██████░░░░░░░░░░░░░░░░░░░░░░░░|  20.93% (est.; pending XLSX)
+Transportation |██████████░░░░░░░░░░░░░░░░░░░░|  34.54% (est.; pending XLSX)
+Other Exp.     |████████████████░░░░░░░░░░░░░░|  54.47% (est.; total exp. = 209.34%)
+Shortfall      |██████████████████████████████| -109.34% (-$19,810 diff.; separate bar, not an expense)
 
 MIDDLE-INCOME HOUSEHOLDS (Third 20%: $78,584 pre-tax income; scale = % of pre-tax income; taxes separate)
 Food           |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  12.34% (verified; $9,701 / $78,584)
-Housing        |█████████░░░░░░░░░░░░░░░░░░░░░|  29.85% (estimate; share of pre-tax income)
-Healthcare     |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   7.03% (estimate; share of pre-tax income)
-Transportation |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.49% (estimate; share of pre-tax income)
-Other Exp.     |███████░░░░░░░░░░░░░░░░░░░░░░░|  24.07% (estimate; combined exp. = 87.78%)
-Money Left     |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  12.22% (+$9,601 diff. vs. pre-tax income)
+Housing        |█████████░░░░░░░░░░░░░░░░░░░░░|  29.85% (est.; pending XLSX)
+Healthcare     |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   7.03% (est.; pending XLSX)
+Transportation |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.49% (est.; pending XLSX)
+Other Exp.     |███████░░░░░░░░░░░░░░░░░░░░░░░|  24.07% (est.; total exp. = 87.78%)
+Income - Exp.  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  12.22% (+$9,601 diff. vs. pre-tax income)
 
 UPPER-INCOME HOUSEHOLDS (Highest 20%: $286,188 pre-tax income; scale = % of pre-tax income; taxes separate)
 Food           |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   6.43% (verified; $18,415 / $286,188)
-Housing        |██████░░░░░░░░░░░░░░░░░░░░░░░░|  18.89% (estimate; share of pre-tax income)
-Healthcare     |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.90% (estimate; share of pre-tax income)
-Transportation |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|   9.19% (estimate; share of pre-tax income)
-Other Exp.     |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  17.33% (estimate; combined exp. = 55.74%)
-Money Left     |█████████████░░░░░░░░░░░░░░░░░|  44.26% (+$126,676 diff. vs. pre-tax income)
+Housing        |██████░░░░░░░░░░░░░░░░░░░░░░░░|  18.89% (est.; pending XLSX)
+Healthcare     |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.90% (est.; pending XLSX)
+Transportation |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|   9.19% (est.; pending XLSX)
+Other Exp.     |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  17.33% (est.; total exp. = 55.74%)
+Income - Exp.  |█████████████░░░░░░░░░░░░░░░░░|  44.26% (+$126,676 diff. vs. pre-tax income)
 ```
+
 
 ### 4. Who owns the wealth?
 Private households, corporations, and asset managers hold most U.S. business equity, real estate, and financial wealth, with heavy concentration in top wealth tiers tracked by the [Federal Reserve Distributional Financial Accounts](https://www.federalreserve.gov/releases/z1/dataviz/dfa/index.html). Public infrastructure, parks, schools, and federal/state balance sheets belong to the public.
