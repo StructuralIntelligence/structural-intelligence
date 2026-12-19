@@ -34,20 +34,29 @@ National average family expenditure in the 2025 preliminary PSA FIES was ₱321,
 Across all Filipino families, the 2025 preliminary implied annual income-minus-spending gap was ₱89,500 (down from ₱95,180 in 2023). Because Q1/Q3/Q5 combined decile averages are pending Table A/3/6 aggregation, the three horizontal bar charts below use a **20-block share/budget reference scale** (non-additive cash-buffer note):
 
 ```text
-LOWER-INCOME / BOTTOM DECILE (D1: ₱170,580/yr avg; ₱155,600/yr spend; taxes separate)
-Food (ref.)    |███████░░░░░░░░░░░░░|  33.3%+ (nat'l food share; higher in poor cohorts)
-Housing/Other  |██████████░░░░░░░░░░|  ~50-55% (est. basic share)
-Buffer/Gap     |███░░░░░░░░░░░░░░░░░|  ~₱14,980/yr implied gap (tight margin)
+LOWER-INCOME HOUSEHOLDS (D1 ref.: ₱170,580/yr inc.; ₱155,600/yr spend; scale = % of avg. inc.; taxes separate)
+Food           |███████████████████████████░░░|  91.22% (est. ref.; national 33.3% share not decile-split)
+Housing        |██████████████████████████████|  pending (est.; pending PSA decile XLSX)
+Healthcare     |██████████████████████████████|  pending (est.; pending PSA decile XLSX)
+Transportation |██████████████████████████████|  pending (est.; pending PSA decile XLSX)
+Other Exp.     |██████████████████████████████|  pending (est.; pending PSA decile XLSX)
+Income - Exp.  |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|   8.78% (+₱14,980 diff. vs. D1 spend)
 
-MIDDLE-INCOME CONTEXT (National Avg: ₱411,350/yr inc; ₱321,850/yr spend; D5 growth cited)
-Food (ver.)    |███████░░░░░░░░░░░░░|  33.3% (nat'l share)
-Housing/Other  |████░░░░░░░░░░░░░░░░|  21.6% (housing/utilities) + 17.6% (rest/health/trans)
-Buffer/Gap     |█████░░░░░░░░░░░░░░░|  ₱89,500/yr implied gap (down from ₱95,180 in 2023)
+MIDDLE-INCOME HOUSEHOLDS (Nat'l avg. ref.: ₱411,350/yr inc.; ₱321,850/yr spend; scale = % of avg. inc.; taxes separate)
+Food           |██████████░░░░░░░░░░░░░░░░░░░░|  33.30% (of spend ref.; PSA 2025p)
+Housing        |██████░░░░░░░░░░░░░░░░░░░░░░░░|  21.60% (of spend ref.; 27.3% NCR)
+Healthcare     |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.50% (of spend ref.; 41.2% OOP CHE)
+Transportation |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   6.90% (of spend ref.; PSA 2025p)
+Other Exp.     |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  15.94% (est. ref.; incl. 7.0% rest./accom.)
+Income - Exp.  |███████░░░░░░░░░░░░░░░░░░░░░░░|  21.76% (+₱89,500 diff. vs. nat'l spend)
 
-UPPER-INCOME / TOP DECILE (D10: ₱1,035,410/yr avg; ₱693,810/yr spend; Q5 share 46.9% in 2023)
-Food (ref.)    |███████░░░░░░░░░░░░░|  <33.3% (lower share of budget)
-Housing/Other  |██████░░░░░░░░░░░░░░|  Mixed lifestyle/housing outlays
-Buffer/Gap     |███████░░░░░░░░░░░░░|  ₱341,600/yr implied gap (32.99% of D10 income)
+UPPER-INCOME HOUSEHOLDS (D10 ref.: ₱1,035,410/yr inc.; ₱693,810/yr spend; scale = % of avg. inc.; taxes separate)
+Food           |██████████████████████████████|  pending (est.; pending PSA D10 XLSX)
+Housing        |██████████████████████████████|  pending (est.; pending PSA D10 XLSX)
+Healthcare     |██████████████████████████████|  pending (est.; pending PSA D10 XLSX)
+Transportation |██████████████████████████████|  pending (est.; pending PSA D10 XLSX)
+Other Exp.     |██████████████████████████████|  pending (est.; pending PSA D10 XLSX)
+Income - Exp.  |██████████░░░░░░░░░░░░░░░░░░░░|  32.99% (+₱341,600 diff. vs. D10 spend)
 ```
 
 ### 4. Who owns the wealth?
