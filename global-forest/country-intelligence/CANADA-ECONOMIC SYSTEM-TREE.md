@@ -1,6 +1,5 @@
 <img width="1248" height="832" alt="canada2" src="https://github.com/user-attachments/assets/888f9575-5d87-481b-a7a9-4f561ddff1cc" />
 
-
 # CANADA ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
 **Organization:** Structural Intelligence LLC ([https://structuralintelligence.llc/](https://structuralintelligence.llc/))  
@@ -12,39 +11,60 @@
 
 ## SECTION 0: WHAT DOES THIS ECONOMIC SYSTEM MEAN FOR ORDINARY PEOPLE?
 
-In plain terms, Canada runs a **mixed capitalist economy** (advanced G7 market system): private enterprises, banks, energy producers, and resource firms operate alongside federal and provincial governments that tax, deliver provincial healthcare and social programs, fund public pensions, and adjust monetary and trade policy.
+In plain terms, Canada runs a **mixed capitalist economy** (advanced free-market G7 system): predominantly private-sector production and free trade operate alongside targeted government regulation, Crown corporations, universal Medicare, and a comprehensive federal-provincial social safety net.
 
 ### 1. How much money do people make?
-* **Benchmark note:** Exact Statistics Canada household income quintiles, CPI weights, and debt/wealth series were not pasted in the prior turn and remain flagged for direct ingestion before final lock.
-* **Growth context:** Real GDP growth slowed to **1.9%** in 2025 and a projected **1.0%** in 2026 (including a brief two-quarter technical contraction around late 2025/early 2026 before rebounding in Q2–Q3 2026), per Bank of Canada October 2026 projections.
+Official data separates international PPP benchmarks from Statistics Canada after-tax median and disposable-income quintile series:
+* **GDP per capita (PPP):** $66,745.82 in current international dollars (2025, World Bank WDI; up 1.93% from $65,482.95 in 2024 and $64,962.19 in 2023; **$57,989.58** in constant 2021 international dollars, +0.79% YoY).
+* **Median after-tax income (2024, released April 2026):** **CA$75,500/year** for all household units (+1.8% nominal from CA$74,200 in 2023; essentially flat in real terms) — **CA$108,900** for economic families (2+; CA$118,400 non-senior, CA$83,200 senior) and **CA$41,000** for unattached individuals (CA$42,700 non-senior, CA$38,600 senior) (Statistics Canada Canadian Income Survey, 2024).
+* **Average annual disposable income by quintile (2025, Table 36-10-0587-01):** National all-household average **CA$104,430**; **Q1 (lowest 20%)** CA$32,802 (~CA$2,734/mo, +2.6%); **Q3 (middle 20%)** CA$87,705 (~CA$7,309/mo, 16.8% share, +4.9%); **Q5 (highest 20%)** CA$219,061 (~CA$18,255/mo, +4.1%, 6.68× Q1).
 
 ### 2. Where does their money go?
-* **Energy & trade pass-through:** Middle East refining disruptions pushed gasoline up **>30% YoY** by autumn 2026, while U.S. sectoral and Section 338 tariffs raised trade friction across steel, aluminum, autos, machinery, plastics, furniture, and wood/paper goods.
-* **Fiscal relief:** Federal authorities paired tariff-relief and affordability measures totaling **>CA$25 billion** with monetary tightening to cushion household budgets.
+From the latest revised Statistics Canada **Survey of Household Spending (Table 11-10-0222-01)**, average current consumption on goods and services was **CA$76,146/year** (CA$76,750 initial estimate):
+* **Shelter (Housing):** **32.1–32.2%** of current consumption (**CA$24,501/yr**; 23.3% of total expenditure incl. taxes/pensions/insurance). Homeowners with mortgages spend CA$38,718/yr (37.2% of consumption); without mortgages CA$13,750/yr; renters CA$18,333/yr (33.0% spending 30%+ of income on shelter). Q1 spends **34.8%**, Q3 **31.9%**, Q5 **32.2%**; Ontario **35.8%** (CA$29,312), BC **34.8%** (CA$28,739).
+* **Transportation:** **15.8%** of current consumption (**CA$12,019/yr**; 11.4% of total expenditure; 85.3% private CA$10,251 / 14.7% public CA$1,768). Q1 **13.3%**, Q3 **16.0%**, Q5 **15.9%**.
+* **Food:** **15.7%** of current consumption (**CA$11,933/yr**; 11.3% of total expenditure; 71.9% groceries CA$8,579 / 27.8% restaurants CA$3,316). Q1 **17.9%**, Q3 **15.6%**, Q5 **14.6%**; highest in NL (**19.9%**), PEI/MB (**18.3%**), lowest in ON (**14.4%**), BC (**14.7%**).
+* **Direct household healthcare:** **~4.0%** of current consumption (**CA$3,060/yr**; CA$2,313 / 3.04% direct out-of-pocket; 2.9% of total expenditure).
 
 ### 3. How much money is left?
-Because exact Canadian quintile expenditure and tax tables were not pasted, the bar chart below is a **pending-verification placeholder** (do not treat as verified cash savings):
+Because disposable income (2025 DHEA) and consumption spending (latest full SHS) come from distinct Statistics Canada tables, the three horizontal bar charts below use a **20-block share/budget reference scale** (not audited post-tax single-year savings totals):
 
 ```text
-LOWER-INCOME HOUSEHOLDS   [PENDING STATISTICS CANADA / SURVEY INPUT]
-MIDDLE-INCOME HOUSEHOLDS  [PENDING STATISTICS CANADA / SURVEY INPUT]
-UPPER-INCOME HOUSEHOLDS   [PENDING STATISTICS CANADA / SURVEY INPUT]
+LOWER-INCOME (Q1: CA$32,802/yr disp. inc. [2025]; CA$40,080/yr consumption [SHS])
+Shelter (SHS)  |███████░░░░░░░░░░░░░|  34.8% (of consumption)
+Transp./Food   |██████░░░░░░░░░░░░░░|  13.3% transp. + 17.9% food (31.2% combined)
+Buffer/Gap     |░░░░░░░░░░░░░░░░░░░░|  Persistent deficit (borrowing/drawdown; transfer-reliant)
+
+MIDDLE-INCOME (Q3: CA$87,705/yr disp. inc. [2025]; ~CA$70k-73k est. consumption [SHS])
+Shelter (SHS)  |██████░░░░░░░░░░░░░░|  31.9% (of consumption)
+Transp./Food   |██████░░░░░░░░░░░░░░|  16.0% transp. + 15.6% food (31.6% combined)
+Buffer/Gap     |███░░░░░░░░░░░░░░░░░|  ~Break-even / modest net saving buffer
+
+UPPER-INCOME (Q5: CA$219,061/yr disp. inc. [2025]; CA$123,447/yr consumption [SHS])
+Shelter (SHS)  |██████░░░░░░░░░░░░░░|  32.2% (of consumption)
+Transp./Food   |██████░░░░░░░░░░░░░░|  15.9% transp. + 14.6% food (30.5% combined)
+Buffer/Gap     |█████████░░░░░░░░░░░|  Largest net savings surplus (+3.9% net saving in 2025)
 ```
 
 ### 4. Who owns the wealth?
-Private land, natural-resource, real-estate, and financial assets are held primarily across households, pension funds, and corporations; exact top-1% net wealth shares remain pending WID/Statistics Canada verification.
+Under the **PBO High-Net-Worth Family Database**, the top **1%** of families hold **23.8%** of total household net wealth (CA$7.4M threshold; **29.3%** under WID individual-adult methodology), the top **0.1%** hold **11.4%** (CA$35.8M), the top **0.01%** hold **5.3%** (CA$171.5M), the top **10%** hold **52.7%** (CA$2.0M), the top **20%** hold **69.2%** (CA$1.3M), the middle **40%** hold **27.6%** (CA$300k–CA$1.3M), and the bottom **40%** hold **3.3%** (<CA$300k).
 
 ### 5. What does the government provide?
-Canada combines federal/provincial public services, retirement/social programs, and **>CA$25 billion** in 2025–2026 tariff-relief and affordability support alongside Bank of Canada inflation-control operations (1%–3% control range).
+* **Health coverage:** Provincial/territorial Medicare covers ~**98–99%** of residents (citizens and permanent residents) for core hospital/physician care, leaving **1–2%** (~400k–800k, mainly undocumented/temporary residents and waiting-period newcomers) without Medicare and **20–21%** (~7.5M) without supplemental prescription drug coverage.
+* **Public social & health spending:** Combined consolidated public spending on health and social protection equals **~18–19% of GDP** (**24.9%** under broader OECD SOCX):
+  * **Public healthcare:** **~9.0–9.2% of GDP** (71.4% of CIHI 2026 projected **12.8% / CA$433.1B** total health spending; CA$289.40B in 2025 StatCan accounts).
+  * **Public pensions:** **~5.0–5.3% of GDP** (OAS/GIS ~2.5% + CPP/QPP ~2.5–2.8%).
+  * **Non-pension social protection:** **~3.8–4.0% of GDP** (EI, CCB, disability, veterans, provincial assistance; total social protection CA$289.41B / ~9.0% of GDP in 2025).
 
 ### 6. Which economic system delivers better results?
-* **Mixed economies (like Canada):** Pair open-market trade and banking with public cushions, but remain exposed to external tariff and energy shocks.
+Observed Canadian outcomes (**11.0%** official 2024 poverty / **11.2%** provisional 2025, **31.5** World Bank Gini in 2022, **115.6%** IMF 2026 gross debt-to-GDP vs. **~9–10%** net debt-to-GDP after CPP/QPP assets, and the 2025–2026 tariff/energy shock) must be separated from general system traits:
+* **Mixed economies (like Canada):** Pair open-market trade and universal core care with targeted transfers, while remaining exposed to bilateral tariff/energy shocks and shelter-cost pressure.
 * **Capitalism:** Drives investment and productivity, but can widen wealth concentration and care-cost gaps.
 * **Socialism:** Expands public/universal buffers, but faces tax, productivity, and fiscal-sustainability limits.
 * **Communism:** Centralizes major assets and planning under state control; historically linked to rationing, shortages, and weak mobility.
 
 ### 7. The Bottom Line
-The 2025–2026 U.S. tariff conflict (effective rate up from **0.1%** pre-2025 to **7.5%**) and Middle East energy shock lifted CPI from **2.07%** (2025) to **3.1–3.2%** (May–Oct 2026) before cooling to **2.4%** in Nov 2026 (**2.0%** core CPI-median), prompting the Bank of Canada to lift its policy rate to **2.75%** in December 2026.
+Canada combines high PPP output (**$66,745.82** in 2025), low net public debt (**~9–10%** of GDP after CPP/QPP assets), and moderate income inequality (**31.5** Gini) with rising shelter costs (**32.1%** of consumption), persistent Q1 deficits, and 2025–2026 trade/energy shock strain (effective U.S. tariffs **0.1% → 7.5%**, headline CPI peaking **3.1–3.2%** before cooling to **2.4%** in Nov 2026, BoC policy rate **2.75%** in Dec 2026).
 
 ---
 
@@ -65,9 +85,9 @@ The 2025–2026 U.S. tariff conflict (effective rate up from **0.1%** pre-2025 t
 
 ## 1. Case Study Scope & Structural Classification Rule
 
-Maps the **Canada Economic System** inside the **Structural Intelligence Forest** and **Structural Evolution Grove**, tracking how **Mixed Economic Systems** (federal/provincial governance, inflation targeting, trade/tariff relief) interact with **The Tree of Capitalism** and **The Tree of Socialism**.
+Maps the **Canada Economic System** inside the **Structural Intelligence Forest** and **Structural Evolution Grove**, tracking how **Mixed Economic Systems** (federal/provincial governance, Medicare, OAS/GIS/CPP/QPP, EI/CCB, Bank of Canada inflation targeting, trade/tariff relief) interact with **The Tree of Capitalism** (private banking, energy, resources, trade) and **The Tree of Socialism** (universal core healthcare and social-protection commitments).
 
-* **Anti-Double-Counting Safeguard:** Separate trade-shock pass-through from core CPI-median, and flag missing Statistics Canada income/wealth tables rather than interpolating.
+* **Anti-Double-Counting Safeguard:** Keep gross debt (**115.6%**) separate from net debt (**~9–10%** after CPP/QPP assets), PBO family wealth (**23.8%** top 1%) separate from WID adult wealth (**29.3%**), and 2025 DHEA disposable income separate from SHS consumption tables.
 * **Permanent Tree Numbers Unassigned:** Preserves the core doctrine sequence.
 
 ---
@@ -84,19 +104,19 @@ Maps the **Canada Economic System** inside the **Structural Intelligence Forest*
 ## 3. Trunk: Federal, Market, Intervention & Institutional Mechanics
 
 * **Ownership:** Predominantly private across banking, energy, mining, and services, alongside Crown corporations and public infrastructure.
-* **Authority:** Federal and provincial division of powers, with Bank of Canada monetary policy.
-* **Markets & Distribution:** Export-sensitive pricing and credit transmission shaped by U.S. trade rules and global energy markets.
+* **Authority:** Federal and provincial division of powers, with Bank of Canada monetary policy (1–3% CPI control range).
+* **Markets & Distribution:** Export-sensitive pricing and credit transmission shaped by U.S. trade rules, global energy markets, and federal-provincial transfers.
 
 ---
 
 ## 4. Branches: Six-Stratum Audit Across the Canadian Economy
 
-1. **Upper Class:** Equity, resource, and real-estate holders; track asset/FX exposure separately from wages.
-2. **Middle Class:** Salaried/professional and mortgage/rent-exposed households facing rate and fuel shifts.
-3. **Working Class:** Trade-exposed manufacturing, auto, forestry, and service workers.
-4. **Lower-Income Population:** Households most sensitive to gasoline/food spikes and affordability transfers.
-5. **Government:** Federal/provincial budgets and Bank of Canada balance sheet (>CA$25B relief; 2.75% policy rate).
-6. **Businesses & Institutions:** Exporters, banks, and supply chains under 7.5% effective U.S. tariffs.
+1. **Upper Class:** Top-1% PBO family wealth (**23.8%**; CA$7.4M threshold) / Q5 disposable income **CA$219,061** (+4.1% in 2025, led by self-employment +9.1% and investments +1.4%).
+2. **Middle Class:** Q3 disposable income **CA$87,705** (+4.9% in 2025; 16.8% share), ~break-even with shelter (**31.9%**), transport (**16.0%**), and food (**15.6%**).
+3. **Working Class:** Trade-exposed manufacturing, auto, forestry, and service workers facing shelter, fuel (**>30% YoY** autumn 2026), and tariff pressure.
+4. **Lower-Income Population:** Q1 disposable income **CA$32,802** vs. **CA$40,080** consumption (persistent deficit, transfer-reliant); official poverty **11.0%** (2024; **11.2%** prov. 2025; **26.4%** unattached individuals).
+5. **Government:** Federal/provincial budgets (**115.6%** IMF 2026 gross debt; **~9–10%** net debt; **~2.7%** deficit), **~18–19% of GDP** combined health/social protection, and **>CA$25B** 2025–2026 tariff-relief measures.
+6. **Businesses & Institutions:** Exporters, banks, and supply chains under **7.5%** effective U.S. tariffs (up from **0.1%** pre-2025).
 
 ---
 
@@ -104,28 +124,28 @@ Maps the **Canada Economic System** inside the **Structural Intelligence Forest*
 
 1. **Original Structure:** Confederation federalism and resource/trade foundations.
 2. **Expansion:** Integrated North American trade and financial scaling.
-3. **Wealth Distribution:** Asset/housing stratification across provinces and cohorts.
-4. **Structural Drift:** Trade-concentration vulnerability and energy-price sensitivity.
-5. **Crisis / Adaptation:** **2025–2026 U.S. tariff & Middle East energy shock**—2025 sectoral tariffs (50% steel/aluminum, 25% non-U.S. auto content) and Aug–Oct 2026 Section 338 tariffs (50% on machinery, plastics, furniture, wood/paper) lifted the average effective U.S. tariff rate from **0.1%** pre-2025 to **7.5%**; Middle East refining disruptions pushed gasoline **>30% YoY**, driving a shallow two-quarter technical contraction around late 2025/early 2026 and GDP deceleration from **1.9%** (2025) to **1.0%** projected (2026).
+3. **Wealth Distribution:** PBO top-1% family wealth at **23.8%**, bottom-40% at **3.3%**, World Bank Gini **31.5** (2022).
+4. **Structural Drift:** Shelter-cost pressure (**32.1%** of consumption; **35.8%** ON, **34.8%** BC), prescription-drug gap (**20–21%**), and trade-concentration vulnerability.
+5. **Crisis / Adaptation:** **2025–2026 U.S. tariff & Middle East energy shock**—2025 sectoral tariffs (50% steel/aluminum, 25% non-U.S. auto content) and Aug–Oct 2026 Section 338 tariffs (50% on machinery, plastics, furniture, wood/paper) lifted effective U.S. tariffs from **0.1%** to **7.5%**; Middle East refining disruptions pushed gasoline **>30% YoY**, driving a shallow two-quarter technical contraction around late 2025/early 2026 and GDP deceleration from **1.9%** (2025) to **1.0%** projected (2026).
 6. **Stabilization / Transformation:** Rebound in Q2–Q3 2026, CPI cooling from **3.1–3.2%** (May–Oct 2026) to **2.4%** in Nov 2026 (**2.0%** core CPI-median), Bank of Canada rate hike to **2.75%** (Dec 2026), and **>CA$25B** in federal tariff-relief and affordability measures.
 
 ---
 
 ## 6. Fruit & Seeds: Measurable Outcomes & Structural Seeds
 
-* **Fruit:** **1.9%** GDP growth (2025) slowing to **1.0%** projected (2026); headline CPI **2.07%** (2025) → **3.1–3.2%** (May–Oct 2026) → **2.4%** (Nov 2026, core **2.0%**); policy rate **2.75%** (Dec 2026).
-* **Seeds:** Export-market diversification, **>CA$25B** relief execution, refining/energy resilience, and tariff-negotiation credibility.
+* **Fruit:** **$66,745.82** PPP/capita (2025); **CA$75,500** median after-tax income (2024); **11.0%** official poverty (2024 / **11.2%** prov. 2025); **31.5** Gini (2022); **115.6%** gross / **~9–10%** net debt/GDP (2026); **2.4%** Nov 2026 CPI (**2.0%** core); **2.75%** BoC rate.
+* **Seeds:** Export-market diversification, **>CA$25B** relief execution, shelter-supply expansion, prescription-drug coverage expansion, and refining/energy resilience.
 
 ---
 
 ## 7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
 
-> `U.S. Tariff & Energy Shocks → Open Mixed Market System → Fiscal Relief (>CA$25B) & BoC Tightening (2.75%) → Output/Contracting Rebound → CPI Normalization (2.4%) → New Conditions`
+> `U.S. Tariff & Energy Shocks → Open Mixed Market System → Fiscal Relief (>CA$25B) & BoC Tightening (2.75%) → Shallow Contraction & Q2–Q3 Rebound → CPI Normalization (2.4%) → New Conditions`
 
-1. **Who gained?** Select energy/FX-exposed producers and savers during rate normalization; targeted relief recipients.
-2. **Who lost?** Tariff-exposed manufacturing/resource sectors (steel, aluminum, autos, machinery, plastics, furniture, wood/paper) and fuel-burdened commuters during autumn spikes.
-3. **Who controlled the resources?** Private banks, resource/corporate owners, and federal/provincial/BoC policy authorities.
-4. **More or less stable?** Demonstrated rebound capacity after the shallow technical contraction, yet less insulated from bilateral tariff escalation and global refining shocks.
+1. **Who gained?** Top-quintile savers/self-employed earners (+4.1% disp. income, +3.9% net saving in 2025); targeted relief recipients.
+2. **Who lost?** Tariff-exposed manufacturing/resource sectors, fuel-burdened commuters during autumn spikes, Q1 deficit households, and unattached individuals (**26.4%** poverty).
+3. **Who controlled the resources?** Private banks, resource/corporate owners, CPP/QPP funds, and federal/provincial/BoC policy authorities.
+4. **More or less stable?** Institutionally resilient with low net debt (**~9–10%**) and quick CPI cooling (**2.4%**), yet exposed to bilateral tariff escalation, shelter strain, and global refining shocks.
 
 ---
 
@@ -137,7 +157,7 @@ Maps the **Canada Economic System** inside the **Structural Intelligence Forest*
          ┌─────────────────────────────────┼─────────────────────────────────┐
          ▼                                 ▼                                 ▼
   [ MARKET & EXPORT BASE ]          [ FISCAL & BOC BUFFER ]           [ SHOCK & DRIFT LOOP ]
-  • Banking, energy & trade          • >CA$25B relief & 2.75% rate    • 7.5% tariff & oil spikes
+  • Banking, energy & trade         • Medicare, CPP/QPP & >CA$25B     • 7.5% tariff & oil spikes
          └─────────────────────────────────┼─────────────────────────────────┘
                                            │
          [ BRANCHES: Upper • Middle • Working • Lower-Income • Government • Business ]
@@ -154,12 +174,12 @@ Maps the **Canada Economic System** inside the **Structural Intelligence Forest*
 
 | Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) | Reference Links |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Upper Class** | Top wealth/income shares & asset exposure | Separate wealth/equity from wage series; pending WID/StatCan ingestion. | **Pending / Hold** | Exact top-1% share pending; rate/FX and relief dynamics tracked separately. | [Bank of Canada](https://www.bankofcanada.ca/), [Statistics Canada](https://www.statcan.gc.ca/) |
-| **Middle Class** | Real purchasing power & borrowing/CPI pressure | Separate headline CPI from core CPI-median and regional housing costs. | **Strain** | CPI rose from 2.07% (2025) to 3.1–3.2% (May–Oct 2026), cooled to 2.4% (Nov 2026; core 2.0%); BoC rate 2.75% (Dec 2026). | [Bank of Canada CPI](https://www.bankofcanada.ca/rates/indicators/key-variables/key-interest-rate/), [Statistics Canada](https://www.statcan.gc.ca/) |
-| **Working Class** | Tariff-exposed jobs & fuel/affordability squeeze | Keep sectoral/provincial exposure non-additive across parent totals. | **Strain / Loss** | 2025–26 U.S. tariffs (50% steel/aluminum/Section 338, 25% auto) & >30% YoY autumn gas spike; >CA$25B relief. | [Bank of Canada](https://www.bankofcanada.ca/), [Global Affairs Canada](https://www.international.gc.ca/) |
-| **Lower-Income Population** | Basic-needs strain & transfer adequacy | Pending StatCan low-income/poverty series; avoid double-counting relief. | **Strain** | Fuel/CPI rebound mitigated in part by >CA$25B federal tariff-relief and affordability measures. | [Statistics Canada](https://www.statcan.gc.ca/), [Bank of Canada](https://www.bankofcanada.ca/) |
-| **Government** | Fiscal relief outlays, debt & monetary stance | Separate federal fiscal relief from central-bank policy rate actions. | **Strain / Adjustment** | >CA$25B tariff-relief/affordability package; BoC policy rate at 2.75% (Dec 2026). | [Bank of Canada](https://www.bankofcanada.ca/), [IMF DataMapper](https://www.imf.org/external/datamapper/profile/CAN) |
-| **Businesses & Institutions** | Effective tariff burden & GDP growth trajectory | Separate technical contraction/rebound from annual GDP averages. | **Mixed / Adjustment** | Effective U.S. tariff 0.1% → 7.5% (BoC Oct 2026); GDP 1.9% (2025) → 1.0% est. (2026). | [Bank of Canada](https://www.bankofcanada.ca/), [IMF DataMapper](https://www.imf.org/external/datamapper/profile/CAN) |
+| **Upper Class** | Top wealth/income shares & net saving | Separate PBO family wealth (23.8%) from WID adult wealth (29.3%). | **Gain / Concentrate** | PBO top 1% **23.8%** (CA$7.4M+), top 10% **52.7%**; Q5 disp. inc. **CA$219,061** (+4.1% in 2025) vs. **CA$123,447** consumption (SHS). | [PBO](https://www.pbo-dpb.ca/), [Statistics Canada](https://www.statcan.gc.ca/) |
+| **Middle Class** | Real purchasing power & shelter/CPI pressure | Separate 2025 DHEA income from SHS consumption table vintages. | **Hold / Strain** | Q3 disp. inc. **CA$87,705** (+4.9% in 2025; 16.8% share); shelter **31.9%**, transp. **16.0%**, food **15.6%**; CPI **2.4%** Nov 2026. | [Statistics Canada](https://www.statcan.gc.ca/), [Bank of Canada](https://www.bankofcanada.ca/) |
+| **Working Class** | Tariff-exposed jobs & fuel/affordability squeeze | Keep sectoral/provincial exposure non-additive across parent totals. | **Strain / Loss** | Effective U.S. tariff **0.1% → 7.5%**; >30% YoY autumn gas spike; shelter **32.1%** nat'l (**35.8%** ON, **34.8%** BC). | [Bank of Canada](https://www.bankofcanada.ca/), [Statistics Canada](https://www.statcan.gc.ca/) |
+| **Lower-Income Population** | Poverty rate, Q1 deficit & care-coverage gaps | Separate core Medicare (~98–99%) from drug coverage (~20–21% gap). | **Strain / Deficit** | Q1 disp. inc. **CA$32,802** vs. **CA$40,080** consumption (SHS); **11.0%** official 2024 poverty (**11.2%** prov. 2025; **26.4%** unattached). | [Statistics Canada](https://www.statcan.gc.ca/), [CIHI](https://www.cihi.ca/) |
+| **Government** | Debt/GDP, social/health share & monetary stance | Separate gross debt (**115.6%**) from net debt (**~9–10%** after CPP/QPP). | **Strain / Adjustment** | IMF WEO (Oct 2026) gross debt **115.6%**, deficit **~2.7%**; **~18–19%** health/social GDP; **>CA$25B** relief; BoC **2.75%**. | [IMF DataMapper](https://www.imf.org/external/datamapper/profile/CAN), [Bank of Canada](https://www.bankofcanada.ca/) |
+| **Businesses & Institutions** | GDP/capita PPP, Gini & growth trajectory | Separate technical contraction/rebound from annual GDP averages. | **Mixed / Adjustment** | GDP/capita PPP **$66,745.82** (WB 2025); Gini **31.5** (2022); GDP **1.9%** (2025) → **1.0%** est. (2026). | [World Bank Data](https://data.worldbank.org/country/canada), [IMF DataMapper](https://www.imf.org/external/datamapper/profile/CAN) |
 
 ### Divisions & Reference Links
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
