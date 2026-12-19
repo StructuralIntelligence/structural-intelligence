@@ -3,48 +3,75 @@
 
 # BRAZIL ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
-**Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)  
-**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with Public-Policy/Social Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)  
+**Organization:** Structural Intelligence LLC ([https://structuralintelligence.llc/](https://structuralintelligence.llc/))  
+**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with State/Social/Intervention Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)  
 **Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)  
-**Last Updated:** December 17, 2026
----
+**Last Updated:** December 18, 2026
 
 ---
 
-<details open>
-<summary><strong> Disposable Income &amp; System Trade-Offs</strong> <em>(Illustrative Model — click to toggle)</em></summary>
+## SECTION 0: WHAT DOES THIS ECONOMIC SYSTEM MEAN FOR ORDINARY PEOPLE?
 
-> Illustrative command-economy model: Replace with dated archival/state-budget figures when available.
+In plain terms, Brazil runs a **mixed capitalist economy** (upper-middle-income developing market): competitive private agribusiness, industry, banking, and services operate alongside federal/state/municipal governments that tax, fund SUS healthcare and large pension/transfer programs, run development banks and SOEs, and manage monetary/FX policy.
 
-~~~text
-Lower Class   | ████████████████████  ~85-100%+  (State housing/rations + queues/scarcity)
-Middle Class  | █████████████████░░░  ~75-90%    (Fixed wages + state bills + scarce goods)
-Upper Class   | ██████████░░░░░░░░░░  ~40-60%    (Party/admin perks + non-cash access)
-Mixed Econ    | ██████████████░░░░░░  ~60-80%    (Market + welfare/tax buffer reference)
-~~~
+### 1. How much money do people make?
+Official data does not publish a single standardized national household median headline, so international PPP benchmarks are separated from IBGE survey series:
+* **GDP per capita (PPP):** $23,433.29 in current international dollars (2025, World Bank WDI; $20,024.70 in constant 2021 international dollars; IMF 2026 WEO projection $24,594).
+* **Household income (IBGE 2025 PNAD Contínua / 2026 Social Indicators):** R$ 1,490/person/month per-capita median (~R$ 17,880/year); average total household income ~R$ 6,150–R$ 6,300/month (implied household median ~R$ 4,100–R$ 4,200/month).
+* **POF 2024–2025 national mean:** R$ 9,255.53/month total household income; bottom bracket (≤2 MW, 21.7% of families) ~R$ 2,005/month (4.7% share); middle bracket (3–6 MW, 31.3% of families) ~R$ 6,505/month (22.0% share); top bracket (>10 MW, 14.2% of families) ~R$ 30,309/month (46.5% share; >25 MW top 2.6% ~R$ 68,260.93/month; World Bank Q5 share 55.4% / ~R$ 25,638/month).
 
-| Tier | Share Used | Food | Healthcare | Rent/Housing |
-| :--- | :---: | :---: | :---: | :---: |
-| **Lower Class** | `~85-100%+` | Rationed/Low | State/Basic | State/Crowded |
-| **Middle Class** | `~75-90%` | Rationed/Mixed | State/Basic | State/Assigned |
-| **Upper Class** | `~40-60%` | Priority/Spec | Priority/Spec | Special/Villa |
-| **Mixed Econ** | `~60-80%` | Mod-High | Mod/Public | Mod-Heavy |
+### 2. Where does their money go?
+Total monthly household expenditure averaged **R$ 7,977.43** (86.2% of average total income) in IBGE POF 2024–2025:
+* **Housing:** **24.9%** of total expenditure (~R$ 1,986/month; 34.4% of consumption; 36.2% in ≤2 MW vs. 19.1% in >25 MW).
+* **Food:** **14.0%** of total expenditure (~R$ 1,113/month; 17.7% of consumption; 20.9% in ≤2 MW vs. 8.1% in >25 MW; 67.9% at-home / 32.1% away).
+* **Transportation:** **13.2%** of total expenditure (~R$ 1,053/month; 16.7% of consumption; 8.7% in ≤2 MW vs. 13.7% in >25 MW).
+* **Non-consumption / balance split (POF 2024–2025):** 79.0% consumption (R$ 6,302.76), 12.9% taxes & other current outlays, 4.6% debt repayment, 3.5% asset/investment accumulation. *(Note: Healthcare % of total POF spending was omitted in the pasted notes—flagged as pending verification).*
 
-- **Capitalism:** + Innovation, choice, upside | - Housing, healthcare, inequality
-- **Mixed Econ:** + Practical trade-offs, market + buffer | - Policy drift, fiscal balancing
-- **Socialism:** + Safety nets, lower tail shock | - Tax drag, fiscal/aging strain
-- **Communism:** + Baseline guarantees | - Shortages, weak mobility
+### 3. How much money is left?
+Because exact quintile expenditure totals were not all pasted, the three horizontal bar charts below use a **20-block share/budget reference scale** (non-additive cash-buffer note):
 
-</details>
+```text
+LOWER-INCOME / ≤2 MW (21.7% of HH; ~R$ 2,005/mo est.; ~92% basic pressure)
+Housing (ref.) |████████░░░░░░░░░░░░|  36.2% (total HH spend share)
+Food (ref.)    |████░░░░░░░░░░░░░░░░|  20.9% (total HH spend share)
+Buffer         |█░░░░░░░░░░░░░░░░░░░|  Very tight (transfer-reliant)
+
+MIDDLE-TIER / 3-6 MW (31.3% of HH; ~R$ 6,505/mo est.; ~88-92% spend ratio)
+Housing/Food   |██████████░░░░░░░░░░|  Core subsistence & transit
+Other/Taxes    |████████░░░░░░░░░░░░|  Services, debt & current outlays
+Buffer         |██░░░░░░░░░░░░░░░░░░|  Modest buffer
+
+UPPER-TIER / >10 MW (14.2% of HH; ~R$ 30,309/mo est.; ~70-80% spend ratio)
+Housing (ref.) |████░░░░░░░░░░░░░░░░|  19.1% (total HH spend share)
+Food/Transit   |████░░░░░░░░░░░░░░░░|  8.1% food; 13.7% transit (>25 MW)
+Buffer         |████████████░░░░░░░░|  Bulk of positive savings & asset build
+```
+
+### 4. Who owns the wealth?
+World Inequality Report 2026 estimates put the top 1% at **37.0%** of net personal wealth (~€1,703,738 PPP avg), the top 10% at **70.1%**, the middle 40% at **27.6%**, and the bottom 50% at **2.4%** (~€1,105 PPP avg).
+
+### 5. What does the government provide?
+Combined public spending across pensions (~13% of GDP: RGPS/INSS ~8.3%, RPPS/SPSMFA ~4.5–4.7%), non-pension social assistance (~1.8–2.2% of GDP, e.g., Bolsa Família, BPC), and SUS public healthcare (~3.8–4.0% of GDP) totals roughly **18–19% of GDP**.
+
+### 6. Which economic system delivers better results?
+Observed Brazilian outcomes (50.3 World Bank Gini in 2024, 37.0% top-1% wealth share, 97.0% IMF 2026 general government gross debt-to-GDP vs. 83.7% BCB methodology, 8.1% fiscal deficit, and 2024–2026 FX/inflation/rate strain) must be separated from general system traits:
+* **Mixed economies (like Brazil):** Pair export/market depth with universal healthcare and broad transfers, but face heavy debt-service and pension rigidity.
+* **Capitalism:** Drives investment and productivity, but can widen wealth concentration and care-cost gaps.
+* **Socialism:** Expands public/universal buffers, but faces tax, productivity, and fiscal-sustainability limits.
+* **Communism:** Centralizes major assets and planning under state control; historically linked to rationing, shortages, and weak mobility.
+
+### 7. The Bottom Line
+High inequality (50.3 Gini; 37.0% top-1% wealth), rising debt/interest burdens (97.0% IMF gross debt/GDP; 8.1% deficit), and BCB monetary tightening (15.00% peak in 2025; 13.75% hold in 2026; 2027 growth forecast cut to 0.7%) dominate Brazil's near-term structural diagnosis.
 
 ---
 
 ## Table of Contents
 
+0. [Section 0: What Does This Economic System Mean for Ordinary People?](#section-0-what-does-this-economic-system-mean-for-ordinary-people)
 1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
-2. [Roots: Historical Origins, Institutional/Resource Foundations & Variants](#2-roots-historical-origins-institutionalcommodity-foundations--variants)
-3. [Trunk: Federal, Market, Social & Institutional Mechanics](#3-trunk-federal-market-social--institutional-mechanics)
-4. [Branches: Six-Stratum Audit Across the Brazilian Economy (With Overlap Safeguard)](#4-branches-six-stratum-audit-across-the-brazilian-economy-with-overlap-safeguard)
+2. [Roots: Historical Origins, Institutional/Commodity Foundations & Variants](#2-roots-historical-origins-institutionalcommodity-foundations--variants)
+3. [Trunk: Federal, Market, Intervention & Institutional Mechanics](#3-trunk-federal-market-intervention--institutional-mechanics)
+4. [Branches: Six-Stratum Audit Across the Brazilian Economy](#4-branches-six-stratum-audit-across-the-brazilian-economy)
 5. [Core Rings: Historical Evolution Across Six Cycles](#5-core-rings-historical-evolution-across-six-cycles)
 6. [Fruit & Seeds: Measurable Outcomes & Structural Seeds](#6-fruit--seeds-measurable-outcomes--structural-seeds)
 7. [The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
@@ -55,155 +82,103 @@ Mixed Econ    | ██████████████░░░░░░  ~6
 
 ## 1. Case Study Scope & Structural Classification Rule
 
-This case study examines the **Brazil Economic System** inside the **Structural Intelligence Forest** and **Structural Evolution Grove**. Rather than treating Brazil as a static label or a single unchanging formula, this study maps how **Mixed Economic Systems** (federal and state/municipal governance, constitutional and statutory social/pension/transfer commitments, central-bank monetary/inflation-targeting policy, public development/commercial banks, and state/public roles in energy, infrastructure, and strategic sectors) interact with **The Tree of Capitalism** (private property, agribusiness/commodity and industrial/service enterprises, domestic and foreign capital/financial markets, and market pricing) alongside elements intersecting **The Tree of Socialism** (broad social/pension/welfare/health commitments and public-sector spending structures).
+Maps the **Brazil Economic System** inside the **Structural Intelligence Forest** and **Structural Evolution Grove**, tracking how **Mixed Economic Systems** (federal/state/municipal governance, SUS, Bolsa Família/BPC, pension regimes, BCB monetary/FX policy, development banking) interact with **The Tree of Capitalism** (agribusiness, mining, manufacturing, aerospace, finance) and **The Tree of Socialism** (social-protection and public-service commitments).
 
-### Governing Rules for This Case Study
-* **Observable Outcomes Over Ideological Labels:** Evaluate performance across real output and productivity, real wages and purchasing power, income and wealth dispersion, public debt and fiscal rigidity, and institutional/social stability rather than political slogans alone.
-* **Separation of Growth, Distribution & Endurance:** Commodity booms, targeted poverty/transfer gains, or disinflation episodes can coincide with sluggish productivity growth, wide income/wealth and regional disparities, high real interest rates or public debt/spending rigidity, or recurring macro-fiscal strain—each dimension is tracked separately.
-* **Separation of Income & Accumulated Wealth:** Distinguish ongoing labor wages, salaries, informal/self-employment earnings, and social transfers/pensions from accumulated net wealth, land/real-estate/property holdings, financial/equity/fixed-income assets, and public/state balance sheets.
-* **Anti-Double-Counting & Overlapping-Strata Safeguard:** Because households, workers, business owners, savers, and public entities frequently span multiple positions (such as households combining formal and informal work or public transfers/pensions, or agribusiness/industrial/service actors across regions), **population headcount/share**, **income/consumption**, and **wealth/assets** are recorded on separate ledgers. Each unit is assigned a **primary ledger tag** for additive totals while overlaps are documented explicitly without double-counting population, subgroups, non-equivalent series, or public/corporate vs. household balance sheets.
-* **Permanent Tree Numbers Unassigned:** Preserves the established core doctrine sequence while subtrees and applied case studies are developed.
+* **Anti-Double-Counting Safeguard:** Keep IMF standardized gross debt (97.0%) separate from BCB methodology (83.7%), POF income/asset variation separate from World Bank consumption/income shares, and wealth separate from income.
+* **Permanent Tree Numbers Unassigned:** Preserves the core doctrine sequence.
 
 ---
 
-## 2. Roots: Historical Origins, Institutional/Resource Foundations & Variants
+## 2. Roots: Historical Origins, Institutional/Commodity Foundations & Variants
 
-### Core Root Dimensions
-* **Preceding Economic Conditions:** Colonial commodity/plantation and mining legacies, imperial and republican state-building, vast territorial and regional differences, and deeply entrenched income and wealth inequality shaping institutional structures.
-* **Adoption Pressures:** Demands for national integration and industrial/infrastructure development, responses to external commodity and balance-of-payments shocks, inflation control and currency stabilization, poverty and inequality reduction, and fiscal/debt management across changing eras.
-* **Foundational Principles:** A federal constitutional framework combining private enterprise and property with substantial federal/state roles, social/pension/health commitments, development/public banking, and state/mixed participation in key sectors.
-* **Original Objectives:** Expand output, resource and industrial capacity, and domestic consumption; maintain monetary and financial stability; reduce poverty and broaden social inclusion; and sustain institutional cohesion across diverse states and regions.
-
-### Structural Variants & Policy Shifts Mapped on This Case Study
-1. **State-Directed Industrialization & Public-Enterprise Era:** Emphasized import-substitution industrialization, state/mixed enterprises (especially in energy, mining, steel, and infrastructure), development credit, and active state coordination.
-2. **Stabilization, Market Opening & Macro-Institutional Era:** Focused on ending chronic/hyperinflation, stabilizing the currency, opening trade and capital flows, strengthening central-bank inflation targeting and fiscal rules, and expanding private/market roles.
-3. **Social-Transfer, Redistribution & Fiscal-Balance Tension:** Balances broad social/pension/transfer programs and minimum-wage/labor policies against structural fiscal rigidity, mandatory spending commitments, public debt dynamics, and productivity/investment needs.
+* **Preceding Conditions:** Colonial/imperial commodity foundations, continental land/resource scale, and regional disparities.
+* **Adoption Pressures:** Import-substitution industrialization, stabilization/inflation control, commodity cycles, and fiscal/pension commitments.
+* **Foundational Principles:** Federal republic combining market-led private enterprise with constitutional social/health/pension rights.
+* **Variants Mapped:** Commodity/market expansion, social-transfer/state-intervention cycles, and inflation/fiscal stabilization regimes.
 
 ---
 
-## 3. Trunk: Federal, Market, Social & Institutional Mechanics
+## 3. Trunk: Federal, Market, Intervention & Institutional Mechanics
 
-* **Ownership of Productive Resources:** Mix of private and corporate ownership across agribusiness, industry, commerce, services, financial institutions, and real estate/land, alongside state/public or mixed ownership in major energy/resource/infrastructure entities, development banks, public lands/environmental reserves, and municipal/public services.
-* **Government Authority:** Federal republic (with 26 states, the Federal District, and municipalities)—exercising federal fiscal/tax and spending/pension/transfer authority, central-bank monetary and inflation-targeting policy, financial/regulatory/antitrust oversight, labor/social rules, and state/municipal tax, service, and administrative functions.
-* **Market Mechanisms:** Largely market-determined prices, wages, interest rates, and trade/exchange-rate dynamics across goods, services, labor, and deep domestic financial/fixed-income markets, shaped by tax/tariff/regulatory complexity, social/pension rules, public/development credit, and informal economic activity.
-* **Production & Distribution:** Driven by agribusiness and commodity exports, domestic services and industry, household consumption and social transfers/pensions, and investment/credit conditions, heavily influenced by regional disparities, formal-informal labor splits, and fiscal/interest-rate dynamics.
-* **Institutional Control:** Distributed across private domestic and multinational corporations, commercial and public/development banks, the central bank, federal/state/municipal governments and legislatures/courts, state/mixed enterprises, labor and business/agribusiness associations, and civil-society institutions.
+* **Ownership:** Predominantly private across agribusiness, industry, services, and banking, alongside SOEs, public banks, and federal/state/municipal infrastructure.
+* **Authority:** Federal republic with state and municipal fiscal/service roles; BCB monetary/inflation-targeting mandate.
+* **Markets & Distribution:** Large domestic market and commodity exports shaped by real interest rates, FX volatility, taxes, and statutory pension/transfer floors.
 
 ---
 
-## 4. Branches: Six-Stratum Audit Across the Brazilian Economy (With Overlap Safeguard)
+## 4. Branches: Six-Stratum Audit Across the Brazilian Economy
 
-### Overlap & Accounting Protocol
-* **Headcount vs. Income vs. Wealth:** Never combine population shares, wage/transfer/income metrics, and net-worth/asset totals into a single blended metric.
-* **Primary vs. Secondary Tags:** Assign each group or household a primary stratum tag for additive totals and note cross-stratum overlaps (such as formal vs. informal workers, social-transfer or pension recipients, or multi-earner/multi-region households) explicitly without double-counting.
-* **Nominal vs. Real:** Flag nominal wages, incomes, transfers, interest rates, deficits, and debt figures until adjusted for inflation, purchasing power, and explicit definition/benchmark dates.
-
-### Six Strata Across the Brazilian Economy
-1. **Upper Class:** Top income earners, major agribusiness/land, industrial, financial, and business owners, high-net-worth/asset holders, and senior institutional/corporate leaders; track concentrated net worth, capital/property/financial holdings, and top income shares separately from broad households.
-2. **Middle Class:** Salaried professionals, managers, public/civil-service/education/healthcare workers, small/medium business owners, and asset-building urban households; measure real purchasing power, net worth vs. household/credit debt, and tax/service/cost-of-living pressures.
-3. **Working Class:** Wage and hourly workers across services, retail, construction, manufacturing, transport/logistics, agriculture, and public/municipal roles—spanning formal and informal jobs; track real wages, formal benefit/labor protections, job stability, and purchasing-power balance.
-4. **Lower-Income Population:** Low-income, informal/precarious, underemployed, or social-transfer-reliant households; measure poverty and extreme-poverty rates under defined thresholds, real transfer/wage floor adequacy, basic service/housing/food access, and mobility barriers.
-5. **Government:** Federal, state, and municipal governments plus public social/pension systems; track tax and public revenues, mandatory/pension/transfer and discretionary spending, public/gross/net debt and interest burdens, intergovernmental fiscal balances, and public assets without double-counting transfers or overlapping budgets.
-6. **Businesses & Institutions:** Agribusiness and export enterprises, domestic industrial/service/retail firms, micro/informal businesses, state-owned or mixed enterprises, public development banks and private commercial/investment banks, labor/industry bodies, and civic/non-profit institutions; track ownership/market structure, formal vs. informal output/employment shares, credit access, and institutional influence without double-counting corporate/state capital as personal household wealth.
+1. **Upper Class:** Top decile/1% and billionaire tiers (37.0% wealth; 70.1% top-10% wealth; >10 MW avg ~R$ 30,309/mo).
+2. **Middle Class:** Salaried/professional and 3–6 MW households facing housing, credit, and rate-cycle pressures.
+3. **Working Class:** Formal/informal wage earners navigating housing (24.9%), food (14.0%), and transit (13.2%) costs.
+4. **Lower-Income Population:** ≤2 MW and transfer-linked households (Bolsa Família/BPC; 92% basic-pressure context).
+5. **Government:** Federal, state, municipal, and pension regimes (97.0% IMF gross debt/GDP; 8.1% deficit; ~18–19% combined social/health GDP footprint).
+6. **Businesses & Institutions:** Agribusiness, exporters, banks, SMEs, and informal firms under tight credit and NPL pressure.
 
 ---
 
 ## 5. Core Rings: Historical Evolution Across Six Cycles
 
-1. **Original Economic Structure:** Foundational commodity/agrarian and institutional structures combining wide wealth/land inequality, regional contrasts, and evolving federal, legal, and economic frameworks.
-2. **Economic Expansion:** Periods of output, commodity/export, employment, formalization, or real income/consumption growth driven by global commodity cycles, domestic demand/credit expansion, stabilization gains, or structural adjustments.
-3. **Wealth Distribution:** Shifts in market and post-transfer income dispersion, wage/transfer dynamics, regional/racial/urban-rural gaps, and net wealth concentration across the six strata.
-4. **Structural Drift:** Persistent imbalances—such as sluggish productivity growth, high real interest rates and tax/regulatory complexity, rigid/mandatory public spending and rising public debt, labor informality, and wide wealth/regional disparities.
-5. **Economic Crisis or Adaptation:** Navigation of hyperinflation/inflation episodes, currency/balance-of-payments shocks, recessions, fiscal/political crises, and pandemic or interest-rate cycles through monetary stabilization, fiscal/pension adjustments, social-transfer expansions, or policy pivots.
-6. **Stabilization, Transformation, or Collapse:** Consolidation into monetary/institutional stability and democratic/market continuity—avoiding systemic breakdown while carrying unresolved fiscal, productivity, and distributional challenges into the next cycle.
+1. **Original Structure:** Agrarian/commodity and federal institutional foundations.
+2. **Expansion:** Commodity, financial, and domestic-market scaling.
+3. **Wealth Distribution:** Persistent concentration (37.0% top-1% wealth; 50.3 Gini in 2024).
+4. **Structural Drift:** Rising debt/interest ratios and pension/fiscal rigidity.
+5. **Crisis / Adaptation:** 2024–2026 BRL depreciation (>R$ 6.00/USD in 2024; R$ 5.70–5.76 late 2026), IPCA breaches (5.5% Apr 2025; 4.64–4.82% late 2026), and Q3 2026 contraction (-0.4% QoQ).
+6. **Stabilization / Transformation:** BCB tightening (15.00% peak; 13.75% hold) and fiscal-anchor negotiations.
 
 ---
 
 ## 6. Fruit & Seeds: Measurable Outcomes & Structural Seeds
 
-### Fruit (Observed Cycle Results)
-* **Wealth Concentration:** High concentration of net wealth, land/real estate, and financial/business assets in top tiers relative to broader households (tracked separately from income).
-* **Income Distribution:** Markedly unequal market income dispersion paired with measurable reductions in extreme poverty and some moderation in post-transfer inequality during periods of expanded social transfers and real minimum-wage/labor gains, with explicit definitions noted.
-* **Purchasing Power:** Inflation-adjusted real wages, pensions, and transfers relative to food, housing, energy/fuel, transport, credit costs, and everyday essentials.
-* **Living Standards:** Real household access to and quality of public healthcare, education, social security/pensions, sanitation/housing, and regional/urban-rural infrastructure.
-* **Social Mobility:** Educational expansion, formal-job entry, and social-program support enabling upward movement for many households, alongside persistent structural barriers tied to inequality, regional gaps, and productivity limits.
-* **Government Stability:** Institutional continuity and inflation-control credibility balanced against fiscal deficits, rising public debt/interest costs, mandatory spending rigidity, and federal-state/political pressures.
-* **Economic Productivity & Endurance:** Strong competitiveness in key agribusiness and resource/export segments alongside lagging aggregate labor/total-factor productivity growth and recurring growth-restraint constraints.
-
-### Seeds (Continuation & Transition Inputs)
-* **Institutional & Policy Seeds:** Inflation-targeting and financial-supervision frameworks, social-protection and public-health structures, agribusiness/export capacity, and constitutional/democratic institutions carried forward.
-* **Balance-Sheet, Fiscal & Structural Seeds:** Public debt and mandatory/pension fiscal commitments, high real interest rates and tax/compliance friction, labor informality, productivity lag, and wealth/regional gaps inherited by the next cycle.
-* **Reform & Transition Seeds:** Fiscal, tax, spending, productivity, trade/agribusiness, and social-policy adjustments shaping whether subsequent cycles achieve durable growth and fiscal balance or renewed strain.
+* **Fruit:** $23,433.29 PPP/capita (2025), 50.3 Gini (2024), 37.0% top-1% wealth, 97.0% IMF gross debt/GDP (2026), 1.7% projected 2026 GDP growth (0.7% in 2027).
+* **Seeds:** Fiscal/interest consolidation, pension/RGPS sustainability, credit/NPL resolution, and export resilience.
 
 ---
 
 ## 7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
 
-### The Recursive Economic Cycle Applied to Brazil
-> `Economic Conditions → Economic System (Market/Commodity Core + Federal/Social Mixed Institutions) → Policies & Institutions (Fiscal, Monetary, Tax, Pension/Transfer, Regulatory & Credit Rules) → Production (Agribusiness/Commodities, Services, Industry & Public/Private Activity) → Wealth Distribution (Wages, Transfers/Pensions, Informal Earnings & Asset/Property Holdings) → Social & Economic Outcomes (Purchasing Power, Poverty/Inequality, Public Debt/Interest Strain & Stability) → New Conditions → Economic Conditions`
+> `Fiscal & FX Risk → BRL/Inflation Shocks → BCB Rate Response → Credit & Growth Slowdown → Distribution & Debt Strain → New Conditions`
 
-Each pass around the cycle reshapes real incomes, fiscal balances, interest/credit conditions, and distributional outcomes, setting the starting baseline for the next cycle.
-
-### Four Universal Diagnostic Questions
-Applied at the end of every historical period or policy cycle:
-1. **Who gained?** Agribusiness/export and financial/asset-holding groups during commodity/high-yield/expansion phases; lower-income and transfer/pension-receiving households during periods of expanded social transfers, poverty reduction, or real wage/minimum-wage gains; and households benefiting from inflation stabilization saw gains.
-2. **Who lost?** Broad households and borrowers squeezed by high interest rates, inflation/cost-of-living pressures, or recessions; informal/lower-productivity workers lacking full protections; and taxpayers/public budgets facing heavy debt-service and fiscal rigidity experienced strain or losses.
-3. **Who controlled the resources?** Private domestic and foreign businesses, agribusiness/landowners, banks, and financial/asset holders controlled major productive, land, and financial capital within market/legal rules, while federal/state/municipal governments, public/development banks, and state/mixed enterprises exercised major authority over taxation, transfers/pensions, monetary/credit policy, regulation, and strategic/public assets.
-4. **Did the system become more stable or less stable?** Achieved stronger monetary/inflation discipline and institutional durability compared with earlier high-inflation and crisis eras, while persistent public-debt/fiscal rigidity, high real rates, sluggish productivity, and deep inequality remain ongoing stability tests.
+1. **Who gained?** Higher-yield/FX-hedged asset holders and top wealth tiers during rate/FX cycles.
+2. **Who lost?** Credit-exposed households (NPLs at highest since 2012), borrowers, and growth-sensitive sectors facing 2027 deceleration (0.7%).
+3. **Who controlled the resources?** Private agribusiness/financial/corporate holders alongside federal/state budgets, SOEs, and BCB policy.
+4. **More or less stable?** Institutionally durable, but less fiscally stable as debt (97.0% IMF), deficits (8.1%), and real rates constrain growth.
 
 ---
 
 ## 8. Visual Diagram Map & Documentary Prompt
 
-### ASCII Subtree Map: Brazil Economic System
 ```text
-           [ CANOPY: COMMODITY & MARKET BASE, SOCIAL/FISCAL MIX & PRODUCTIVITY DRIFT ]
-    Commodity/Export & Social Gains  |  Fiscal Rigidity, Debt & Productivity Drift  |  Macro & Policy Pivots
-                                               ▲
-                                               │ (New Conditions feed back)
-         ┌─────────────────────────────────────┼─────────────────────────────────────┐
-         ▼                                     ▼                                     ▼
- [ MARKET & COMMODITY BASE ]           [ SOCIAL, FISCAL & STATE MIX ]          [ FISCAL & PRODUCTIVITY DRIFT ]
-  • Agribusiness, exports & firms       • Federal/state/municipal governance   • High debt, rates & spending rigidity
-  • Private property & financial mkts  • Social transfers, pensions & health  • Productivity & informality drag
-  • Market & informal transactions       • Central-bank & public/dev. banks     • Wide wealth & regional gaps
-         │                                     │                                     │
-         └─────────────────────────────────────┼─────────────────────────────────────┘
-                                               │
-            [ BRANCHES: SIX STRATA (Overlap Safeguard: Headcount / Income / Wealth) ]
-     Upper Class  •  Middle Class  •  Working Class  •  Lower-Income  •  Government  •  Business/Institutions
-                                               ▲
-                                               │
-            [ CORE RINGS: Original Structure → Expansion → Wealth Distribution →
-                       Structural Drift → Crisis/Adaptation → Stabilization/Transformation/Collapse ]
-                                               ▲
-                                               │
-               [ TRUNK: Ownership • Authority • Markets • Production • Institutions ]
-                                               ▲
-                                               │
-               [ ROOTS: Preceding Conditions • Pressures • Principles • Objectives ]
-                                               ▲
-                                               │
-       [ RECURSIVE LOOP: Economic Conditions → System → Policies/Institutions →
-          Production → Wealth Distribution → Social & Economic Outcomes → New Conditions → Economic Conditions ]
+         [ CANOPY: AGRIBUSINESS & MARKET CORE  |  FX, DEFICIT & RATE CYCLE ]
+                                           ▲
+         ┌─────────────────────────────────┼─────────────────────────────────┐
+         ▼                                 ▼                                 ▼
+  [ MARKET & EXPORT BASE ]          [ STATE & WELFARE BUFFER ]        [ FISCAL & RATE LOOP ]
+  • Agribusiness, banks & firms     • SUS, Bolsa Família & RGPS     • 97% debt, 8.1% gap & FX
+         └─────────────────────────────────┼─────────────────────────────────┘
+                                           │
+         [ BRANCHES: Upper • Middle • Working • Lower-Income • Government • Business ]
+         [ CORE RINGS: Structure → Expansion → Distribution → Drift → Shock → Pivot ]
+         [ TRUNK: Mixed Capitalist Federal Republic + BCB Mechanics ]
+         [ ROOTS: Continental Scale, Commodities & Constitutional Welfare ]
 ```
 
-### Documentary Visual Prompt (16:9 — Bing Image Creator / Video Slide)
-> 16:9 cinematic documentary illustration in the style of a Structural Intelligence Forest poster, showing "BRAZIL ECONOMIC SYSTEM" rising from rich dark soil in a wide mountain valley at dawn. Glowing roots form a circular "RECURSIVE ECONOMIC CYCLE" feeding up into a sturdy trunk labeled "ECONOMIC ARCHITECTURE" with core rings along the trunk. Six branches spread out labeled "UPPER CLASS", "MIDDLE CLASS", "WORKING CLASS", "LOWER-INCOME", "GOVERNMENT", and "BUSINESSES & INSTITUTIONS". The upper canopy branches into three distinct boughs labeled "MARKET & TRADE", "SOCIAL & FISCAL", and "GROWTH VS DRIFT", with returning arrows showing "NEW CONDITIONS" feeding back into "ECONOMIC CONDITIONS". Crisp, bold, legible typography, rich natural lighting, high-detail editorial poster art, no watermarks.
+> 16:9 editorial documentary poster showing "BRAZIL ECONOMIC SYSTEM" rising from savanna and Atlantic-coast highlands at dawn, linking roots, trunk, six branches, and canopy boughs with crisp legible typography.
 
 ---
 
 ## 9. Brazil Stratum Audit Ledger
 
-| Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Upper Class** | How do top incomes, agribusiness/property/financial wealth, and capital returns evolve? | Separate wealth/assets from income; avoid double-counting corporate/asset holdings and overlapping roles. | | |
-| **Middle Class** | How do real purchasing power, net worth vs. credit/debt, and tax/living-cost pressures shift? | Separate class counts from all-resident averages; adjust nominal series for inflation and cutoff dates. | | |
-| **Working Class** | How do formal/informal real wages, labor/benefit protections, and living costs compare to productivity? | Keep formal, informal, and sectoral subgroups non-additive to parent totals; do not sum distinct wage series. | | |
-| **Lower-Income Population** | How do poverty rates and real transfer/pension/wage floor adequacy change under defined thresholds? | Keep distinct poverty/transfer definitions separate; note provisional status, survey/program basis, and cutoff dates. | | |
-| **Government** | How do federal/state/municipal revenues, mandatory/transfer spending, public debt/interest, and public assets evolve? | Separate budgets, funds, transfers, and debt/liabilities so totals are not inflated. | | |
-| **Businesses & Institutions** | How do agribusiness, industrial/service/retail firms, micro/informal enterprises, and state/development/private banks share output, jobs, and credit? | Distinguish ownership/public/private/state form and formality from control; keep distinct series separate. | | |
-Divisions
+| Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) | Reference Links |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Upper Class** | Top wealth/income shares & billionaire expansion | Separate wealth (WIR 2026) from POF/WB income shares; avoid double-counting. | **Gain / Concentrate** | Top 1% 37.0% wealth, top 10% 70.1% (WIR 2026); >10 MW avg ~R$ 30,309/mo (POF 2024–25); 61 billionaires ($195.9B, UBS 2026). | [WID Brazil](https://wid.world/country/brazil/), [World Bank PIP](https://pip.worldbank.org/country-profiles/BRA) |
+| **Middle Class** | Real income, rent/credit pressure & distribution | Separate PNAD per-capita median from POF bracket means; verify health share. | **Strain** | PNAD 2025 per-capita median R$ 1,490/mo; POF 3–6 MW ~R$ 6,505/mo; nat'l avg spend R$ 7,977.43/mo. | [IBGE](https://www.ibge.gov.br/), [World Bank Data](https://data.worldbank.org/country/brazil) |
+| **Working Class** | Housing/food/transit shares & debt-service squeeze | Keep total expenditure shares non-additive across overlapping earners. | **Strain** | Housing 24.9%, food 14.0%, transit 13.2% (POF 2024–25); household NPLs at highest level since 2012. | [IBGE](https://www.ibge.gov.br/), [BCB](https://www.bcb.gov.br/) |
+| **Lower-Income Population** | Subsistence share & transfer reliance | Separate ≤2 MW POF bracket from Bolsa Família/BPC coverage metrics. | **Strain / Hold** | ≤2 MW (21.7% HH) ~R$ 2,005/mo (4.7% share), ~92% basic pressure; housing 36.2%, food 20.9%. | [IBGE](https://www.ibge.gov.br/), [World Bank PIP](https://pip.worldbank.org/country-profiles/BRA) |
+| **Government** | Debt/GDP, fiscal deficit & social/pension footprint | Distinguish IMF standardized gross debt (97.0%) from BCB methodology (83.7%). | **Strain / Loss** | IMF WEO (Oct 2026) gross debt 97.0%, deficit 8.1%; pensions ~13% GDP, transfers ~1.8–2.2%, SUS ~3.8–4.0%. | [IMF DataMapper](https://www.imf.org/external/datamapper/profile/BRA), [BCB](https://www.bcb.gov.br/) |
+| **Businesses & Institutions** | GDP/capita PPP, Gini & monetary tightening | Separate CPI target breaches from real GDP growth deceleration. | **Strain / Adjustment** | GDP/capita PPP $23,433.29 (WB 2025); Gini 50.3 (2024); BCB rate 13.75% (2026 hold); 2027 GDP est. 0.7%. | [BCB](https://www.bcb.gov.br/), [World Bank Data](https://data.worldbank.org/country/brazil) |
+
+### Divisions & Reference Links
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
 * 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
@@ -214,10 +189,9 @@ Divisions
 * 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
 * 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
 * 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
-* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
 * **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
 * **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
-* 
