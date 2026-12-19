@@ -31,29 +31,29 @@ From **BBS HIES 2022** (and **2025 LSS** inflation context):
 Because BBS decile tables do not publish standalone Q1/Q3/Q5 expenditure averages, the three 30-block charts below preserve the U.S. lock-in row structure and tag unsplit lines as `est. ref.` / `pending BBS XLSX`:
 
 ```text
-LOWER-INCOME HOUSEHOLDS (Q1/D1+D2 ref.: ~Tk 2,723/mo est.; 2025 LSS 47.42% borrow; taxes separate)
-Food           |██████████████████████████████|  55.00–60.00% (est. ref.; Prothom Alo/HIES)
-Housing        |██████████████████████████████|  pending (est.; pending BBS XLSX)
-Healthcare     |██████████████████████████████|  pending (est.; pending BBS XLSX)
-Transportation |██████████████████████████████|  pending (est.; pending BBS XLSX)
-Other Exp.     |██████████████████████████████|  pending (est.; pending BBS XLSX)
-Shortfall      |██████████████████████████████|  pending (separate bar, not an expense)
+LOWER-INCOME HOUSEHOLDS (Q1/D1+D2 ref.: ~Tk 2,723/mo est. [1.68% share]; 47.42% HH borrow; taxes separate)
+Food           |██████████████████████████████|  55.00–60.00% (est. ref.; Prothom Alo/HIES 2022)
+Housing        |██████████░░░░░░░░░░░░░░░░░░░░|  10.25% (nat'l HIES proxy; D1+D2 unprinted)
+Healthcare     |███████░░░░░░░░░░░░░░░░░░░░░░░|   6.91% (nat'l HIES proxy; D1+D2 unprinted)
+Transportation |█████░░░░░░░░░░░░░░░░░░░░░░░░░|   5.30% (nat'l SANEM/HIES proxy; D1+D2 unprinted)
+Other Exp.     |████████████████░░░░░░░░░░░░░░|  22.54–27.54% (implied proxy vs. food/HIES ref.)
+Shortfall      |██████████████████████████████|  unprinted (47.42% HH borrow; no Q1 Tk total)
 
 MIDDLE-INCOME HOUSEHOLDS (Nat'l avg. ref.: Tk 33,513/mo inc.; Tk 35,311/mo exp. [2025 LSS]; taxes separate)
 Food           |██████████████░░░░░░░░░░░░░░░░|  45.76% (HIES 2022 ref.; ~50% in 2025 LSS)
 Housing        |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  10.25% (rent ref.; HIES 2022)
 Healthcare     |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   6.91% (HIES 2022 ref.; ~11% BIDS est.)
 Transportation |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   5.30% (SANEM/HIES 2022 ref.)
-Other Exp.     |████████████████░░░░░░░░░░░░░░|  31.78% (implied HIES remainder; pending XLSX)
+Other Exp.     |████████████████░░░░░░░░░░░░░░|  31.78% (implied HIES non-food remainder: 100 - 68.22%)
 Shortfall      |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  -5.37% (-Tk 1,798/mo vs. 2025 LSS exp.)
 
-UPPER-INCOME HOUSEHOLDS (D10 ref.: ~Tk 132,671/mo est. [HIES 2022]; scale = % of ref. inc.; taxes separate)
-Food           |██████████████████████████████|  pending (est.; pending BBS D10 XLSX)
-Housing        |██████████████████████████████|  pending (est.; pending BBS D10 XLSX)
-Healthcare     |██████████████████████████████|  pending (est.; pending BBS D10 XLSX)
-Transportation |██████████████████████████████|  pending (est.; pending BBS D10 XLSX)
-Other Exp.     |██████████████████████████████|  pending (est.; pending BBS D10 XLSX)
-Income - Exp.  |██████████████████████████████|  pending (diff. vs. ref. income)
+UPPER-INCOME HOUSEHOLDS (D10 ref.: ~Tk 132,671/mo est. [40.92% share]; scale = % of ref. inc.; taxes separate)
+Food           |██████████████████████████████|  non-food dominant (54.2% nat'l non-food ref.)
+Housing        |██████████░░░░░░░░░░░░░░░░░░░░|  10.25% (nat'l HIES proxy; D10 unprinted)
+Healthcare     |███████░░░░░░░░░░░░░░░░░░░░░░░|   6.91% (nat'l HIES proxy; D10 unprinted)
+Transportation |█████░░░░░░░░░░░░░░░░░░░░░░░░░|   5.30% (nat'l SANEM/HIES proxy; D10 unprinted)
+Other Exp.     |████████████████░░░░░░░░░░░░░░|  unprinted (D10 ~2× nat'l spend ref.)
+Income - Exp.  |██████████████████████████████|  unprinted (surplus ref.; no D10 Tk total)
 ```
 
 ### 4. Who owns the wealth?
