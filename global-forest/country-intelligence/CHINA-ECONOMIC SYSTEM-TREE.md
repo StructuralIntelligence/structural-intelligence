@@ -1,52 +1,103 @@
 <img width="1248" height="832" alt="china1" src="https://github.com/user-attachments/assets/00ec1f47-d9b3-4a4a-ac46-44b80979ec6b" />
+# CHINA ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
-# China Economic System: Structural, Hybrid & Diagnostic Case Study (1978–2018)
+**Organization:** Structural Intelligence LLC ([https://structuralintelligence.llc/](https://structuralintelligence.llc/))
 
-**Organization:** Structural Intelligence LLC ([structuralintelligence.llc](https://structuralintelligence.llc))  
-**Forest / Grove Placement:** [Structural Intelligence Forest](../README.md) (Primary Subtree under [Mixed Economic Systems](../Structural-Evolution-Grove/MIXED-ECONOMIC%20SYSTEM-TREE.md), with comparative interfaces across State Planning / Tree of Communism and Market & Capital Formation / [Tree of Capitalism](../Structural-Evolution-Grove/CAPITALISM-ECONOMIC%20SYSTEM-TREE.md)) & [Structural Evolution Grove](../Structural-Evolution-Grove/README.md) (Applied National & Historical Case Study)  
-**Doctrine Status:** Evidence-Refined Master Case Study — Permanent Tree Numbers Unassigned (Upper Class, Middle Class, Working Class, Lower-Income & Government Partially Populated; Businesses & Institutions Pending; Preserves Existing Core Doctrine Sequence)  
-**Last Updated:** December 17, 2026  
-**Repository Links:** [Country Intelligence Index](./README.md) · [Tree of Economic Systems](../Structural-Evolution-Grove/THE-TRE-OF-ECONOMIC%20SYSTEMS.md) · [GitHub Branch (`Structural-Intelligence-Global`)](https://github.com/StructuralIntelligence/structural-intelligence/tree/Structural-Intelligence-Global/global-forest/country-intelligence)
----
+**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Socialism*, with State/Planning Links to *The Tree of Communism* and Market/Trade Links to *The Tree of Capitalism*) & Structural Evolution Grove (Applied National & Historical Case Study)
 
----
+**Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)
 
-<details open>
-<summary><strong>Disposable Income &amp; System Trade-Offs</strong> <em>(Illustrative Model — click to toggle)</em></summary>
-
-> Illustrative command-economy model: Replace with dated archival/state-budget figures when available.
-
-~~~text
-Lower Class   | ████████████████████  ~85-100%+  (State housing/rations + queues/scarcity)
-Middle Class  | █████████████████░░░  ~75-90%    (Fixed wages + state bills + scarce goods)
-Upper Class   | ██████████░░░░░░░░░░  ~40-60%    (Party/admin perks + non-cash access)
-Mixed Econ    | ██████████████░░░░░░  ~60-80%    (Market + welfare/tax buffer reference)
-~~~
-
-| Tier | Share Used | Food | Healthcare | Rent/Housing |
-| :--- | :---: | :---: | :---: | :---: |
-| **Lower Class** | `~85-100%+` | Rationed/Low | State/Basic | State/Crowded |
-| **Middle Class** | `~75-90%` | Rationed/Mixed | State/Basic | State/Assigned |
-| **Upper Class** | `~40-60%` | Priority/Spec | Priority/Spec | Special/Villa |
-| **Mixed Econ** | `~60-80%` | Mod-High | Mod/Public | Mod-Heavy |
-
-- **Capitalism:** + Innovation, choice, upside | - Housing, healthcare, inequality
-- **Mixed Econ:** + Practical trade-offs, market + buffer | - Policy drift, fiscal balancing
-- **Socialism:** + Safety nets, lower tail shock | - Tax drag, fiscal/aging strain
-- **Communism:** + Baseline guarantees | - Shortages, weak mobility
-
-</details>
+**Last Updated:** December 19, 2026
 
 ---
 
+## SECTION 0: WHAT DOES THIS ECONOMIC SYSTEM MEAN FOR ORDINARY PEOPLE?
+
+In plain terms, China runs a **state-led socialist market economy** (officially termed *"Socialism with Chinese Characteristics"*): predominantly private and export-oriented market activity operates alongside dominant state-owned enterprises (SOEs) in strategic sectors, state land ownership, hukou residency rules, and centralized macroeconomic planning.
+
+### 1. How much money do people make?
+
+China's National Bureau of Statistics (NBS) reports household income and spending on a **per capita (per resident)** basis rather than a combined multi-person household basis, with **2025 annual average exchange rate: 1 USD = 7.1429 CNY**:
+
+* **GDP per capita (PPP):** $29,333.30 in current international dollars (2025, World Bank WDI).
+* **Nominal GDP per capita:** $13,861.97 (current US$, World Bank 2025) / **99,665 CNY** per NBS (total nominal GDP **~$19.50 trillion**).
+* **Median per capita disposable income (2025, NBS):** **36,231 CNY/year** (~$5,072 USD; 83.5% of the **43,377 CNY** mean) — **51,115 CNY** urban median and **20,711 CNY** rural median.
+* **Average per capita disposable income by quintile (2025, NBS):** **Q1 (lowest 20%)** 10,150 CNY (~$1,421 USD); **Q2** 22,702 CNY (~$3,178 USD); **Q3 (middle 20%)** 35,536 CNY (~$4,975 USD); **Q4** 55,586 CNY (~$7,782 USD); **Q5 (highest 20%)** 103,778 CNY (~$14,529 USD; **10.22×** Q1). *(Income quintiles are statistical distribution brackets, not equivalent to socioeconomic classes.)*
+
+### 2. Where does their money go?
+
+From the 2025 NBS per capita consumption expenditure baseline (**29,476 CNY/year**; ~$4,127 USD at 7.1429 CNY/USD):
+
+* **Food (food, tobacco, and liquor):** **29.3%** of total household spending (**8,631 CNY/yr**).
+* **Housing (residence):** **21.7%** of total household spending (**6,397 CNY/yr**).
+* **Transportation (transportation and telecommunication):** **14.6%** of total household spending (**4,306 CNY/yr**).
+* **Healthcare (health care and medical services):** **8.7%** of total household spending (**2,573 CNY/yr**).
+* **Remaining categories:** Education, culture & recreation **11.8%**; household facilities & services **5.7%**; clothing **5.3%**; miscellaneous **2.9%**.
+
+### 3. How much money is left?
+
+NBS does not disaggregate full-year consumption expenditure by income quintile, so remaining/difference figures are **not calculated for individual quintiles**. Matched 2025 NBS annual per-person averages are reported for **nationwide, urban, and rural** residents (accounting gaps, not necessarily cash savings):
+
+| Population (2025 NBS) | Average Income | Average Spending | Difference (Accounting Gap) |
+| --- | --- | --- | --- |
+| **Nationwide** | ¥43,377 | ¥29,476 | ¥13,901 |
+| **Urban** | ¥56,502 | ¥35,869 | ¥20,633 |
+| **Rural** | ¥24,456 | ¥20,259 | ¥4,197 |
+
+```text
+INCOME QUINTILES (2025 NBS Per Capita Disposable Income, CNY; max = 103,778 CNY, 30-block scale)
+Q1 (Lowest 20%)  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  10,150 CNY (~$1,421 USD)
+Q2 (Lower-Mid)   |████████░░░░░░░░░░░░░░░░░░░░░░|  22,702 CNY (~$3,178 USD)
+Q3 (Middle 20%)  |██████████░░░░░░░░░░░░░░░░░░░░|  35,536 CNY (~$4,975 USD)
+Q4 (Upper-Mid)   |████████████████░░░░░░░░░░░░░░|  55,586 CNY (~$7,782 USD)
+Q5 (Highest 20%) |██████████████████████████████| 103,778 CNY (~$14,529 USD)
+
+NATIONWIDE SPENDING SHARES (2025 NBS Average: 29,476 CNY / ~$4,127 USD; max = 29.3%, 30-block scale)
+Food             |██████████████████████████████| 29.30% (8,631 CNY)
+Other            |██████████████████████████░░░░| 25.70% (11.8% ed/rec + 5.7% HH fac + 5.3% clo + 2.9% misc)
+Housing          |██████████████████████░░░░░░░░| 21.70% (6,397 CNY)
+Transportation   |███████████████░░░░░░░░░░░░░░░| 14.60% (4,306 CNY)
+Healthcare       |█████████░░░░░░░░░░░░░░░░░░░░░|  8.70% (2,573 CNY)
+
+```
+
+### 4. Who owns the wealth?
+
+Under **World Inequality Database (WID)** and **UBS Global Wealth Report** estimates, the top **1%** hold approximately **30–31%** of total household wealth. In historical distributional work by Piketty, Yang, and Zucman (1978–2015), the top **10%** income share shifted from **26%** to **41%** while the bottom **50%** shifted from **28%** to **15%**, alongside a rise in national wealth-to-income (**350%** to nearly **700%**) and a decline in public wealth share (**~70%** to under **35%**).
+
+### 5. What does the government provide?
+
+* **Health coverage:** NHSA basic medical insurance schemes cover **~95%** of residents (over **1.33 billion** people at end-2025), leaving **~5%** (~70 million) uninsured; over **99%** of low-income and previously impoverished rural residents receive subsidized assistance.
+* **Public social & health spending:** Total public social expenditure is **~10% of GDP** (OECD *Society at a Glance: Asia/Pacific*):
+* **Public pensions:** **~3.3–3.4% of GDP** on an annual basic pension fund payout basis (up to **7.7%** under broader OECD G20 definitions).
+* **Government healthcare:** **~3.3–3.4% of GDP** (domestic general government health expenditure; **~5.4–5.9%** total national health spending including private out-of-pocket).
+* **Other social assistance & unemployment:** **~1–2% of GDP** (*Dibao*, unemployment, maternity, and work-injury funds).
+
+
+
+### 6. Which economic system delivers better results?
+
+Observed Chinese outcomes (**0.0%** official rural extreme-poverty headcount under China's 2010 domestic rural standard declared eradicated end-2020; **21.3%** below **$8.30/day** in 2021 PPP using 2022 data per the World Bank October 2026 report; World Bank consumption-based Gini **36.1** in 2022; China's official income-based Gini **46.5** in 2024; **104.4%** IMF 2026 gross debt-to-GDP vs. **88.33%** in 2024; and the 2021–2025 property/deflation shock) must be separated from general system traits:
+
+* **Mixed economies (like China's state-led model):** Deliver large-scale industrial mobilization, infrastructure buildout, and poverty reduction, while remaining exposed to property-debt overhangs, local fiscal strain, and weak consumption.
+* **Capitalism:** Drives market allocation and innovation, but can widen wealth concentration and service gaps.
+* **Socialism:** Expands public buffers, but faces fiscal, demographic, and productivity constraints.
+* **Communism:** Centralizes major assets and planning; historically associated with rationing, shortages, and limited mobility.
+
+### 7. The Bottom Line
+
+China combines high PPP scale (**$29,333.30** per capita in 2025) and broad basic health insurance (**~95%**) with sharp urban-rural and quintile gaps (**10.22×** Q5/Q1), elevated off-budget/gross debt (**104.4%** IMF 2026 estimate), and a multi-year property and deflationary shock met with PBOC easing, credit "white lists," debt swaps, and trade-in subsidies.
+
+---
 ## Table of Contents
 
+0. [Section 0: What Does This Economic System Mean for Ordinary People?](#section-0-what-does-this-economic-system-mean-for-ordinary-people)
 1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
-2. [Roots: Historical Origins, Constitutional & Market Foundations & Variants](#2-roots-historical-origins-constitutional--market-foundations--variants)
-3. [Trunk: Federal, Market & Institutional Mechanics](#3-trunk-federal-market--institutional-mechanics)
-4. [Branches: Six-Stratum Audit Across the China Economy (With Overlap Safeguard)](#4-branches-six-stratum-audit-across-the-china-economy-with-overlap-safeguard)
-5. [Core Rings: Historical Evolution Across Six Cycles (1978–2018)](#5-core-rings-historical-evolution-across-six-cycles-19782018)
-6. [Fruit & Seeds: Measurable Outcomes & Structural Seeds (1978–2018)](#6-fruit--seeds-measurable-outcomes--structural-seeds-19782018)
+2. [Roots: Historical Origins, Institutional/Commodity Foundations & Variants](#2-roots-historical-origins-institutionalcommodity-foundations--variants)
+3. [Trunk: Central, Provincial & Local Governance, Market, Intervention & Institutional Mechanics](#3-trunk-central-provincial--local-governance-market-intervention--institutional-mechanics)
+4. [Branches: Six-Stratum Audit Across the Chinese Economy](#4-branches-six-stratum-audit-across-the-chinese-economy)
+5. [Core Rings: Historical Evolution Across Six Cycles](#5-core-rings-historical-evolution-across-six-cycles)
+6. [Fruit & Seeds: Measurable Outcomes & Structural Seeds](#6-fruit--seeds-measurable-outcomes--structural-seeds)
 7. [The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
 8. [Visual Diagram Map & Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
 9. [China Stratum Audit Ledger](#9-china-stratum-audit-ledger)
@@ -55,74 +106,105 @@ Mixed Econ    | ██████████████░░░░░░  ~6
 
 ## 1. Case Study Scope & Structural Classification Rule
 
-This case study examines the China Economic System (1978–2018) inside the [Structural Intelligence Forest](../README.md) and [Structural Evolution Grove](../Structural-Evolution-Grove/README.md). Rather than treating China's 1978–2018 transition as a static textbook model or a single unchanging formula, this study maps how [Mixed Economic Systems](../Structural-Evolution-Grove/MIXED-ECONOMIC%20SYSTEM-TREE.md) (state-guided policy, public/SOE ownership, fiscal/budgetary steering, land/hukou rules, and social/poverty programs) interacted with State Planning / Tree of Communism legacies and Market & Capital Formation / [Tree of Capitalism](../Structural-Evolution-Grove/CAPITALISM-ECONOMIC%20SYSTEM-TREE.md) mechanisms (private/foreign enterprises, export/trade integration, urban real estate, and capital/asset accumulation).
+Maps the **China Economic System** (primary reporting year **2025**, with **1978–2018** historical development retained in its dedicated sections) inside the **Structural Intelligence Forest** and **Structural Evolution Grove**, tracking how **Mixed Economic Systems** (five-year plans, SOE oversight, fiscal/land steering, hukou rules, social assistance) interact with **The Tree of Communism** legacies and **The Tree of Capitalism** mechanisms (private/foreign firms, trade integration, urban property).
 
-### Governing Rules for This Case Study
-
-* **Observable Outcomes Over Ideological Labels:** Evaluate performance across output and productivity, real wages and purchasing power, wealth and income dispersion, poverty benchmarks, fiscal/debt trajectories, and institutional continuity rather than political slogans alone.
-* **Separation of Growth, Distribution & Endurance:** Rapid GDP/export growth and poverty reduction can coincide with rising inequality, housing/service gaps, or local fiscal/off-budget debt pressures—each dimension is tracked separately.
-* **Separation of Income & Accumulated Wealth:** Distinguish ongoing labor wages, salaries, business/proprietor income, and transfers from accumulated net wealth, real estate/home equity, equities/retirement holdings, and public/SOE balance sheets.
-* **Anti-Double-Counting & Overlapping-Strata Safeguard:** Because individuals and households frequently span more than one analytical category (such as an entrepreneur who is both a business owner and middle/upper class, or a public-sector/SOE worker who is also middle or working class), population headcount/share, income/consumption, and wealth/assets are recorded on separate ledgers. Each unit is assigned a primary ledger tag for additive totals while overlaps are documented explicitly without double-counting subgroups (such as migrant workers against total/urban employment), non-equivalent series, or corporate/public vs. household balance sheets.
-* **Permanent Tree Numbers Unassigned:** Preserves the established core doctrine sequence while subtrees and applied case studies are developed.
+* **Anti-Double-Counting Safeguard:** Keep gross debt (**104.4%** IMF 2026 / **88.33%** 2024) separate from narrow central-government bond debt (<30% of GDP), WID/UBS top-1% wealth (**~30–31%**) separate from Gini series (World Bank consumption-based **36.1** in 2022 vs. China official income-based **46.5** in 2024), and per-capita NBS income/spending separate from multi-person household totals. Income quintiles are retained as statistical brackets distinct from socioeconomic classes.
+* **Permanent Tree Numbers Unassigned:** Preserves the core doctrine sequence.
 
 ---
 
-## 2. Roots: Historical Origins, Constitutional & Market Foundations & Variants
+## 2. Roots: Historical Origins, Institutional/Commodity Foundations & Variants
 
-### Core Root Dimensions
-
-* **Preceding Economic Conditions:** Centralized state planning, heavy-industry prioritization, rural communes, and hukou household registration separating urban and rural tiers. Under China's 2010 national poverty standard, rural poverty stood at 97.5% in 1978; under the World Bank international extreme poverty benchmark ($1.90/day PPP), 88.1% is retained as a provisional 1981 reference pending explicit source/methodology verification.
-* **Adoption Pressures:** Stagnation in household living standards, agricultural bottlenecks, fiscal strain, and recognition that strict central command alone was not delivering broad material prosperity.
-* **Foundational Principles:** Pragmatic "reform and opening up" (*gaige kaifang*)—testing market mechanisms, household incentives, special zones, and external trade while preserving dominant state/party political and strategic control.
-* **Original Objectives:** Lift agricultural and industrial output, expand export and investment capacity, modernize technology, and raise living standards without surrendering foundational state authority.
-
-### Structural Variants & Policy Shifts Mapped on This Case Study
-
-* **Market / Liberal Enterprise Orientation:** Expanded private enterprises, joint ventures, foreign-invested firms, dual-track pricing transition, export-oriented manufacturing, and global trade integration (culminating in WTO entry in 2001).
-* **Regulated / Mixed-Policy & Social-Buffer Orientation:** Preserved collective rural land under household contract responsibility, SOE oversight, five-year plans, hukou registration rules, and poverty-reduction/fiscal programs alongside market pricing.
-* **Crisis-Response & Industrial/Monetary Intervention Phases:** Absorbed external shocks (1997–1998 Asian Financial Crisis, 2008 Global Financial Crisis, mid-2010s rebalancing) via fiscal/credit stimulus, infrastructure pushes, deleveraging/credit risk control, and targeted poverty programs.
+* **Preceding Conditions (1978 baseline):** Centralized state planning, rural communes, hukou registration, **97.5%** rural poverty under China's 2010 national standard (1978), and **88.1%** international extreme-poverty reference (1981 provisional, pending source/methodology verification).
+* **Adoption Pressures:** Agricultural bottlenecks, fiscal strain, and stagnation in living standards.
+* **Foundational Principles:** Pragmatic *reform and opening up* (*gaige kaifang*) balancing market incentives with state/party control.
+* **Variants Mapped:** Dual-track pricing and SEZs, WTO accession (2001), stimulus/deleveraging cycles, and 2024–2026 property/consumption stabilization.
 
 ---
 
-## 3. Trunk: Federal, Market & Institutional Mechanics
+## 3. Trunk: Central, Provincial & Local Governance, Market, Intervention & Institutional Mechanics
 
-* **Ownership of Productive Resources:** Shifted from near-total state/collective control toward a hybrid model: rural land remained collectively owned under household contract responsibility, while urban real estate, private enterprises, joint ventures, and foreign-invested firms expanded alongside state-owned enterprises (SOEs) in strategic sectors. Per Piketty, Yang, and Zucman, the public share of national wealth shifted from roughly 70% in 1978 to below 35% by 2015, while the national wealth-to-income ratio rose from 350% in 1978 to nearly 700% by 2015.
-* **Government Authority:** High central and local state steering power—exercised through five-year plans, industrial policy, fiscal budgets, land/hukou rules, SOE oversight, and state-backed banking. Central government fiscal revenue share rose from 15.5% in 1978 to 55.7% by 1994 following fiscal-system shifts, while local governments carried substantial spending responsibilities alongside revenue constraints and off-budget borrowing pressures noted in 2018 IMF research.
-* **Market Mechanisms:** Dual-track pricing in early reform gradually gave way to broader domestic product markets, export-oriented manufacturing, and global trade integration (culminating in WTO entry in 2001), paired with state-influenced credit and factor allocation.
-* **Production & Distribution:** Evolved from quota/ration-driven allocation to export-led manufacturing, infrastructure investment, urbanization, and growing domestic services/consumption.
-* **Institutional Control:** Coordinated by the Communist Party and state apparatus alongside central ministries, state-owned banks, SOE leadership, local governments competing for investment/GDP, and an increasingly influential private corporate sector.
+* **Ownership:** Hybrid public/private structure with state land ownership, strategic SOEs, and private/foreign enterprises (public wealth share shifted from **~70%** in 1978 to **<35%** by 2015 in Piketty-Yang-Zucman estimates).
+* **Authority:** Unitary **central, provincial, and local government** steering (not a federal system) via five-year plans, industrial policy, fiscal transfers, hukou administration, and PBOC credit/rate tools.
+* **Markets & Distribution:** Export-oriented manufacturing, domestic services, and state-influenced credit alongside local government financing vehicle (LGFV) obligations.
 
 ---
 
-## 4. Branches: Six-Stratum Audit Across the China Economy (With Overlap Safeguard)
+## 4. Branches: Six-Stratum Audit Across the Chinese Economy
 
-### Overlap & Accounting Protocol
-
-* **Headcount vs. Income vs. Wealth:** Never combine population shares, income/wage series, and net-worth/asset totals into a single composite metric. Supporting population-wide income figures (such as urban or rural disposable income across all residents) stay distinct from class-specific headcount definitions.
-* **Primary vs. Secondary Tags:** Assign each group or household a primary ledger tag for additive totals and note cross-stratum overlaps explicitly. Subgroups such as migrant workers are not added on top of total or urban employment headcounts, and distinct wage/earnings averages are not added together.
-* **Nominal vs. Real:** Flag nominal wages, incomes, fiscal revenues, and budget figures until adjusted for inflation, GDP normalization, regional cost-of-living differences, and explicit definition/benchmark dates.
-
-### Six Strata Across the China Economy (1978–2018)
-
-* **Upper Class:** High-income earners, senior executives, major equity/property holders, and affluent insiders saw substantial relative and asset expansion. Under Piketty, Yang, and Zucman's estimates (1978–2015), the top 10% income share rose from 26% to 41% while the bottom 50% income share fell from 28% to 15%, alongside surging aggregate wealth relative to national income and a shrinking public share of national wealth.
-* **Middle Class:** Expanded substantially over the four decades—from 3% of the population in 2000 to approximately 707 million (over half the population) in 2018 under the CSIS/Pew consumption-based definition—accompanied by rising nominal urban disposable income (¥343.4 per person annually in 1978 to ¥39,251 in 2018) and rural disposable income (¥14,617 per person annually in 2018). Household survey evidence from 2002, 2007, 2013, and 2018 indicates that the expanding prosperous middle class contributed less to aggregate consumption growth than expected.
-* **Working Class:** By 2018, total employed population reached 775.86 million and urban employed population reached 434.19 million, alongside 288.36 million migrant workers (including 172.66 million employed outside their home locality), average migrant-worker monthly earnings of ¥3,721 (nominal, up 6.8% nominal from 2017–2018), average annual urban private-sector wages of ¥49,575 (nominal), and average annual urban non-private-sector wages of ¥82,461 (nominal). World Bank research highlights labor and capital reallocation as important contributors to growth while noting hukou restrictions as an obstacle to labor mobility and urban integration across housing, education, and social services; earlier real-wage series, SOE restructuring/displacement figures, and quantified hukou benefit/service gaps remain pending.
-* **Lower-Income Population:** Experienced historic extreme poverty reduction—with the World Bank confirming nearly 800 million people lifted out of poverty over roughly four decades and extreme poverty below 0.5% in 2018 under the $1.90 international benchmark—while keeping the 1978 national rural poverty figure (97.5%, 2010 standard) and the 1981 (88.1%) international figure clearly separated and marked provisional where pending source verification.
-* **Government:** Nominal fiscal revenue rose from ¥113.226 billion in 1978 to ¥521.81 billion in 1994, and by 2018 general public budget revenue reached ¥18.335 trillion against ¥22.091 trillion in general public budget expenditure, split into ¥8.545 trillion central budget revenue and ¥9.791 trillion local own-source budget revenue, alongside ¥6.510 trillion in government land-use-rights transfer revenue and ¥290 billion in state-capital operating budget revenue. Central fiscal revenue share moved from 15.5% (1978) to 55.7% (1994), while 2018 IMF research highlights substantial local-government spending burdens alongside revenue constraints and off-budget borrowing pressures—subject to GDP/inflation normalization and strict separation of general public budget, government-managed funds/land revenue, state-capital operating budget, transfers, and debt/liabilities.
-* **Businesses & Institutions:** Transitioned from state/collective monopolies to a hybrid structure of state-owned enterprises and private/foreign firms—requiring explicit series on state vs. private ownership, output, employment, and credit share through 2018 (pending).
+1. **Upper Class:** Top-1% wealth (**~30–31%**, WID/UBS); **Q5** income bracket per capita disposable income **103,778 CNY** (~$14,529 USD, 2025).
+2. **Middle Class:** **Q3** (**35,536 CNY**) and **Q4** (**55,586 CNY**) income brackets (2025); urban median **51,115 CNY**; historical 1978–2018 expansion from **3%** (2000) to **~707 million** (2018, CSIS/Pew consumption-based measure).
+3. **Working Class:** **Q2** (**22,702 CNY**) bracket and urban/migrant wage earners; historical 2018 anchor of **775.86 million** total employed (**288.36 million** migrant workers) and 2025 urban/rural divide.
+4. **Lower-Income Population:** **Q1** income bracket per capita disposable income **10,150 CNY** (~$1,421 USD, 2025); **0.0%** headline domestic rural poverty (2010 line eradicated end-2020; no new headline count published since) vs. **21.3%** below **$8.30/day** (2021 PPP, observation year 2022, World Bank October 2026 report).
+5. **Government:** Unitary central, provincial, and local administration; IMF gross debt **104.4%** (2026 est.) / **88.33%** (2024); **~10% of GDP** public social expenditure; 2024–2026 ultra-long bonds, LGFV debt swaps, and **4 trillion CNY** credit "white list."
+6. **Businesses & Institutions:** **~$19.50T** nominal GDP (**$29,333.30** PPP/capita, 2025); SOEs, private exporters, and banks navigating property deleveraging and deflationary pressure.
 
 ---
 
-## 5. Core Rings: Historical Evolution Across Six Cycles (1978–2018)
+## 5. Core Rings: Historical Evolution Across Six Cycles
 
-* **Original Economic Structure (Late 1970s–Early 1980s):** Launch of household responsibility system in agriculture, early price/enterprise experiments, and initial Special Economic Zones; government fiscal revenue at ¥113.226 billion (15.5% central share in 1978); nominal urban disposable income at ¥343.4 per person annually (1978); World Bank Gini index at 28.2 (1981); 1978 rural poverty at 97.5% (2010 national standard); 1981 international poverty at 88.1% (provisional).
-* **Economic Expansion (1980s–2000s):** Rapid industrialization, fiscal-system restructuring (government fiscal revenue at ¥521.81 billion and central revenue share at 55.7% by 1994), labor/capital reallocation, township/village enterprise growth, coastal export boom, WTO accession (2001), and massive urban/infrastructure expansion; World Bank Gini index at 32.2 (1990), No observation (2000), and 42.9 (2008); CSIS/Pew consumption-based middle class at 3% (2000).
-* **Wealth Distribution (Across 1978–2018):** Broad rise in nominal/real incomes and employment across cohorts—reaching 775.86 million total employed, 434.19 million urban employed, 288.36 million migrant workers (172.66 million outside home locality), ¥3,721 nominal monthly migrant earnings (+6.8% nominal YoY in 2017–2018), ¥49,575 nominal annual urban private-sector wage, ¥82,461 nominal annual urban non-private-sector wage, nominal urban disposable income of ¥39,251 and rural disposable income of ¥14,617 per person annually by 2018, and a CSIS/Pew consumption-based middle class of roughly 707 million (over half the population)—alongside shifting income inequality (World Bank Gini at 43.7 in 2010 and 38.5 in 2018), Piketty, Yang, and Zucman shifts through 2015 (top 10% income share 26% -> 41%, bottom 50% 28% -> 15%, national wealth-to-income 350% -> nearly 700%, public wealth share ~70% -> less than 35%), 2002–2018 survey findings on middle-class vs. aggregate consumption growth, and hukou frictions in mobility and service access.
-* **Structural Drift (1990s–2010s):** SOE restructuring and employment displacement, coastal-vs.-inland and urban-vs.-rural gaps, hukou barriers to full urban integration, local-government spending vs. own-source revenue mismatch and off-budget borrowing pressures (highlighted in 2018 IMF research), land-transfer reliance (¥6.510 trillion in 2018), rising property prices, credit/debt expansion, and environmental/resource strain.
-* **Economic Crisis or Adaptation (1997–1998 Asian Financial Crisis, 2008 Global Financial Crisis, & Mid-2010s Rebalancing):** Absorbed external shocks via fiscal/credit stimulus, infrastructure pushes, and structural adjustments toward domestic demand, deleveraging/credit risk control, and poverty programs.
-* **Stabilization, Transformation, or Collapse (By 2018):** Reached upper-middle-income scale, recorded ¥18.335 trillion general public budget revenue against ¥22.091 trillion expenditure (¥8.545 trillion central and ¥9.791 trillion local own-source revenue, plus ¥6.510 trillion land-use
+1. **Original Structure (1978–early 1980s):** Household responsibility system, SEZs, **113.226B CNY** fiscal revenue (15.5% central share), **343.4 CNY** urban disposable income, **28.2** Gini (1981).
+2. **Expansion (1980s–2000s):** Fiscal restructuring (55.7% central share by 1994), WTO entry (2001), export scaling, Gini **32.2** (1990) → **42.9** (2008).
+3. **Wealth Distribution (1978–2018):** Nominal income growth alongside widening dispersion (Gini **43.7** in 2010, **38.5** in 2018; top-10% income share **26% → 41%** by 2015).
+4. **Structural Drift (1990s–2010s):** SOE restructuring, hukou service gaps, land-transfer reliance (**6.510T CNY** in 2018), and LGFV off-budget pressures.
+5. **Crisis / Adaptation (1997–1998, 2008, 2021–2025):** Asian Financial Crisis, Global Financial Crisis, and the **2021–2025 property slump & deflationary shock** (Evergrande/Country Garden defaults, near-zero CPI, negative PPI).
+6. **Stabilization / Transformation (2024–2026):** PBOC rate/RRR and mortgage cuts, property "white list" & urban-village renovation, hidden-debt swaps, and EV/appliance/electronics trade-in subsidies.
 
-Divisions
+---
+
+## 6. Fruit & Seeds: Measurable Outcomes & Structural Seeds
+
+* **Fruit:** **$29,333.30** PPP/capita (2025); **36,231 CNY** median per capita disposable income (2025); **~95%** health coverage; World Bank consumption-based Gini **36.1** (2022) and China official income-based Gini **46.5** (2024); **104.4%** IMF 2026 gross debt/GDP; **10.22×** Q5/Q1 ratio.
+* **Seeds:** Household consumption rebalancing, LGFV debt resolution, pension/healthcare adequacy upgrades, and closing the NBS quintile-level expenditure reporting gap.
+
+---
+
+## 7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
+
+> `Property Deleveraging & Deflationary Shock → State-Led Mixed Economy → PBOC Easing, Debt Swaps & Trade-In Subsidies → Stabilizing Output & Fiscal Strain → New Conditions`
+
+1. **Who gained?** Export-competitive sectors, subsidized trade-in buyers, and top-quintile asset/income holders (**103,778 CNY** Q5).
+2. **Who lost?** Developers, LGFV-exposed local budgets, and Q1 households (**10,150 CNY**; **21.3%** below **$8.30/day** in 2021 PPP, 2022 observation year).
+3. **Who controlled the resources?** Central authorities, SOEs, state-owned banks, and provincial/local administrations.
+4. **More or less stable?** High macro scale and policy capacity remain intact, but household-demand weakness, demographic/pension drag, and **104.4%** gross debt elevate long-term adjustment risk.
+
+---
+
+## 8. Visual Diagram Map & Documentary Prompt
+
+```text
+         [ CANOPY: STATE-LED MIXED ECONOMY  |  PROPERTY, DEBT & STIMULUS CYCLE ]
+                                           ▲
+         ┌─────────────────────────────────┼─────────────────────────────────┐
+         ▼                                 ▼                                 ▼
+  [ SOE & EXPORT BASE ]             [ FISCAL & PBOC BUFFER ]          [ SHOCK & DRIFT LOOP ]
+  • Strategic SOEs & trade          • ~95% health & trade-ins         • Property slump & LGFVs
+         └─────────────────────────────────┼─────────────────────────────────┘
+                                           │
+         [ BRANCHES: Upper • Middle • Working • Lower-Income • Government • Business ]
+         [ CORE RINGS: Structure → Expansion → Distribution → Drift → Shock → Pivot ]
+         [ TRUNK: Socialist Market System + Central/Provincial/Local Governance ]
+         [ ROOTS: 1978 Reform & Opening Up, Hukou & Collective Land ]
+
+```
+
+> 16:9 editorial documentary poster showing "CHINA ECONOMIC SYSTEM" rising from terraced hills and coastal ports at dawn, linking roots, trunk, six branches, and canopy boughs with crisp legible typography.
+
+---
+
+## 9. China Stratum Audit Ledger
+
+| Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) | Reference Links |
+| --- | --- | --- | --- | --- | --- |
+| **Upper Class** | Top wealth/income shares & Q5/Q1 ratio | Separate WID/UBS wealth (~30–31%) from historical Piketty-Yang-Zucman series; quintiles ≠ classes. | **Gain / Concentrate** | Top 1% **~30–31%** (WID/UBS); Q5 **103,778 CNY** (**10.22×** Q1); quintile spend = gap. | [WID](https://wid.world/), [NBS](https://www.stats.gov.cn/) |
+| **Middle Class** | Median/Q3 disposable income & urban/rural gap | Per-capita NBS basis (1 USD = 7.1429 CNY); quintile spend = gap. | **Hold / Strain** | Median **36,231 CNY**; Q3 **35,536 CNY**; urban **51,115 CNY** vs. rural **20,711 CNY** (2025). | [NBS](https://www.stats.gov.cn/) |
+| **Working Class** | Wage/quintile tiers & hukou/employment overlap | Non-additive across migrant, urban, and rural headcounts. | **Strain / Hold** | Q2 **22,702 CNY** (2025); 2018 anchor **775.86M** employed / **288.36M** migrant workers. | [NBS](https://www.stats.gov.cn/) |
+| **Lower-Income Population** | Poverty benchmarks & Q1 baseline | 0.0% = rural 2010 line (end-2020); 21.3% = <$8.30/day (2021 PPP, 2022 obs., WB Oct 2026). | **Strain / Mixed** | Q1 **10,150 CNY** (2025); **~95%** basic health coverage; **~5%** (~70M) uninsured. | [World Bank](https://data.worldbank.org/country/china), [NHSA](https://www.nhsa.gov.cn/) |
+| **Government** | Gross debt/GDP, social GDP & stimulus | Central/provincial/local structure; separate **104.4%** IMF gross debt from <30% central debt. | **Strain / Adjustment** | IMF 2026 est. **104.4%** (2024 **88.33%**); social spend **~10%** GDP; LGFV swaps & white list. | [IMF](https://www.imf.org/), [OECD](https://www.oecd.org/) |
+| **Businesses & Institutions** | PPP GDP/capita, Gini & property cycle | Separate consumption Gini (36.1, 2022) from official income Gini (46.5, 2024). | **Mixed / Adjustment** | PPP **$29,333.30** / nominal **$13,861.97** (2025); matched avg gap **¥13,901** (2025). | [World Bank](https://data.worldbank.org/country/china) |
+
+### Divisions & Reference Links
+
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
 * 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
@@ -133,10 +215,9 @@ Divisions
 * 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
 * 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
 * 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
-* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
 * **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
 * **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
-* 
