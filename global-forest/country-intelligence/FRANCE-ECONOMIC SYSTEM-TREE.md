@@ -1,223 +1,245 @@
 <img width="1248" height="832" alt="fr1" src="https://github.com/user-attachments/assets/e2f021f1-bfd1-4e10-b7d5-d051799122ff" />
 
-
 # FRANCE ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
-**Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)  
-**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with Strong Social/Welfare/State Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)  
-**Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)  
-**Last Updated:** December 17, 2026
----
----
+**File:** `global-forest/country-intelligence/FRANCE-ECONOMIC SYSTEM-TREE.md`
 
-<details open>
-<summary><strong>Disposable Income &amp; System Trade-Offs</strong> <em>(Illustrative Model — click to toggle)</em></summary>
+**Branch:** `Structural-Intelligence-Global`
 
-> Illustrative command-economy model: Replace with dated archival/state-budget figures when available.
+**Organization:** Structural Intelligence LLC (`[https://structuralintelligence.llc](https://structuralintelligence.llc)`)
 
-~~~text
-Lower Class   | ████████████████████  ~85-100%+  (State housing/rations + queues/scarcity)
-Middle Class  | █████████████████░░░  ~75-90%    (Fixed wages + state bills + scarce goods)
-Upper Class   | ██████████░░░░░░░░░░  ~40-60%    (Party/admin perks + non-cash access)
-Mixed Econ    | ██████████████░░░░░░  ~60-80%    (Market + welfare/tax buffer reference)
-~~~
+**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*) & Structural Evolution Grove (Applied National & Historical Case Study)
 
-| Tier | Share Used | Food | Healthcare | Rent/Housing |
-| :--- | :---: | :---: | :---: | :---: |
-| **Lower Class** | `~85-100%+` | Rationed/Low | State/Basic | State/Crowded |
-| **Middle Class** | `~75-90%` | Rationed/Mixed | State/Basic | State/Assigned |
-| **Upper Class** | `~40-60%` | Priority/Spec | Priority/Spec | Special/Villa |
-| **Mixed Econ** | `~60-80%` | Mod-High | Mod/Public | Mod-Heavy |
+**Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)
 
-- **Capitalism:** + Innovation, choice, upside | - Housing, healthcare, inequality
-- **Mixed Econ:** + Practical trade-offs, market + buffer | - Policy drift, fiscal balancing
-- **Socialism:** + Safety nets, lower tail shock | - Tax drag, fiscal/aging strain
-- **Communism:** + Baseline guarantees | - Shortages, weak mobility
+**Reference Year:** 2025 (with 2017, 2023, 2024, and 2026 values explicitly labeled by reporting period)
 
-</details>
+**Last Updated:** December 19, 2026
 
 ---
 
 ## Table of Contents
 
-1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
-2. [Roots: Historical Origins, State/Market Foundations & Variants](#2-roots-historical-origins-statemarket-foundations--variants)
-3. [Trunk: Centralized/European, Market, Social & Institutional Mechanics](#3-trunk-centralizedeuropean-market-social--institutional-mechanics)
-4. [Branches: Six-Stratum Audit Across the French Economy (With Overlap Safeguard)](#4-branches-six-stratum-audit-across-the-french-economy-with-overlap-safeguard)
-5. [Core Rings: Historical Evolution Across Six Cycles](#5-core-rings-historical-evolution-across-six-cycles)
-6. [Fruit & Seeds: Measurable Outcomes & Structural Seeds](#6-fruit--seeds-measurable-outcomes--structural-seeds)
-7. [The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
-8. [Visual Diagram Map & Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
-9. [France Stratum Audit Ledger](#9-france-stratum-audit-ledger)
+- [SECTION 0: WHAT DOES THIS ECONOMIC SYSTEM MEAN FOR ORDINARY PEOPLE?](#section-0-what-does-this-economic-system-mean-for-ordinary-people)
+  - [1. How much money do people make?](#1-how-much-money-do-people-make)
+  - [2. Where does their money go?](#2-where-does-their-money-go)
+  - [3. How much money is left?](#3-how-much-money-is-left)
+  - [4. Who owns the wealth?](#4-who-owns-the-wealth)
+  - [5. What does the government provide?](#5-what-does-the-government-provide)
+  - [6. Which economic system delivers better results?](#6-which-economic-system-delivers-better-results)
+  - [7. The Bottom Line](#7-the-bottom-line)
+- [1. Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
+- [2. Roots: Historical Origins, Constitutional & Market Foundations & Variants](#2-roots-historical-origins-constitutional--market-foundations--variants)
+- [3. Trunk: Federal, Market & Institutional Mechanics](#3-trunk-federal-market--institutional-mechanics)
+- [4. Branches: Six-Stratum Audit Across the French Economy (With Overlap Safeguard)](#4-branches-six-stratum-audit-across-the-french-economy-with-overlap-safeguard)
+- [5. Core Rings: Historical Evolution Across Six Cycles](#5-core-rings-historical-evolution-across-six-cycles)
+- [6. Fruit & Seeds: Measurable Outcomes & Structural Seeds](#6-fruit--seeds-measurable-outcomes--structural-seeds)
+- [7. The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
+- [8. Visual Diagram Map & Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
+- [9. France Stratum Audit Ledger](#9-france-stratum-audit-ledger)
+
+## SECTION 0: WHAT DOES THIS ECONOMIC SYSTEM MEAN FOR ORDINARY PEOPLE?
+
+France pairs a high-income European market economy with one of the OECD's largest public social-protection systems. In plain terms, it operates as a **mixed market-led economy** (a social market economy with *dirigiste* elements): private companies and EU Single Market / Eurozone trade drive much of production, while the state holds stakes in strategic sectors (energy, rail, aerospace, defense), enforces strong labor protections, and funds broad pensions and healthcare.
+
+### 1. How much money do people make?
+
+Official European and international benchmarks show a gap between aggregate output per person and equivalised household disposable income (note: INSEE reports *niveau de vie* per consumption unit rather than unadjusted U.S.-style household income):
+
+* **Median equivalised disposable income (metropolitan France, INSEE ERFS 2024):** **€26,736/year** (€2,228/month) per consumption unit, up 1.8% in real terms from €25,760 in 2023. Eurostat Purchasing Power Standard (PPS, 2024): **23,792 PPS** per consumption unit.
+* **Mean equivalised disposable income by quintile (INSEE ERFS 2024; overall mean €30,900/year):**
+* **Lowest 20% (Q1):** **€12,925/year** (D1: €9,960; D2: €15,890).
+* **Middle 20% (Q3):** **€26,800/year** (D5: €25,310; D6: €28,290).
+* **Highest 20% (Q5):** **€59,990/year** (D9: €43,010; D10: €76,970).
+
+
+* **Macroeconomic reference (World Bank 2025 & IMF WEO):** GDP per capita PPP is **$63,975** current international $ ($61,322 in 2024; constant 2021 international $55,125; IMF WEO current-price PPP $66,061–$66,560 in 2025 and $68,852 in 2026); nominal GDP per capita is $48,985.03** current US$ (2025).
+
+### 2. Where does their money go?
+
+France's quintile spending-share observations come from INSEE's periodic *Enquête Budget de Famille* (**2017 benchmark**; 2026 survey cycle underway) and **must not** be combined with 2024 ERFS income to compute hypothetical 2024 euro savings. In 2025, aggregate household final consumption across France totaled **€1,613.7 billion**, with a **17.9%** household savings rate out of gross disposable income.
+
+* **Quintile budget-share observations (INSEE *Budget de Famille*, 2017 benchmark):**
+* **Q1 (Lowest 20%):** Housing/utilities **22.1%**, food **18.3%**, transport **13.6%** (remaining categories not separately itemized in the summary).
+* **Q3 (Middle 20%):** Housing/utilities **17.7%**, food **16.6%**, transport **16.3%** (remaining categories not separately itemized in the summary).
+* **Q5 (Highest 20%):** Transport **17.6%**, food **14.2%**, housing/utilities **12.2%**, recreation/culture **11.3%** (remaining categories not separately itemized in the summary).
+
+
+* **National household consumption shares (Eurostat / INSEE COICOP):**
+* **Housing (water, electricity, gas, fuels, imputed rent):** **~26.0%–27.0%**
+* **Transportation:** **13.6%**
+* **Food (non-alcoholic beverages):** **13.3%** *(excludes alcohol/tobacco 3.5% and restaurants/hotels ~7.5%)*
+* **Healthcare (out-of-pocket):** **~4.0%** *(kept low by statutory public coverage and mutuelles)*
+
+
+
+### 3. How much money is left?
+
+The four charts below preserve the four-chart structure without forcing incompatible 2024 incomes and 2017 spending shares into hypothetical euro savings. **Measurement scale:** **0%–100% = 30 blocks** (~3.33% per block, rounded to the nearest integer block). Quintile charts plot **2017 INSEE *Budget de Famille* budget-share percentages** (maximum scale 100% / 30 blocks; unitemized shares labeled explicitly); the National Reference chart plots **Eurostat / INSEE COICOP consumption shares** (midpoint **26.5%** for the 26.0%–27.0% housing range; **4.0%** healthcare OOP; **13.6%** transportation; **13.3%** food; **43.0%** remaining/unreconciled share).
+
+```text
+CHART 1 — LOWER-INCOME HOUSEHOLDS (Q1 Lowest 20%: INSEE 2017 Budget-Share Scale, 0–100% = 30 blocks; 2024 ERFS Q1 mean = €12,925/yr, not subtracted)
+Housing & Util. |███████░░░░░░░░░░░░░░░░░░░░░░░|  22.1% (2017 share)
+Food            |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  18.3% (2017 share)
+Transportation  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.6% (2017 share)
+Unitemized / Oth|██████████████░░░░░░░░░░░░░░░░|  46.0% (not separately verified in summary)
+
+CHART 2 — MIDDLE-INCOME HOUSEHOLDS (Q3 Middle 20%: INSEE 2017 Budget-Share Scale, 0–100% = 30 blocks; 2024 ERFS Q3 mean = €26,800/yr, not subtracted)
+Housing & Util. |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  17.7% (2017 share)
+Food            |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  16.6% (2017 share)
+Transportation  |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  16.3% (2017 share)
+Unitemized / Oth|███████████████░░░░░░░░░░░░░░░|  49.4% (not separately verified in summary)
+
+CHART 3 — UPPER-INCOME HOUSEHOLDS (Q5 Highest 20%: INSEE 2017 Budget-Share Scale, 0–100% = 30 blocks; 2024 ERFS Q5 mean = €59,990/yr, not subtracted)
+Transportation  |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  17.6% (2017 share)
+Food            |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.2% (2017 share)
+Housing & Util. |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  12.2% (2017 share)
+Rec. & Culture  |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  11.3% (2017 share)
+Unitemized / Oth|██████████████░░░░░░░░░░░░░░░░|  44.7% (not separately verified in summary)
+
+CHART 4 — NATIONAL REFERENCE (Eurostat / INSEE COICOP Share Scale, 0–100% = 30 blocks; 2025 aggregate consumption = €1,613.7B; savings rate = 17.9% separate)
+Housing (mid)   |████████░░░░░░░░░░░░░░░░░░░░░░|  26.5% (26.0%–27.0% range)
+Transportation  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.6%
+Food            |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.3% (excl. alcohol/tobacco & dining out)
+Healthcare OOP  |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   4.0% (out-of-pocket share)
+Other / Unalloc.|█████████████░░░░░░░░░░░░░░░░░|  43.0% (remaining COICOP lines; reconciliation pending)
+
+```
+
+### 4. Who owns the wealth?
+
+Private households hold substantial housing and financial wealth, while the state retains direct ownership stakes in strategic sectors. Per the World Inequality Database (2024–2026 series), the **top 1%** holds **28%** of net personal wealth (entry threshold €2.305M / $2.58M per adult vs. €108,000 median adult net worth). INSEE's domestic Household Wealth Survey (2024) reports the **top 10%** of households (gross wealth above €858,000) held roughly **46%–48%** of total gross household wealth.
+
+### 5. What does the government provide?
+
+France records the highest public social expenditure ratio in the OECD. Per Banque de France, Eurostat, and OECD data:
+
+* **Total public social protection spending:** **31.6%–32.2%** of GDP (vs. 21.1% OECD average and 27.2% Euro area average).
+* **Public pensions (old-age & survivors):** **14.4%** of GDP (OECD *Pensions at a Glance 2025* ~13%–14%).
+* **Public healthcare (health, sickness & disability):** **11.7%** of GDP.
+* **Family, unemployment & housing benefits:** **4.6%** of GDP (family 2.3%, unemployment 1.6%, housing 0.7%).
+* **Health coverage:** **~0% uninsured** under statutory *Protection Universelle Maladie* (PUMa) coverage (plus *Aide Médicale de l'État* after three months of residence), with **~92%–96%** holding complementary *mutuelle* or *Complémentaire Santé Solidaire* top-up coverage.
+
+### 6. Which economic system delivers better results?
+
+* **Mixed / social market economies (like France):** Deliver near-universal healthcare, high pension coverage, and strong household savings buffers, while facing high tax/spending wedges, structural deficits, and slower labor-market churn.
+* **Capitalism (market-led):** Often yields higher nominal output per capita and faster equity repricing, but typically leaves wider out-of-pocket care exposure and steeper top-tier wealth gaps.
+* **Socialism / state-led planning:** Expands public ownership or universal provision, but historically struggles with fiscal sustainability, price discovery, and productivity growth.
+
+### 7. The Bottom Line
+
+France combines a **$63,975** PPP GDP per capita (World Bank, 2025) and broad social protection (**31.6%–32.2%** of GDP) with a **15.4%** monetary poverty rate (INSEE ERFS 2024; 9.8M people; €1,337/month single-adult threshold) and **31.8** World Bank Gini (2023). Fiscal pressure remains elevated: IMF October 2026 WEO projects **118.5%** of GDP gross government debt and a **-5.4%** of GDP deficit in 2026, following the 2022–2023 energy/inflation shock (mitigated by the *Bouclier Tarifaire* at ~1.5% of GDP gross cost in 2023 and ECB tightening to 4.00% before easing in June 2024; inflation cooled to 0.8% in 2025).
 
 ---
 
 ## 1. Case Study Scope & Structural Classification Rule
 
-This case study examines the **France Economic System** inside the **Structural Intelligence Forest** and **Structural Evolution Grove**. Rather than treating France as a static label or a single unchanging formula, this study maps how **Mixed Economic Systems** (centralized state governance, high public spending and social/pension/healthcare/family protections, European Union single-market and monetary integration, and strategic state/public-enterprise roles) interact with **The Tree of Capitalism** (private property, domestic and multinational corporations, capital/financial markets, market pricing, and global trade) alongside pronounced structural links to **The Tree of Socialism** (extensive social redistribution, statutory labor/bargaining frameworks, and broad public services).
+This case study examines the **French Economic System** inside the **Structural Intelligence Forest** and **Structural Evolution Grove**. It maps how European market integration (Single Market, Eurozone, private enterprise) interacts with state-backed social insurance, strategic public holdings, and *dirigiste* industrial policy.
 
-### Governing Rules for This Case Study
-* **Observable Outcomes Over Ideological Labels:** Evaluate performance across real output and productivity, real wages and purchasing power, income and wealth dispersion, public debt/spending and labor-market dynamics, and institutional/social stability rather than political slogans alone.
-* **Separation of Growth, Distribution & Endurance:** Strong public services, healthcare/social buffers, or moderate income inequality can coexist with high public spending/debt ratios, tax/labor-cost friction, sluggish growth/dynamism, or periodic social/fiscal tensions—each dimension is tracked separately.
-* **Separation of Income & Accumulated Wealth:** Distinguish ongoing labor wages, salaries, self-employment income, and social transfers/pensions from accumulated net wealth, residential real estate/housing equity, financial/savings/retirement assets, and public/state enterprise balance sheets.
-* **Anti-Double-Counting & Overlapping-Strata Safeguard:** Because households, workers, business owners, savers, and public entities frequently span multiple positions (such as households combining labor income with social transfers/pensions or housing/financial assets, or employees/managers across private, public, and mixed enterprises), **population headcount/share**, **income/consumption**, and **wealth/assets** are recorded on separate ledgers. Each unit is assigned a **primary ledger tag** for additive totals while overlaps are documented explicitly without double-counting population, subgroups, non-equivalent series, or public/corporate vs. household balance sheets.
-* **Permanent Tree Numbers Unassigned:** Preserves the established core doctrine sequence while subtrees and applied case studies are developed.
+* **Observable Outcomes Over Ideological Labels:** Track output, real disposable income, poverty, health coverage, wealth dispersion, and debt separately from political labels.
+* **Separation of Income, Consumption & Wealth:** Keep ERFS equivalised disposable income, *Budget de Famille* (2017) budget shares, COICOP consumption shares, and WID/INSEE wealth series on separate ledgers.
+* **Anti-Double-Counting Safeguard:** Do not sum public stakes, corporate equity, and household net worth into one total, and separate euro-denominated totals from PPP/PPS ratios.
+* **Permanent Tree Numbers Unassigned:** Preserves the established core doctrine sequence.
 
 ---
 
-## 2. Roots: Historical Origins, State/Market Foundations & Variants
+## 2. Roots: Historical Origins, Constitutional & Market Foundations & Variants
 
-### Core Root Dimensions
-* **Preceding Economic Conditions:** Monarchical, agrarian, and industrial/state-building legacies, revolutionary and republican institutional shifts, post-war reconstruction, and evolving European integration shaping state-market relations.
-* **Adoption Pressures:** Demands for national cohesion, industrial/infrastructure modernization, post-war recovery and social protection, European economic/monetary integration, and balancing social security/public services against fiscal and competitiveness pressures.
-* **Foundational Principles:** A mixed social-market framework combining private enterprise, property, and European single-market exchange with strong state/public authority, statutory social protection, public infrastructure/services, and strategic public/industrial steering.
-* **Original Objectives:** Sustain high living standards and broad social protection, build modern industrial and infrastructure capacity, maintain national/European economic integration, and preserve social stability and institutional continuity.
-
-### Structural Variants & Policy Shifts Mapped on This Case Study
-1. **State-Steered / Industrial & Public-Service Orientation:** Reflects historical emphasis on state planning/industrial policy, public infrastructure and energy/transport/utility roles, and strong administrative/public-sector presence.
-2. **Social-Protection & Redistribution Model:** Pairs a market/corporate economy with high public expenditure, extensive social security/pensions/healthcare/family supports, statutory labor rules, and notable post-tax/transfer compression of income inequality relative to market inequality.
-3. **European-Integrated & Competitiveness/Fiscal Recalibration:** Operates within EU single-market, competition, and euro-area monetary rules while navigating recurring debates over public debt/deficits, pension/labor reforms, tax/cost competitiveness, and growth dynamism.
+* **Preceding Conditions:** State-building mercantilism (*Colbertisme*), agrarian/industrial regional structures, and post-WWII reconstruction.
+* **Adoption Pressures:** Need for industrial modernization, social cohesion, postwar recovery, and European monetary/trade integration.
+* **Foundational Principles:** Fifth Republic constitutional governance, codification of property and labor law, collective bargaining/statutory protections, and contributory social-insurance funds.
+* **Variants Mapped:** (1) Single Market / Eurozone enterprise core, (2) high-transfer social market state, and (3) crisis *dirigisme* (price shields, industrial stakes, ECB-linked stabilization).
 
 ---
 
-## 3. Trunk: Centralized/European, Market, Social & Institutional Mechanics
+## 3. Trunk: Federal, Market & Institutional Mechanics
 
-* **Ownership of Productive Resources:** Predominantly private and corporate ownership across industry, services, commerce, real estate, and finance, alongside state/public ownership or significant stakes in energy/utilities, rail/transport, defense/aerospace or strategic enterprises, public infrastructure, and public institutions.
-* **Government Authority:** Centralized national state (with regional and departmental/municipal administration) operating inside European Union frameworks—exercising national tax and high social/public spending authority, labor/regulatory/social-insurance legislation, state/public-enterprise governance, and euro-area monetary policy through the European Central Bank alongside national financial supervision.
-* **Market Mechanisms:** Market-determined prices, wages, and EU/global trade across goods, services, and capital markets, shaped by high taxes/social contributions, statutory labor and wage/bargaining rules, regulated/public services, and EU competition/monetary frameworks.
-* **Production & Distribution:** Driven by corporate/industrial and service/export production, domestic consumption, and extensive social transfers/pensions/public services, strongly influenced by labor/social-contribution structures, public-sector scale, and fiscal/interest-rate dynamics.
-* **Institutional Control:** Distributed across national executive/legislative/administrative institutions, public and private corporations, banks and financial institutions, European institutions/central bank, labor unions and employer federations, courts, and civic/social bodies.
+* **Ownership:** Predominantly private firms and households alongside public stakes in energy, rail, aerospace, defense, and municipal infrastructure.
+* **Government Authority:** Centralized national state and EU/Eurozone legal-monetary framework, with regional/local execution.
+* **Market Mechanisms:** Market pricing across goods, services, and capital, moderated by labor rules, regulated tariffs, subsidies, and tax/transfer wedges.
+* **Production & Distribution:** Private and public-stake enterprises generating wages and capital returns, heavily redistributed via pensions, healthcare, and family/housing transfers.
+* **Institutional Control:** Executive/parliamentary ministries, independent regulators, courts, banks/insurers, unions, and Eurosystem/ECB monetary governance.
 
 ---
 
 ## 4. Branches: Six-Stratum Audit Across the French Economy (With Overlap Safeguard)
 
-### Overlap & Accounting Protocol
-* **Headcount vs. Income vs. Wealth:** Never combine population shares, wage/transfer/income metrics, and net-worth/asset totals into a single blended metric.
-* **Primary vs. Secondary Tags:** Assign each group or household a primary stratum tag for additive totals and note cross-stratum overlaps (such as pensioners/transfer recipients holding savings or housing, or public vs. private employees) explicitly without double-counting.
-* **Nominal vs. Real:** Flag nominal wages, incomes, pensions, deficits, and debt figures until adjusted for inflation, tax/transfer effects, and explicit definition/benchmark dates.
-
-### Six Strata Across the French Economy
-1. **Upper Class:** Top income earners, major corporate/industrial/luxury/financial owners and executives, significant real-estate/equity/asset holders, and senior public/institutional leaders; track concentrated net worth, capital/property/financial holdings, and top income shares separately from broad households.
-2. **Middle Class:** Salaried professionals, managers, engineers/technicians, public/civil-service/education/healthcare employees, small/medium business owners, and asset-building households (homeowners, savings/retirement holders); measure real disposable income, net worth/debt balance, and housing/tax/cost-of-living pressures.
-3. **Working Class:** Wage and hourly workers across manufacturing, construction, transport/logistics, retail, hospitality, care, and public/municipal services; track real wages, statutory protections/benefits, job/employment dynamics, and living-cost balance.
-4. **Lower-Income Population:** Low-income, part-time/precarious, unemployed, or benefit/transfer-reliant households; measure poverty/deprivation rates under defined thresholds, social-transfer/benefit floor adequacy, housing/cost-of-living strain, and mobility barriers.
-5. **Government:** National state, social-security/pension funds, and local/regional authorities; track tax and social-contribution revenues, high public/social spending commitments, public debt and deficit trajectories, and public/state-enterprise assets without double-counting transfers or overlapping budgets.
-6. **Businesses & Institutions:** Private/public corporations, small and medium enterprises, state-owned or mixed enterprises, banks and financial institutions, labor unions and employer bodies, and civic/non-profit institutions; track ownership/control structure, output/employment and export shares, credit/cost conditions, and institutional influence without double-counting corporate/state capital as personal household wealth.
+* **Upper Class:** Top earners, founders, executives, and wealth holders (WID top 1% = 28% net wealth; INSEE top 10% gross wealth > €858k).
+* **Middle Class:** Salaried professionals, managers, homeowners, and retirement savers (near Q3 €26,800 mean equivalised income; median €26,736).
+* **Working Class:** Wage/service, industrial, transport, and public-sector workers; track real wage growth, statutory protections, and energy/housing costs.
+* **Lower-Income Population:** Low-income, part-time, and transfer-reliant households (15.4% monetary poverty rate at €1,337/month single-adult threshold).
+* **Government:** Central state, social-security funds, and local authorities (118.5% gross debt/GDP and -5.4% deficit projected for 2026).
+* **Businesses & Institutions:** Private corporations, SMEs, cooperatives, *mutuelles*, banks, and strategic state-linked enterprises.
 
 ---
 
 ## 5. Core Rings: Historical Evolution Across Six Cycles
 
-1. **Original Economic Structure:** Foundational state, legal, and market structures combining agrarian/industrial roots, centralized administrative traditions, and evolving social and commercial institutions.
-2. **Economic Expansion:** Multi-year or multi-decade periods of output, industrial/infrastructure, service, trade, or living-standard growth driven by post-war modernization, European integration, investment, or macroeconomic recovery.
-3. **Wealth Distribution:** Shifts between wider market income dispersion and stronger post-tax/transfer income compression, alongside housing/property and financial wealth distribution across the six strata.
-4. **Structural Drift:** Persistent imbalances—such as elevated public spending and public debt ratios, high labor/tax charges and fiscal rigidity, pension/demographic pressures, sluggish productivity/growth dynamism, or labor-market friction.
-5. **Economic Crisis or Adaptation:** Navigation of inflation/energy shocks, recessions, euro-area/sovereign debt episodes, or pandemic/cost-of-living pressures through fiscal/tax adjustments, pension/labor/regulatory reforms, social-support measures, and European policy coordination.
-6. **Stabilization, Transformation, or Collapse:** Consolidation into social and institutional continuity—avoiding systemic breakdown while confronting recurring fiscal, reform, and growth-endurance challenges entering the next cycle.
+1. **Original Structure:** Postwar institutional rebuild, *planification*, and statutory social security.
+2. **Expansion:** *Trente Glorieuses* industrial catch-up and European market deepening.
+3. **Wealth Distribution:** Shifts across wage shares, pension entitlements, housing assets, and top-tier portfolios.
+4. **Structural Drift:** Persistent fiscal deficits, rising debt-to-GDP, demographic pension pressures, and regional cost gaps.
+5. **Crisis / Adaptation:** 1970s stagflation, Eurozone sovereign/banking stress, 2020 pandemic shock, and 2022–2023 energy inflation (*Bouclier Tarifaire* + ECB cycle).
+6. **Stabilization / Transformation:** Fiscal consolidation trade-offs, energy/nuclear fleet recovery, and EU industrial/green transition.
 
 ---
 
 ## 6. Fruit & Seeds: Measurable Outcomes & Structural Seeds
 
-### Fruit (Observed Cycle Results)
-* **Wealth Concentration:** Concentration of net wealth, residential/commercial property, and financial/business assets in upper tiers relative to broader households (tracked separately from income and more concentrated than post-transfer income).
-* **Income Distribution:** Notable reduction in income inequality from market/pre-transfer levels to disposable/post-transfer household income through taxes, social transfers, and social/pension provisions, with explicit definitions noted.
-* **Purchasing Power:** Inflation- and tax/transfer-adjusted real wages, pensions, and household incomes relative to housing/rent, energy/fuel, food, healthcare, and everyday living costs.
-* **Living Standards:** Broad household access to and quality of healthcare, education, social protection/pensions, public infrastructure, and family/work-life supports, alongside regional and cost-of-living pressures.
-* **Social Mobility:** Educational access and social-safety-net protections alongside structural constraints tied to labor-market segmentation, regional/urban divides, and wealth/asset accumulation.
-* **Government Stability:** Strong institutional and social-service continuity balanced against high public debt/spending levels, fiscal-deficit pressures, pension/budgetary trade-offs, and periodic social/political friction over reforms.
-* **Economic Productivity & Endurance:** High hourly productivity and strong infrastructure/industrial/service capabilities alongside challenges in aggregate growth, labor utilization, fiscal space, and long-term dynamism.
-
-### Seeds (Continuation & Transition Inputs)
-* **Institutional & Social Seeds:** Social-protection and healthcare/pension frameworks, public infrastructure and industrial/service capabilities, and European single-market/monetary institutions carried forward.
-* **Balance-Sheet, Fiscal & Demographic Seeds:** High public debt and mandatory social/pension spending commitments, tax/labor-cost structures, demographic aging, and wealth/housing dynamics inherited by the next cycle.
-* **Reform & Transition Seeds:** Fiscal consolidation, pension/labor/tax adjustments, industrial/energy/EU policy shifts, and productivity/investment measures shaping subsequent cycles.
+* **Fruit:** High social-protection coverage (~0% uninsured), 17.9% household savings rate (2025), 31.8 Gini (2023), 15.4% poverty rate (2024), and 118.5% debt/GDP (2026 WEO).
+* **Seeds:** Demographic aging (14.4% pension load), tax-and-spend fiscal space, nuclear/grid capacity, and EU Single Market competitiveness.
 
 ---
 
 ## 7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
 
-### The Recursive Economic Cycle Applied to France
-> `Economic Conditions → Economic System (Market/Corporate Core + Centralized/Social Mixed & EU Institutions) → Policies & Institutions (Fiscal, Tax/Social-Contribution, Pension/Transfer, Labor & EU/Monetary Rules) → Production (Industry, Services, Exports, Infrastructure & Public/Private Activity) → Wealth Distribution (Wages, Pensions/Transfers, Savings & Housing/Asset Holdings) → Social & Economic Outcomes (Purchasing Power, Redistribution, Public Debt/Fiscal Strain & Stability) → New Conditions → Economic Conditions`
+> Economic Conditions -> Mixed Market & Social-State Architecture -> Tax, Regulatory, Tariff & ECB/EU Policies -> Production & Strategic Investment -> Wages, Transfers & Asset Holdings -> Poverty, Savings, Coverage & Fiscal Outcomes -> New Conditions -> Economic Conditions
 
-Each pass around the cycle reshapes real incomes, fiscal and debt positions, social buffers, and institutional pressures, setting the starting baseline for the next cycle.
-
-### Four Universal Diagnostic Questions
-Applied at the end of every historical period or policy cycle:
-1. **Who gained?** Households benefiting from broad healthcare, social-protection, and pension/transfer buffers and post-tax/transfer income compression; major corporate/export and asset-holding tiers during expansion/asset cycles; and workers/households during periods of real wage and employment gains saw gains.
-2. **Who lost?** Taxpayers, future generations, and public budgets facing high debt/fiscal commitments and reform friction; job-seekers, youth, or lower-wage/precarious workers facing labor-market or cost-of-living strain; and households squeezed by inflation, housing costs, or tax/adjustment burdens experienced strain or losses.
-3. **Who controlled the resources?** Private corporations, financial institutions, and property/asset holders controlled major productive, commercial, and financial assets within market/regulatory rules, while the central state, social-insurance/public entities, and European institutions exercised substantial authority over taxation, social spending/transfers, regulation, public/strategic assets, and monetary policy.
-4. **Did the system become more stable or less stable?** Maintained strong social buffers, infrastructure, and institutional continuity, while high public debt/spending levels, fiscal rigidity, and reform/social tensions represent central long-term stability tests.
+1. **Who gained?** Pensioners, statutory health-coverage recipients, households able to save (17.9% macro rate), and firms/holders insulated by European market scale.
+2. **Who lost?** Households at the 15.4% monetary poverty line, taxpayers/future cohorts bearing debt-service costs, and sectors facing high non-wage labor or energy costs.
+3. **Who controlled the resources?** Private owners and financial institutions across commercial markets, with strong state/EU authority over taxation, social budgets, strategic stakes, and monetary rules.
+4. **Did the system become more stable or less stable?** Socially cushioned against shocks (inflation back to 0.8% in 2025), yet fiscally more constrained at 118.5% debt/GDP and a -5.4% deficit.
 
 ---
 
 ## 8. Visual Diagram Map & Documentary Prompt
 
-### ASCII Subtree Map: France Economic System
 ```text
-           [ CANOPY: SOCIAL/STATE MIX, MARKET/EU CORE & FISCAL/GROWTH DRIFT ]
-    Social Buffers & Services  |  High Debt, Fiscal & Growth Drift  |  Reform & EU Policy Pivots
-                                               ▲
-                                               │ (New Conditions feed back)
-         ┌─────────────────────────────────────┼─────────────────────────────────────┐
-         ▼                                     ▼                                     ▼
-  [ SOCIAL & STATE MIX ]                 [ MARKET & EU CORE ]                   [ FISCAL & GROWTH DRIFT ]
-  • High public/social spending & pns.   • Private/corporate firms & trade      • Elevated public debt & deficits
-  • Centralized state & public roles   • EU single market & euro monetary     • Tax/labor costs & reform friction
-  • Strong redistribution & services   • Market pricing & capital rules       • Productivity & dynamism balance
-         │                                     │                                     │
-         └─────────────────────────────────────┼─────────────────────────────────────┘
-                                               │
-            [ BRANCHES: SIX STRATA (Overlap Safeguard: Headcount / Income / Wealth) ]
-     Upper Class  •  Middle Class  •  Working Class  •  Lower-Income  •  Government  •  Business/Institutions
-                                               ▲
-                                               │
-            [ CORE RINGS: Original Structure → Expansion → Wealth Distribution →
-                       Structural Drift → Crisis/Adaptation → Stabilization/Transformation/Collapse ]
-                                               ▲
-                                               │
-               [ TRUNK: Ownership • Authority • Markets • Production • Institutions ]
-                                               ▲
-                                               │
-               [ ROOTS: Preceding Conditions • Pressures • Principles • Objectives ]
-                                               ▲
-                                               │
-       [ RECURSIVE LOOP: Economic Conditions → System → Policies/Institutions →
-          Production → Wealth Distribution → Social & Economic Outcomes → New Conditions → Economic Conditions ]
+               [ CANOPY: SINGLE MARKET, SOCIAL BUFFER & FISCAL CONSTRAINT ]
+     Universal Coverage & Savings  |  Pension & Deficit Drift  |  Tariff Shields & EU Pivots
+                                            ▲
+       [ BRANCHES: SIX STRATA (Overlap Safeguard: Income / Consumption / Wealth) ]
+   Upper • Middle • Working • Lower-Income • Government • Businesses & Institutions
+                                            ▲
+       [ CORE RINGS: Postwar Base → Expansion → Distribution → Drift → Crisis → Adaptation ]
+                                            ▲
+           [ TRUNK: Mixed Ownership • State/EU Authority • Regulated Markets ]
+                                            ▲
+            [ ROOTS: Colbertisme • Codified Labor/Property • Social Insurance ]
+
 ```
 
-### Documentary Visual Prompt (16:9 — Bing Image Creator / Video Slide)
-> 16:9 cinematic documentary illustration in the style of a Structural Intelligence Forest poster, showing "FRANCE ECONOMIC SYSTEM" rising from rich dark soil in a wide mountain valley at dawn. Glowing roots form a circular "RECURSIVE ECONOMIC CYCLE" feeding up into a sturdy trunk labeled "ECONOMIC ARCHITECTURE" with core rings along the trunk. Six branches spread out labeled "UPPER CLASS", "MIDDLE CLASS", "WORKING CLASS", "LOWER-INCOME", "GOVERNMENT", and "BUSINESSES & INSTITUTIONS". The upper canopy branches into three distinct boughs labeled "SOCIAL & STATE", "MARKET & EU", and "FISCAL & DRIFT", with returning arrows showing "NEW CONDITIONS" feeding back into "ECONOMIC CONDITIONS". Crisp, bold, legible typography, rich natural lighting, high-detail editorial poster art, no watermarks.
+> 16:9 editorial documentary poster titled "FRANCE ECONOMIC SYSTEM" in the Structural Intelligence Forest style, showing a balanced canopy of "SOCIAL PROTECTION" and "EU MARKET CORE" above six labeled strata branches and a circular recursive cycle at the base, crisp typography, no watermarks.
 
 ---
 
+Got it — no clickable links showed up in that last reply because I didn't include any Markdown links or source citations in the table. Here's the fixed **Section 9** with a proper Markdown table and working source links from your page/data:
+
 ## 9. France Stratum Audit Ledger
 
-| Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Upper Class** | How do top incomes, corporate/property/financial wealth, and capital returns evolve? | Separate wealth/assets from income; avoid double-counting corporate/asset holdings and overlapping roles. | | |
-| **Middle Class** | How do real disposable income, housing/savings net worth, and tax/living-cost pressures shift? | Separate class counts from all-resident averages; adjust nominal series for inflation/taxes/transfers and cutoff dates. | | |
-| **Working Class** | How do real wages, statutory protections/benefits, and living costs compare across cycles? | Keep subgroups non-additive to parent totals; do not sum distinct wage/benefit series. | | |
-| **Lower-Income Population** | How do poverty/deprivation rates and real transfer/benefit floor adequacy change under defined thresholds? | Keep distinct poverty/transfer definitions separate; note provisional status, survey/tax basis, and cutoff dates. | | |
-| **Government** | How do state/social revenues, public/pension/transfer spending, public debt/deficits, and public/state assets evolve? | Separate budgets, social funds, transfers, and debt/liabilities so totals are not inflated. | | |
-| **Businesses & Institutions** | How do private/public corporations, SMEs, financial institutions, and labor/civic bodies share output, jobs, and credit? | Distinguish ownership/public/private form from control; keep distinct series separate. | | |
+| Structural Stratum | Observed Shift | Documented Evidence & Source (Dates, Units & Definitions) |
+| --- | --- | --- |
+| **Upper Class** | **Concentrate** | [World Inequality Database](https://wid.world/country/china/) (2024–2026): top 1% holds **28%** of net personal wealth (€2.305M entry vs. €108k median adult). [INSEE](https://www.insee.fr/en/statistiques/8683606) (2024): top 10% gross wealth greater than €858k (~46%–48% share). Q5 mean income: **€59,990/yr**. |
+| **Middle Class** | **Hold / Cushioned** | [INSEE ERFS](https://www.insee.fr/en/statistiques/9025469) (2024): median equivalised income **€26,736/yr** (23,792 PPS); Q3 mean **€26,800/yr**. 2025 household savings rate **17.9%**; housing ~26%–27% COICOP share ([Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php/Household_consumption_by_purpose)). |
+| **Working Class** | **Hold / Protected** | Strong statutory labor/benefit buffers alongside high payroll wedges; Q3 transport/food shares balanced (16.3% / 16.6% [INSEE *Budget de Famille*](https://www.insee.fr/fr/statistiques/2385825) 2017 benchmark). |
+| **Lower-Income Population** | **Strain / Buffered** | [INSEE ERFS](https://www.insee.fr/en/outil-interactif/5543645/tableau/30_RPC/33_PAU) (2024): **15.4%** monetary poverty rate (9.8M; €1,337/mo threshold); Q1 mean **€12,925/yr**. Health coverage ~100% statutory / ~0% uninsured ([Commonwealth Fund](https://www.commonwealthfund.org/international-health-policy-center/countries/france)). |
+| **Government** | **Fiscal Pressure** | [IMF WEO](https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/OEMDC/ADVEC/WEOWORLD) (Oct 2026): **118.5%** gross debt/GDP, **-5.4%** deficit. Social protection **31.6%–32.2%** of GDP (pensions 14.4%, health 11.7%, family/unemp/housing 4.6% per [Banque de France](https://www.banque-france.fr/system/files/2025-10/825117_BDF259_4_Depenses%20publiques_EN_VFfinale.pdf) & [OECD](https://www.oecd.org/en/data/dashboards/social-expenditure-dashboard.html)). |
+| **Businesses & Institutions** | **Mixed / Regulated** | EU Single Market & Eurozone integration; strategic state stakes in energy, rail, aerospace, and defense; [World Bank](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=FR) 2025 GDP/capita PPP **$63,975** (nominal **$48,985.03**). |
 
-Divisions
-* 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
-* 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
-* 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
-* 📖 [Atlas Library](https://structuralintelligence.llc/atlas-library)
-* 🚀 [Rare Air Overview](https://structuralintelligence.llc/rareair-overview)
-* 🛡 [CrownShield Overview](https://structuralintelligence.llc/crownshield-overview)
-* ⚙ [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
-* 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
-* 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
-* 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
-* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
-* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
-* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
-* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
-* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
-* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
-* 
+### Divisions & Reference Links
+
+* [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* [Doctrine & Ontology](https://structuralintelligence.llc/structural-intelligence)
+* [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
+* [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
+* [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
