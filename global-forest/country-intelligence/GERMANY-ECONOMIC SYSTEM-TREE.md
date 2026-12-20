@@ -193,9 +193,7 @@ Maps the Germany Economic System inside the **Structural Intelligence Forest** a
 * [Structural Intelligence LLC](https://structuralintelligence.llc/)
 * [Doctrine & Ontology](https://structuralintelligence.llc/structural-intelligence)
 * [English Mirror (Home)](https://structuralintelligence.llc/en/)
-* [GitHub Wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
-* [Substack](https://structuralintelligencellc.substack.com/)
-* [LinkedIn](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
