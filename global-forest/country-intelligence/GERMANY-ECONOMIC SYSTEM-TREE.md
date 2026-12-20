@@ -46,8 +46,8 @@ Germany runs a **social market economy** (*Soziale Marktwirtschaft* — a mixed 
 
 ### 1. How much money do people make?
 
-* **GDP per capita (PPP):** **$75,407** current international $ ([World Bank Open Data](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DE), 2025; **$61,283.11** constant 2021 international $; IMF WEO estimates **$78,664** for 2026; nominal $56,411.41** current US$).
-* **Median equivalised disposable income:** **€25,952/year** (~€2,163/month) per equivalent adult (Eurostat / Destatis EU-SILC, 2024 income year / 2025 survey; up from €24,473 in 2023).
+* **GDP per capita (PPP):** **$75,407** current international $ ([World Bank Open Data](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DE), 2025; **$61,283.11** constant 2021 international $; IMF WEO estimates **$78,664** for 2026; nominal **$56,411.41** current US$).
+* **Median equivalised disposable income:** **€25,952/year** (~€2,163/month) per equivalent adult ([Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Latest_developments_in_income_dynamics_and_poverty) / Destatis EU-SILC, 2024 income year / 2025 survey; up from €24,473 in 2023).
 * **Adjusted gross disposable income per capita:** Ranked **2nd highest in the EU** at **27.0% above the EU average** in PPS ([Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Latest_developments_in_income_dynamics_and_poverty), 2025).
 
 ### 2. Where does their money go?
