@@ -46,7 +46,7 @@ Germany runs a **social market economy** (*Soziale Marktwirtschaft* — a mixed 
 
 ### 1. How much money do people make?
 
-* **GDP per capita (PPP):** **$75,407** current international $ ([World Bank Open Data](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DE), 2025; $61,283.11 constant 2021 international$; IMF WEO estimates **$78,664** for 2026; nominal $56,411.41** current US$).
+* **GDP per capita (PPP):** **$75,407** current international $ ([World Bank Open Data](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DE), 2025; **$61,283.11** constant 2021 international $; IMF WEO estimates **$78,664** for 2026; nominal $56,411.41** current US$).
 * **Median equivalised disposable income:** **€25,952/year** (~€2,163/month) per equivalent adult (Eurostat / Destatis EU-SILC, 2024 income year / 2025 survey; up from €24,473 in 2023).
 * **Adjusted gross disposable income per capita:** Ranked **2nd highest in the EU** at **27.0% above the EU average** in PPS ([Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Latest_developments_in_income_dynamics_and_poverty), 2025).
 
@@ -62,20 +62,28 @@ From [Statistisches Bundesamt](https://www.destatis.de/EN/Themes/Society-Environ
 ### 3. How much money is left?
 
 ```text
-LOWER-INCOME BRACKETS (~Q1: <€1,500/mo net; EVS 2023 & Destatis pattern)
-Food/Bev/Tob   |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  €230–€273/mo (heavy basic-needs load)
-Savings Ref.   |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Near-zero savings
+CHART 1 — LOWER-INCOME BRACKETS (~Q1 Destatis Net Brackets <€1,500/mo: EVS 2023 Benchmark Scale, 0–100% = 30 blocks; near-zero savings, not subtracted)
+Food/Bev/Tob   |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  €230–€273/mo (EVS 2023 low brackets)
+Housing & En.  |██████████████████████████████|  Heavy basic-needs share (not separately published)
+Savings Ref.   |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Near-zero savings (Destatis pattern)
 
-MIDDLE-INCOME BRACKET (~Q3: €2,600–<€3,600/mo net; LWR 2025 national mean ref.)
-Housing (2025) |███████████░░░░░░░░░░░░░░░░░░░|  36.2% (€1,200/mo)
-Food (2025)    |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.1% (€467/mo)
-Transport (23) |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  11.9% (~€361/mo)
-Healthcare OOP |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.4% (~€110/mo)
+CHART 2 — MIDDLE-INCOME BRACKET (~Q3 Destatis Net Bracket €2,600–<€3,600/mo: LWR 2025 Mean Scale, 0–100% = 30 blocks; €3,318/mo avg. spend, not subtracted)
+Housing & En.  |███████████░░░░░░░░░░░░░░░░░░░|  36.2% (€1,200/mo, 2025)
+Food/Bev/Tob   |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.1% (€467/mo, 2025; €394/mo EVS 2023)
+Transportation |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  11.9% (~€361/mo, EVS 2023)
+Healthcare OOP |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.4% (~€110/mo, 2024)
+Other / Unrec. |██████████░░░░░░░░░░░░░░░░░░░░|  34.4% (remaining LWR/EVS lines; reconciliation pending)
 
-HIGHER-INCOME BRACKETS (~Q5: €5,000+/mo net; macro saving ref.)
-Gross Saving   |██████░░░░░░░░░░░░░░░░░░░░░░░░|  18.9% (aggregate 2025 HH gross saving rate)
-Food/Bev/Tob   |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  €599/mo (EVS 2023 benchmark)
+CHART 3 — UPPER-INCOME BRACKETS (~Q5 Destatis Net Bracket €5,000+/mo: EVS 2023 & Macro Scale, 0–100% = 30 blocks; 18.9% gross saving rate separate)
+Food/Bev/Tob   |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  €599/mo (EVS 2023 high bracket)
+Gross Saving   |██████░░░░░░░░░░░░░░░░░░░░░░░░|  18.9% (2025 aggregate HH saving rate; Q5 split separate)
 
+CHART 4 — NATIONAL REFERENCE (Destatis LWR 2025 / Eurostat Share Scale, 0–100% = 30 blocks; €3,318/mo avg. consumption; 18.9% savings separate)
+Housing & En.  |███████████░░░░░░░░░░░░░░░░░░░|  36.2% (€1,200/mo, 2025)
+Food/Bev/Tob   |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.1% (€467/mo, 2025)
+Transportation |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  11.9% (~€361/mo, EVS 2023)
+Healthcare OOP |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.4% (~€110/mo, 2024)
+Other / Unalloc.|██████████░░░░░░░░░░░░░░░░░░░░|  34.4% (remaining LWR/EVS lines; reconciliation pending)
 ```
 
 ### 4. Who owns the wealth?
