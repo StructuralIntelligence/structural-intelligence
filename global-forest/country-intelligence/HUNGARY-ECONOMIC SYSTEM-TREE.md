@@ -71,22 +71,30 @@ From **KSH** (2025) and **Eurostat** COICOP benchmarks:
 > **Scale Rule:** 0–100% = 30 blocks (~3.33% per block). Unverified shares are **not** drawn as percentage bars. The raw KSH gap between 2025 national average net income (HUF 2,992,279) and consumption (HUF 2,165,108) is **HUF 827,171**, which is **not** verified household savings (it omits taxes/timing/accounting differences).
 
 ```text
-CHART 1 — LOWER-INCOME QUINTILE (KSH 2025 Q1 Net Income: HUF 1,236,066/yr; bracket % spending unverified)
-Verified Share |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  No verified 2025 Q1 % breakdown
-Reference Note |                               |  Net income HUF 1,236,066/yr (KSH 14.1.1.5)
+CHART 1 — LOWER-INCOME QUINTILE (2025 Net Income: HUF 1,236,066/yr; KSH Table 14.8.1.14 2020 Proxy Share Scale, 0–100% = 30 blocks; NOT 2025 spending or savings)
+Food            |██████████░░░░░░░░░░░░░░░░░░░░|  32.7% (2020 proxy; basic-needs total 63.0%)
+Housing & Util. |███████░░░░░░░░░░░░░░░░░░░░░░░|  22.5% (2020 proxy)
+Transportation  |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   7.8% (2020 proxy)
+Healthcare      |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.7% (2020 proxy)
+Other Expenses  |██████████░░░░░░░░░░░░░░░░░░░░|  33.3% (2020 proxy)
 
-CHART 2 — MIDDLE-INCOME QUINTILE (KSH 2025 Q3 Net Income: HUF 2,569,328/yr; bracket % spending unverified)
-Verified Share |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  No verified 2025 Q3 % breakdown
-Reference Note |                               |  Net income HUF 2,569,328/yr (KSH 14.1.1.5)
+CHART 2 — MIDDLE-INCOME QUINTILE (2025 Net Income: HUF 2,569,328/yr; KSH Table 14.8.1.14 2020 Proxy Share Scale, 0–100% = 30 blocks; NOT 2025 spending or savings)
+Food            |████████░░░░░░░░░░░░░░░░░░░░░░|  27.6% (2020 proxy; basic-needs total 57.3%)
+Housing & Util. |██████░░░░░░░░░░░░░░░░░░░░░░░░|  19.4% (2020 proxy)
+Transportation  |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  10.3% (2020 proxy)
+Healthcare      |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   6.1% (2020 proxy)
+Other Expenses  |███████████░░░░░░░░░░░░░░░░░░░|  36.6% (2020 proxy)
 
-CHART 3 — UPPER-INCOME QUINTILE (KSH 2025 Q5 Net Income: HUF 5,847,973/yr; bracket % spending unverified)
-Verified Share |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  No verified 2025 Q5 % breakdown
-Reference Note |                               |  Net income HUF 5,847,973/yr (KSH 14.1.1.5)
+CHART 3 — UPPER-INCOME QUINTILE (2025 Net Income: HUF 5,847,973/yr; KSH Table 14.8.1.14 2020 Proxy Share Scale, 0–100% = 30 blocks; NOT 2025 spending or savings)
+Food            |███████░░░░░░░░░░░░░░░░░░░░░░░|  22.4% (2020 proxy; basic-needs total 51.3%)
+Housing & Util. |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  16.5% (2020 proxy)
+Transportation  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  12.4% (2020 proxy)
+Healthcare      |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   5.6% (2020 proxy)
+Other Expenses  |█████████████░░░░░░░░░░░░░░░░░|  43.2% (2020 proxy; 0.1 pp rounding sum)
 
 CHART 4 — NATIONAL REFERENCE (KSH 2025 Basic Necessities vs. Remainder; 0–100% = 30 blocks; savings separate)
 Basic Necess.  |█████████████████░░░░░░░░░░░░░|  56.3% (food, housing/energy, transport; KSH 2025)
 Other / Unrec. |█████████████░░░░░░░░░░░░░░░░░|  43.7% (remaining consumption categories; unsplit)
-
 ```
 
 ### 4. Who owns the wealth?
