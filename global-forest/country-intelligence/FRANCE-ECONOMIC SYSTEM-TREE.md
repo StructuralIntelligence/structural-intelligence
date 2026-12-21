@@ -94,6 +94,13 @@ Rec. & Culture  |███░░░░░░░░░░░░░░░░░░
 Healthcare      |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   1.8% (2017 share)
 Unitemized / Oth|█████████████░░░░░░░░░░░░░░░░░|  42.9% (Other spending categories combined)
 
+CHART 4 — NATIONAL REFERENCE (Eurostat / INSEE COICOP Share Scale, 0–100% = 30 blocks; 2025 aggregate consumption = €1,613.7B; savings rate = 17.9% separate)
+Housing (mid)   |████████░░░░░░░░░░░░░░░░░░░░░░|  26.5% (26.0%–27.0% range)
+Transportation  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.6%
+Food            |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.3% (excl. alcohol/tobacco & dining out)
+Healthcare OOP  |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   4.0% (out-of-pocket share)
+Other / Unalloc.|█████████████░░░░░░░░░░░░░░░░░|  42.6% (remaining COICOP lines; reconciliation pending)
+
 ```
 
 ### 4. Who owns the wealth?
