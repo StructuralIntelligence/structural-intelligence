@@ -17,28 +17,25 @@
 **Last Updated:** December 21, 2026
 
 ---
-
 ## Table of Contents
 
-* SECTION 0: WHAT DOES THIS ECONOMIC SYSTEM MEAN FOR ORDINARY PEOPLE?
-* 1. How much money do people make?
-* 2. Where does their money go?
-* 3. How much money is left?
-* 4. Who owns the wealth?
-* 5. What does the government provide?
-* 6. Which economic system delivers better results?
-* 7. The Bottom Line
-
-
-* 1. Case Study Scope & Structural Classification Rule
-* 2. Roots: Historical Origins, Post-Command Transition & EU Foundations & Variants
-* 3. Trunk: National/EU, Market/Industrial, State-Intervention & Institutional Mechanics
-* 4. Branches: Six-Stratum Audit Across the Hungarian Economy (With Overlap Safeguard)
-* 5. Core Rings: Historical Evolution Across Six Cycles
-* 6. Fruit & Seeds: Measurable Outcomes & Structural Seeds
-* 7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
-* 8. Visual Diagram Map & Documentary Prompt
-* 9. Hungary Stratum Audit Ledger
+- [SECTION 0: WHAT DOES THIS ECONOMIC SYSTEM MEAN FOR ORDINARY PEOPLE?](#section-0-what-does-this-economic-system-mean-for-ordinary-people)
+  - [1. How much money do people make?](#1-how-much-money-do-people-make)
+  - [2. Where does their money go?](#2-where-does-their-money-go)
+  - [3. How much money is left?](#3-how-much-money-is-left)
+  - [4. Who owns the wealth?](#4-who-owns-the-wealth)
+  - [5. What does the government provide?](#5-what-does-the-government-provide)
+  - [6. Which economic system delivers better results?](#6-which-economic-system-delivers-better-results)
+  - [7. The Bottom Line](#7-the-bottom-line)
+- [1. Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
+- [2. Roots: Historical Origins, Post-Command Transition & EU Foundations & Variants](#2-roots-historical-origins-post-command-transition--eu-foundations--variants)
+- [3. Trunk: National/EU, Market/Industrial, State-Intervention & Institutional Mechanics](#3-trunk-regionaleu-marketindustrial-state-intervention--institutional-mechanics)
+- [4. Branches: Six-Stratum Audit Across the Hungarian Economy (With Overlap Safeguard)](#4-branches-six-stratum-audit-across-the-hungarian-economy-with-overlap-safeguard)
+- [5. Core Rings: Historical Evolution Across Six Cycles](#5-core-rings-historical-evolution-across-six-cycles)
+- [6. Fruit & Seeds: Measurable Outcomes & Structural Seeds](#6-fruit--seeds-measurable-outcomes--structural-seeds)
+- [7. The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
+- [8. Visual Diagram Map & Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
+- [9. Hungary Stratum Audit Ledger](#9-hungary-stratum-audit-ledger)
 
 ---
 
