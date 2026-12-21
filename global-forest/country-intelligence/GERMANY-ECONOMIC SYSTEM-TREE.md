@@ -177,23 +177,25 @@ Maps the Germany Economic System inside the **Structural Intelligence Forest** a
 | **Government** | **Strain / Reform** | [IMF WEO](https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/OEMDC/ADVEC/WEOWORLD), [OECD](https://www.oecd.org/en/publications/2025/06/oecd-economic-surveys-germany-2025_b395dc9b/full-report/basic-statistics-of-germany-2024_970618ee.html) | Oct 2026 / 2024 | Gross debt **64.6%** (unverified vintage); expenditure **49.5%** GDP; **~27–28%** social protection (unverified); 2025 debt-brake reform. |
 | **Businesses & Institutions** | **Mixed / Adjustment** | [World Bank](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DE), [Destatis](https://www.destatis.de/EN/Themes/Economy/National-Accounts-Domestic-Product/Tables/lrvgr01.html) | 2023–2025 | PPP **$75,407** (nominal **$56,411.41**); Gini **31.8** (2023); post-2022 LNG & grid transition. ||
 
-### Divisions
+### Divisions & Reference Links
 
-* Sentinel Overview
-* Sentinel Menu
-* Atlas Overview
-* Atlas Library
-* Rare Air Overview
-* CrownShield Overview
-* Engineering Standards Overview
-* Cadence Overview
-* Zenith Overview
-* Full Inventory
-* [Structural Intelligence LLC](https://structuralintelligence.llc/)
-* [Doctrine & Ontology](https://structuralintelligence.llc/structural-intelligence)
-* [English Mirror (Home)](https://structuralintelligence.llc/en/)
-
+* 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
+* 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
+* 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
+* 📖 [Atlas Library](https://structuralintelligence.llc/atlas-library)
+* 🚀 [Rare Air Overview](https://structuralintelligence.llc/rareair-overview)
+* 🛡 [CrownShield Overview](https://structuralintelligence.llc/crownshield-overview)
+* ⚙ [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
+* 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
+* 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
+* 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
+* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
+* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
+* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
+* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
+* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+tps://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
 * 
