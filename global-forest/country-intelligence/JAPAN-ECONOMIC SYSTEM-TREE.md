@@ -44,14 +44,13 @@ Transportation |░░░░░░░░░░░░░░░░░░░░░�
 Other Expenses |███████████████████████░░░░░░░|  75.01% [PROXY: Total Q5 Non-Food]
 Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable by quintile]
 
-CHART 4 — NATIONAL REFERENCE (Statistics Bureau of Japan FIES 2025; 2+ Person HH ¥314,001/mo [bars] vs. 1-Person HH ¥173,042/mo; 0–100% = 30 blocks)
-Food & Bev.    |█████████░░░░░░░░░░░░░░░░░░░░░|  30.22% (2+ Person) | 28.50% (1-Person)
-Housing & En.  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.77% (2+ Person: Housing 5.95% + Utilities 7.82%) | 20.23% (1-Person)
-Healthcare OOP |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   5.05% (2+ Person: Medical care) | 5.06% (1-Person)
-Transportation |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.56% (2+ Person: Transport & comms) | 11.17% (1-Person)
-Other Expenses |███████████░░░░░░░░░░░░░░░░░░░|  36.40% (2+ Person: Other 15.00%, Recreation 10.23%, Furn. 4.16%, Edu 3.80%, Clothing 3.20%)
-Savings        |███████████░░░░░░░░░░░░░░░░░░░|  35.00% [Separate macro note: 2025 Workers' HH surplus ratio (¥186,111 / ¥532,408 disposable income)]
-
+CHART 4 — NATIONAL REFERENCE (FIES 2025, 2+ Person HH ¥314,001/mo; 0–100% = 30 blocks)
+Food & Bev.    |█████████░░░░░░░░░░░░░░░░░░░░░|  28.58% (28.6% Engel)
+Housing & En.  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.76% (Housing 5.94% + Utilities 7.82%)
+Healthcare OOP |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   5.03%
+Transportation |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.51% (incl. comms)
+Other Expenses |██████████░░░░░░░░░░░░░░░░░░░░|  34.93%
+Savings        |███████████░░░░░░░░░░░░░░░░░░░|  35.00% [Separate macro note: Workers' HH surplus ratio]
 ```
 
 ---
