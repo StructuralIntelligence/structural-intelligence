@@ -1,6 +1,3 @@
-<img width="1248" height="832" alt="ja1d" src="https://github.com/user-attachments/assets/3505b05b-b96b-4b12-b221-fe74036ca59b" />
-
-
 # JAPAN ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
 **Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)
@@ -9,7 +6,7 @@
 
 **Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)
 
-**Reference Year:** 2025–2026 (2025 World Bank/OECD actuals; MIC FIES 2025 [Feb–Aug 2026]; MHLW CSLC 2025 [July 15, 2026]; Oct–Dec 2026 IMF/BoJ updates)
+**Reference Year:** 2025–2026 (2025 World Bank/OECD actuals; MIC FIES 2025 [Feb–Aug 2026]; MHLW CSLC 2025 [July 15, 2026]; IPSS FY2023; WID/UBS 2026; Oct–Dec 2026 IMF/AMRO/BoJ updates)
 
 **Currency / Unit Basis:** Japanese Yen (JPY / ¥), U.S. Dollars (USD), and Current International Dollars (PPP)
 
@@ -17,7 +14,7 @@
 
 ---
 
-> **Audit Scope Note:** Public e-Stat quintile summaries for 2+ person households verify total spend and `Food & Bev.` across Q1/Q3/Q5, while standalone non-food quintile sub-categories remain `[Unavailable]` and are grouped under `Other Expenses [PROXY: All Non-Food]`. Chart 4 uses `0–100% = 30 blocks` for 2+ person households (¥314,001/mo) alongside 1-person benchmarks (¥173,042/mo), with the `35.00%` workers'-household surplus ratio kept separate from the spending stack.
+> **Audit Scope Note:** Public e-Stat quintile summaries for 2+ person households verify total spend and `Food & Bev.` across Q1/Q3/Q5, while standalone non-food quintile sub-categories remain `[Unavailable]` and are grouped under `Other Expenses [PROXY: All Non-Food]`. Chart 4 uses `0–100% = 30 blocks` for 2+ person households (¥314,001/mo) with the `28.58%` (28.6% Engel) food share reconciled against the earlier `30.22%` FIES summary note, and the `35.00%` workers'-household surplus ratio kept separate from the spending stack.
 
 ```text
 CHART 1 — LOWER-INCOME QUINTILE (Q1; 2025 FIES 2+ Person HH; Monthly Spend ¥214,152; Statistics Bureau of Japan 2026)
@@ -45,16 +42,16 @@ Other Expenses |█████████████████████�
 Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable by quintile]
 
 CHART 4 — NATIONAL REFERENCE (FIES 2025, 2+ Person HH ¥314,001/mo; 0–100% = 30 blocks)
-Food & Bev.    |█████████░░░░░░░░░░░░░░░░░░░░░|  28.58% (28.6% Engel)
+Food & Bev.    |█████████░░░░░░░░░░░░░░░░░░░░░|  28.58% (28.6% Engel; prior paste note: 30.22%)
 Housing & En.  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.76% (Housing 5.94% + Utilities 7.82%)
 Healthcare OOP |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   5.03%
 Transportation |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.51% (incl. comms)
 Other Expenses |██████████░░░░░░░░░░░░░░░░░░░░|  34.93%
 Savings        |███████████░░░░░░░░░░░░░░░░░░░|  35.00% [Separate macro note: Workers' HH surplus ratio]
+
 ```
 
 ---
-
 ## Table of Contents
 
 1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
@@ -121,11 +118,11 @@ This case study examines the **Japan Economic System** inside the **Structural I
 
 ### Six Strata Across the Japanese Economy
 
-1. **Upper Class:** Top earners, corporate/financial owners, and asset holders (WID top 10% net wealth **59.12%** in 2024; top 1% entry **¥290.1–¥290.3M**).
+1. **Upper Class:** Top earners, corporate/financial owners, and asset holders (WID top 10% net wealth **59.12%** in 2024; top 0.1% **10.20%** vs. bottom 80% **25.04%**; top 1% entry **¥290.1–¥290.3M** / **$1.84M**; UBS 2026 adult mean **$211,846** vs. median **$135,745**, **1.56x** ratio).
 2. **Middle Class:** Regular salaried employees, managers, civil servants, and homeowner/saver households (MHLW 2025 median income **¥4.51M/yr**, avg. **¥5.752M/yr**).
 3. **Working Class:** Regular and non-regular wage/hourly workers (FIES 2025 workers' HH disposable income **¥532,408/mo**, spend **¥346,297/mo**).
-4. **Lower-Income Population:** Low-income, elderly single-person, or single-parent households (MHLW relative poverty **15.0%**; child **11.0%**; single-adult w/ children **44.7%**).
-5. **Government:** National/prefectural budgets, GPIF/pension/health funds, and debt accounts (IMF gross debt **199.4%** proj. 2026; deficit **-1.0%** 2025 / **-1.8%** proj. 2026).
+4. **Lower-Income Population:** Low-income, elderly single-person, or single-parent households (MHLW relative poverty **15.0%**; child **11.0%–11.5%** across survey citations; single-adult w/ children **44.7%**).
+5. **Government:** National/prefectural budgets, GPIF/pension/health funds, and debt accounts (IMF gross debt **199.4%** proj. 2026; primary balance **-1.17%** GDP; AMRO deficit **-1.1%** FY2025 to **-1.9%** FY2026).
 6. **Businesses & Institutions:** *Keiretsu* exporters, SMEs, banks, insurers, and unions.
 
 ---
@@ -145,18 +142,18 @@ This case study examines the **Japan Economic System** inside the **Structural I
 
 ### Fruit (Observed Cycle Results)
 
-* **Wealth Concentration:** Top 10% net wealth **59.12%** (2024); top 1% **~20%–23%**; homeownership **60.9%**.
-* **Income Distribution:** World Bank Gini **32.3** (32.34); MHLW redistributed Gini **~0.38** (vs. **~0.56–0.57** market); S80/S20 **~5.2–5.4**.
-* **Purchasing Power:** FIES 2025 2+ person spend **¥314,001/mo** (Food **30.22%**, Housing/En. **13.77%**, Health OOP **5.05%**, Transport/comms **14.56%**, Other **36.40%**).
+* **Wealth Concentration:** Top 10% net wealth **59.12%** (2024); top 0.1% **10.20%** vs. bottom 80% **25.04%**; top 1% **~20%–23%** (entry **¥290.3M** / **$1.84M**); UBS 2026 mean **$211,846** / median **$135,745** (**1.56x**); homeownership **60.9%**.
+* **Income Distribution:** World Bank Gini **32.3** (2020, down from **33.0** in 2019); MHLW redistributed Gini **~0.38** (vs. **~0.56–0.57** market); S80/S20 **~5.2–5.4**.
+* **Purchasing Power:** FIES 2025 2+ person spend **¥314,001/mo** (Food **28.58%** / **28.6%** Engel in reconciled overview vs. **30.22%** prior paste, Housing/En. **13.76%**, Health OOP **5.03%**, Transport/comms **14.51%**, Other **34.93%**).
 * **Living Standards:** Universal *Kaihoken* (**100%** statutory coverage); total health spend **10.6%–10.74%** of GDP (~85% public).
-* **Government Stability:** Gross debt **197.4%** OECD / **199.4%** IMF proj. (2026); OECD SOCX **24.9%** of GDP gross.
+* **Government Stability:** Gross debt **197.4%** OECD / **199.4%** IMF proj. (2026); primary balance **-1.17%** GDP; IPSS FY2023 social security **22.76%** GDP ILO (**¥135.49T**: pensions **¥56.39T** / **~9.47%**, health **¥45.58T** / **~7.66%**, welfare/LTC/family **¥33.52T** / **~5.63%**) or **23.50%** OECD net (**24.9%** OECD SOCX gross).
 * **Economic Productivity & Endurance:** Nominal GDP **USD 4.44T** (2025) / **USD 4.34T** proj. (2026); **USD 35,951.05/cap** (2025) / **USD 35,400** proj. (2026); PPP **55,421.9** (2025) / **59,680** proj. (2026).
 
 ### Seeds (Continuation & Transition Inputs)
 
 * **Institutional & Asset Seeds:** Industrial/engineering depth, GPIF/household savings pools, social order, and *Kaihoken*/*Kaigo Hoken*.
-* **Demographic, Debt, Wage & Structural Seeds:** **3.2%** (2025) and **2.5%–2.9%** (late 2026) inflation, four years of negative real wage/income trends through 2025, and **1.50%** BoJ policy rate (Dec 2026).
-* **Reform & Transition Seeds:** Fiscal consolidation, *Shuntō* wage pass-through, SME productivity/reskilling, and GX/AI/semiconductor investment.
+* **Demographic, Debt, Wage & Structural Seeds:** **2022–2026** cost-of-living and yen-depreciation wave (CPI peak **4.3%** Jan 2023, **4.0%** Jan 2025, core **1.9%** proj. 2026), **Shuntō** wage hikes (>5% in 2024–2026; real wages **+1.6%** y/y by May 2026), BoJ exit from negative rates (**1.25%** in late-2026 update vs. **1.50%** in prior Dec 2026 draft), and **August 2026** FX intervention.
+* **Reform & Transition Seeds:** Fiscal consolidation, utility/food tax-relief legislation, SME productivity/reskilling, and GX/AI/semiconductor investment.
 
 ---
 
@@ -169,9 +166,9 @@ This case study examines the **Japan Economic System** inside the **Structural I
 ### Four Universal Diagnostic Questions
 
 1. **Who gained?** Exporters, Nikkei equity/asset holders, and households benefiting from higher deposit/bond yields and nominal *Shuntō* gains.
-2. **Who lost?** Lower-income (Q1 food share **33.10%**), single-mother (**44.7%** poverty, **82.1%** reporting "difficult" conditions), and variable-mortgage households squeezed by inflation and **1.50%** BoJ rates.
-3. **Who controlled the resources?** Private corporations/SMEs, banks/GPIF, BoJ, and national/prefectural ministries.
-4. **Did the system become more stable or less stable?** High institutional and social stability persisted, while prolonged real-wage erosion, demographic shrinkage, and ~200% debt/GDP remain core long-term stability tests.
+2. **Who lost?** Lower-income (Q1 food share **33.10%**), single-mother (**44.7%** poverty, **82.1%** reporting "difficult" conditions), and variable-mortgage households squeezed by inflation and BoJ rate hikes (**1.25%**–**1.50%** across cutoff notes).
+3. **Who controlled the resources?** Private corporations/SMEs, banks/GPIF, BoJ, MOF (including August 2026 FX intervention), and national/prefectural ministries.
+4. **Did the system become more stable or less stable?** High institutional and social stability persisted, while prolonged real-wage erosion, demographic shrinkage, primary balance (**-1.17%** GDP), AMRO deficit shift (**-1.1%** to **-1.9%**), and ~199%–200% debt/GDP remain core long-term stability tests.
 
 ---
 
@@ -210,6 +207,7 @@ This case study examines the **Japan Economic System** inside the **Structural I
        [ RECURSIVE LOOP: Economic Conditions → System → Policies/Institutions →
           Production → Wealth Distribution → Social & Economic Outcomes → New Conditions → Economic Conditions ]
 
+
 ```
 
 ### Documentary Visual Prompt (16:9 — Bing Image Creator / Video Slide)
@@ -222,22 +220,22 @@ This case study examines the **Japan Economic System** inside the **Structural I
 
 | Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) |
 | --- | --- | --- | --- | --- |
-| **Upper Class** | Top wealth share & equity/rate yields | Separate wealth/assets from income and pension/corporate assets. | **Gain / Hold** | WID top 10% wealth **59.12%** (2024); top 1% entry **¥290.1–¥290.3M**; Nikkei & yield tailwinds. |
-| **Middle Class** | Median income vs. mortgage/CPI shift | Separate class counts from all-resident averages; adjust for inflation. | **Hold / Strain** | MHLW 2025 median **¥4.51M/yr**; workers' HH real income **-0.9%** (2025); BoJ rate **1.50%**. |
-| **Working Class** | Consumption mix & real-wage squeeze | Keep regular vs. non-regular and regional subgroups non-additive. | **Strain / Hold** | FIES 2025 2+ HH spend **¥314,001/mo**; Food **30.22%**; **55.4%** of HHs report "difficult" status. |
+| **Upper Class** | Top wealth share & equity/rate yields | Separate wealth/assets from income and pension/corporate assets; do not double-count. | **Gain / Hold** | WID top 10% **59.12%** (2024), top 0.1% **10.20%** vs. bottom 80% **25.04%**; top 1% entry **¥290.3M**; UBS mean **$211,846** / median **$135,745**. |
+| **Middle Class** | Median income vs. mortgage/CPI shift | Separate class counts from all-resident averages; adjust for inflation. | **Hold / Strain** | MHLW 2025 median **¥4.51M/yr**; workers' HH real income **-0.9%** (2025); *Shuntō* >5% & real wages **+1.6%** May 2026. |
+| **Working Class** | Consumption mix & real-wage squeeze | Keep regular vs. non-regular and regional subgroups non-additive. | **Strain / Hold** | FIES 2025 2+ HH spend **¥314,001/mo**; Food **28.58%** (28.6% Engel; prior paste **30.22%**); **55.4%** of HHs report "difficult" status. |
 | **Lower-Income Population** | Relative poverty & food-share burden | Keep distinct poverty/support definitions separate; note cutoff dates. | **Strain / Loss** | MHLW relative poverty **15.0%**; single-adult w/ children **44.7%**; Q1 food share **33.10%**. |
-| **Government** | Debt/GDP, deficit & SOCX overlap rule | Separate budgets, GPIF/social funds, and debt (no double-counting). | **Strain / Hold** | IMF gross debt **199.4%** proj. (2026); balance **-1.0%** (2025) / **-1.8%** proj. (2026); SOCX **24.9%**. |
-| **Businesses & Institutions** | GDP growth, FX/rate shift & capex | Distinguish firm size/ownership/control from household wealth. | **Hold / Strain** | GDP **USD 4.44T** (**1.2%** 2025) / **USD 4.34T** proj. (**0.7%** 2026); BoJ rate hikes & JGB taper. |
+| **Government** | Debt/GDP, deficit & IPSS/SOCX overlap | Separate budgets, GPIF/social funds, and debt; do not stack pensions/health on totals. | **Strain / Hold** | IMF debt **199.4%** (2026), primary **-1.17%**; AMRO **-1.1%**→**-1.9%**; IPSS FY2023 **22.76%** ILO (**23.50%** OECD; SOCX **24.9%**). |
+| **Businesses & Institutions** | GDP growth, FX/rate shift & capex | Distinguish firm size/ownership/control from household wealth. | **Hold / Strain** | GDP **USD 4.44T** (**1.2%** 2025) / **USD 4.34T** proj. (**0.7%** 2026); BoJ exit (**1.25%**–**1.50%** across notes) & Aug 2026 FX action. |
 
 ---
 
 ## 10. Country Economic Questionnaire Summary & Sources
 
 * **1–2. System & Macro:** Mixed capitalist (coordinated market); 2025 GDP **USD 4.44T** (**1.2%** growth), **USD 35,951.05/cap**, **55,421.9** PPP; 2026 proj. **USD 4.34T** (**0.7%**), **59,680** PPP.
-* **3–10. Income & Consumption:** MHLW 2025 median income **¥4.51M/yr**; FIES 2025 2+ person spend **¥314,001/mo** (Food **30.22%**, Housing/En. **13.77%**, Health OOP **5.05%**, Transport/comms **14.56%**, Other **36.40%**; Q1/Q3/Q5 non-food sub-categories unsplit).
-* **11–14. Poverty, Health, Inequality & Wealth:** Relative poverty **15.0%**; **100%** statutory *Kaihoken*; Gini **32.3** (WB) / **~0.38** redistributed; Top 10% wealth **59.12%**; homeownership **60.9%**.
-* **15–17. Fiscal, Programs & Shocks:** Debt **197.4%** OECD / **199.4%** IMF proj. (2026); balance **-1.0%** (2025) / **-1.8%** proj. (2026); pensions (9.2%) and health/LTC (~11.1%) embedded inside **24.9%** OECD SOCX; 2022–2026 inflation/rate transition.
-* **Primary Sources:** Statistics Bureau of Japan (MIC FIES 2025), MHLW 2025 CSLC, World Bank Open Data & PIP, IMF DataMapper/WEO, OECD Economic Surveys: Japan 2026 & SOCX, WID.
+* **3–10. Income & Consumption:** MHLW 2025 median income **¥4.51M/yr**; FIES 2025 2+ person spend **¥314,001/mo** (Food **28.58%** / **28.6%** Engel vs. prior paste **30.22%**, Housing/En. **13.76%**, Health OOP **5.03%**, Transport/comms **14.51%**, Other **34.93%**; Q1/Q3/Q5 non-food sub-categories unsplit).
+* **11–14. Poverty, Health, Inequality & Wealth:** Relative poverty **15.0%**; **100%** statutory *Kaihoken*; Gini **32.3** (2020 WB) / **~0.38** redistributed; Top 10% wealth **59.12%**, Top 0.1% **10.20%**; homeownership **60.9%**.
+* **15–18. Fiscal, Programs & Shocks:** Debt **197.4%** OECD / **199.4%** IMF proj. (2026), primary **-1.17%**, AMRO **-1.1%**→**-1.9%**; IPSS FY2023 **22.76%** ILO (**¥56.39T** pensions, **¥45.58T** health, **¥33.52T** welfare/LTC/family) / **23.50%** OECD (**24.9%** SOCX gross); 2022–2026 cost-of-living & yen wave, BoJ policy rate (**1.25%** late-2026 note vs. **1.50%** prior draft), Aug 2026 FX intervention.
+* **Primary Sources:** Statistics Bureau of Japan (MIC FIES 2025), MHLW 2025 CSLC, IPSS FY2023, World Bank Open Data & PIP, IMF WEO/DataMapper & Article IV, AMRO (Dec 2026), OECD SOCX, WID, UBS Global Wealth Report 2026.
 
 ### Divisions & Reference Links
 
@@ -258,4 +256,4 @@ This case study examines the **Japan Economic System** inside the **Structural I
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
 
-*Audit caveat:* Quintile charts (Q1/Q3/Q5) bundle unsplit non-food sub-categories into `Other Expenses [PROXY: All Non-Food]`, and Chart 4's `35.00%` savings ratio reflects the workers'-household surplus rather than a total-population net savings rate.
+*Audit caveat:* Quintile charts (Q1/Q3/Q5) bundle unsplit non-food sub-categories into `Other Expenses [PROXY: All Non-Food]`, Chart 4's `35.00%` savings ratio reflects the workers'-household surplus rather than a total-population net savings rate, and cutoff differences are explicitly noted between the **1.25%** vs. **1.50%** BoJ rate and **28.58%** vs. **30.22%** FIES food-share notes.
