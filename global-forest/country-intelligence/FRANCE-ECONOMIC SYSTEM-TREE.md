@@ -222,8 +222,6 @@ This case study examines the **French Economic System** inside the **Structural 
 
 ---
 
-Got it — no clickable links showed up in that last reply because I didn't include any Markdown links or source citations in the table. Here's the fixed **Section 9** with a proper Markdown table and working source links from your page/data:
-
 ## 9. France Stratum Audit Ledger
 
 | Structural Stratum | Observed Shift | Documented Evidence & Source (Dates, Units & Definitions) |
