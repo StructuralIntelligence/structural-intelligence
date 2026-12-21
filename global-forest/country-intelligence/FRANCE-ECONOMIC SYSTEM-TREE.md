@@ -75,7 +75,7 @@ France's quintile spending-share observations come from INSEE's periodic *Enquê
 
 ### 3. How much money is left?
 
-The four charts below preserve the four-chart structure without forcing incompatible 2024 incomes and 2017 spending shares into hypothetical euro savings. **Measurement scale:** **0%–100% = 30 blocks** (~3.33% per block, rounded to the nearest integer block). Quintile charts plot **2017 INSEE *Budget de Famille* budget-share percentages** (maximum scale 100% / 30 blocks; unitemized shares labeled explicitly); the National Reference chart plots **Eurostat / INSEE COICOP consumption shares** (midpoint **26.5%** for the 26.0%–27.0% housing range; **4.0%** healthcare OOP; **13.6%** transportation; **13.3%** food; **43.0%** remaining/unreconciled share).
+The four charts below preserve the four-chart structure without forcing incompatible 2024 incomes and 2017 spending shares into hypothetical euro savings. **Measurement scale:** **0%–100% = 30 blocks** (~3.33% per block, rounded to the nearest integer block). Quintile charts plot **2017 INSEE *Budget de Famille* budget-share percentages** (including verified 2017 healthcare shares; maximum scale 100% / 30 blocks; unitemized shares labeled explicitly); the National Reference chart plots **Eurostat / INSEE COICOP consumption shares** (midpoint **26.5%** for the 26.0%–27.0% housing range; **4.0%** healthcare OOP; **13.6%** transportation; **13.3%** food; **42.6%** remaining/unallocated share).
 
 ```text
 CHART 1 — LOWER-INCOME HOUSEHOLDS (Q1 Lowest 20%: INSEE 2017 Budget-Share Scale, 0–100% = 30 blocks; 2024 ERFS Q1 mean = €12,925/yr, not subtracted)
