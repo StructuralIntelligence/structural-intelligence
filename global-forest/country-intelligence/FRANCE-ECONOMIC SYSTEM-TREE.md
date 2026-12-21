@@ -30,7 +30,7 @@
   - [7. The Bottom Line](#7-the-bottom-line)
 - [1. Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
 - [2. Roots: Historical Origins, Constitutional & Market Foundations & Variants](#2-roots-historical-origins-constitutional--market-foundations--variants)
-- [3. Trunk: Federal, Market & Institutional Mechanics](#3-trunk-federal-market--institutional-mechanics)
+- [3. Trunk: National, Market & Institutional Mechanics](#3-trunk-national-market--institutional-mechanics)
 - [4. Branches: Six-Stratum Audit Across the French Economy (With Overlap Safeguard)](#4-branches-six-stratum-audit-across-the-french-economy-with-overlap-safeguard)
 - [5. Core Rings: Historical Evolution Across Six Cycles](#5-core-rings-historical-evolution-across-six-cycles)
 - [6. Fruit & Seeds: Measurable Outcomes & Structural Seeds](#6-fruit--seeds-measurable-outcomes--structural-seeds)
