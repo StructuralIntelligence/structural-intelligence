@@ -2,10 +2,56 @@
 
 # ITALY ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
-**Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)  
-**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with Public-Policy/Social Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)  
-**Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)  
-**Last Updated:** December 17, 2026
+**Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)
+
+**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with Public-Policy/Social Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)
+
+**Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)
+
+**Reference Year:** 2025–2026 (2025 World Bank/ISTAT actuals; ISTAT HCE 2025 [Oct 8, 2026] & Poverty 2025 [Dec 18, 2026]; IMF / EC Nov 2026 forecasts)
+
+**Currency / Unit Basis:** Euro (EUR / €), U.S. Dollars (USD), and Current International Dollars (PPP)
+
+**Last Updated:** December 21, 2026
+
+---
+
+> **Audit Scope Note:** ISTAT's annual press summary does not publish cross-tabulated quintile × COICOP category breakdowns or audited quintile-level net savings. Charts 1–3 map regional/national proxies (`[PROXY: South 2025]`, `[PROXY: National 2025]`, `[PROXY: North-East 2025]`) with unsplit rows flagged as `[Unavailable]`, while Chart 4 uses ISTAT 2025 national shares (`0–100% = 30 blocks`) and keeps the `8.20%` gross saving rate (ISTAT 2025; `6.70%` in Q2 2026) separate from the spending stack.
+
+```text
+CHART 1 — LOWER-INCOME QUINTILE (Q1; ISTAT 2025 Implied Spend ~€1,141/mo — [PROXY: Southern Italy / Eurostat HBS 2020])
+Food & Bev.    |████████░░░░░░░░░░░░░░░░░░░░░░|  25.45% [PROXY: South 2025] (Historical 2020 EU HBS Q1: 38.65%)
+Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable in 2025 summary — Historical 2020 EU HBS Q1: 32.96%]
+Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable by quintile in 2025 summary]
+Transportation |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable by quintile in 2025 summary]
+Other Expenses |██████████████████████░░░░░░░░|  74.55% [PROXY: All South Non-Food 2025]
+Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable by quintile]
+
+CHART 2 — MIDDLE-INCOME QUINTILE (Q3; ISTAT 2025 Implied Spend ~€2,365/mo — [PROXY: National Reference Avg])
+Food & Bev.    |██████░░░░░░░░░░░░░░░░░░░░░░░░|  19.84% [PROXY: National 2025]
+Housing & En.  |███████████░░░░░░░░░░░░░░░░░░░|  36.00% [PROXY: National 2025 — incl. imputed rent]
+Healthcare OOP |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   4.06% [PROXY: National 2025 — €113/mo]
+Transportation |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  10.60% [PROXY: National 2025 — €294/mo]
+Other Expenses |█████████░░░░░░░░░░░░░░░░░░░░░|  29.50% [PROXY: National 2025 — Restaurants 5.9%, Personal/Social 4.7%, Recreation 3.8%, etc.]
+Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable by quintile]
+
+CHART 3 — UPPER-INCOME QUINTILE (Q5; ISTAT 2025 Implied Spend ~€5,453/mo — [PROXY: North-East Italy 2025])
+Food & Bev.    |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  17.95% [PROXY: North-East 2025]
+Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable by quintile in 2025 summary]
+Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable by quintile in 2025 summary]
+Transportation |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  11.50% [HISTORICAL PROXY: North-East 2024]
+Other Expenses |█████████████████████░░░░░░░░░|  70.55% [PROXY: Remaining North-East Non-Food]
+Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable by quintile]
+
+CHART 4 — NATIONAL REFERENCE (ISTAT Household Consumption 2025; Avg €2,782.36/mo; 0–100% = 30 blocks; savings separate)
+Food & Bev.    |██████░░░░░░░░░░░░░░░░░░░░░░░░|  19.84% (€552.06/mo)
+Housing & En.  |███████████░░░░░░░░░░░░░░░░░░░|  36.00% (€1,001/mo — Housing, water, electricity, gas & imputed rent)
+Healthcare OOP |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   4.06% (€113/mo)
+Transportation |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  10.60% (€294/mo)
+Other Expenses |█████████░░░░░░░░░░░░░░░░░░░░░|  29.50% (Restaurants/hotels 5.90%, Personal/social 4.70%, Recreation 3.80%, Clothing, Furnishings, Comms, Edu)
+Savings        |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   8.20% [Separate macro note: ISTAT Gross Household Saving Rate 2025; 6.70% in Q2 2026]
+
+```
 
 ---
 
@@ -20,6 +66,7 @@
 7. [The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
 8. [Visual Diagram Map & Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
 9. [Italy Stratum Audit Ledger](#9-italy-stratum-audit-ledger)
+10. [Country Economic Questionnaire Summary & Sources](#10-country-economic-questionnaire-summary--sources)
 
 ---
 
@@ -28,10 +75,11 @@
 This case study examines the **Italy Economic System** inside the **Structural Intelligence Forest** and **Structural Evolution Grove**. Rather than treating Italy as a static label or a single unchanging formula, this study maps how **Mixed Economic Systems** (national and regional/municipal governance, public pension/healthcare/social-protection programs, European Union single-market and euro-area monetary integration, and historical/strategic state-enterprise and public-bank roles) interact with **The Tree of Capitalism** (private property, family-owned and industrial/export enterprises, specialized manufacturing districts, financial/property markets, and market pricing) alongside structured elements intersecting **The Tree of Socialism** (extensive social/pension/healthcare provisions and labor/bargaining frameworks).
 
 ### Governing Rules for This Case Study
+
 * **Observable Outcomes Over Ideological Labels:** Evaluate performance across real output and productivity, real wages and purchasing power, North-South and household wealth/income dispersion, public debt/fiscal sustainability, and institutional/social stability rather than political slogans alone.
 * **Separation of Growth, Distribution & Endurance:** Export/manufacturing niches, high household savings/property wealth in specific cohorts, or periodic macro recoveries can coincide with sluggish productivity growth, elevated public debt, demographic aging/shrinking labor supply, or persistent North-South regional gaps—each dimension is tracked separately.
 * **Separation of Income & Accumulated Wealth:** Distinguish ongoing labor wages, salaries, self-employment/micro-enterprise earnings, and pensions/transfers from accumulated net wealth, residential/commercial property, financial/savings/bond holdings, and public/state balance sheets.
-* **Anti-Double-Counting & Overlapping-Strata Safeguard:** Because households, workers, business owners, retirees, and public entities frequently span multiple positions (such as households combining labor or pension income with homeownership/savings, or workers/firms across northern/central industrial districts vs. southern regions), **population headcount/share**, **income/consumption**, and **wealth/assets** are recorded on separate ledgers. Each unit is assigned a **primary ledger tag** for additive totals while overlaps are documented explicitly without double-counting population, subgroups, non-equivalent series, or public/corporate vs. household balance sheets.
+* **Anti-Double-Counting & Overlapping-Strata Safeguard:** **Population headcount/share**, **income/consumption**, and **wealth/assets** are recorded on separate ledgers. Each unit is assigned a **primary ledger tag** for additive totals while overlaps are documented explicitly without double-counting population, subgroups, non-equivalent series, or public/corporate vs. household balance sheets.
 * **Permanent Tree Numbers Unassigned:** Preserves the established core doctrine sequence while subtrees and applied case studies are developed.
 
 ---
@@ -39,13 +87,15 @@ This case study examines the **Italy Economic System** inside the **Structural I
 ## 2. Roots: Historical Origins, Institutional/Regional Foundations & Variants
 
 ### Core Root Dimensions
+
 * **Preceding Economic Conditions:** City-state, maritime, and regional commercial legacies, late-nineteenth-century unification and industrial development, deep North-South structural and economic divides, post-war reconstruction, and European integration shaping institutional structures.
 * **Adoption Pressures:** Demands for post-war economic reconstruction and living-standard expansion, industrial/export modernization, European single-market and euro-area integration, inflation/fiscal stabilization, and managing demographic aging and public debt.
 * **Foundational Principles:** A constitutional democratic/republican framework combining private enterprise, family/industrial districts, and property with public/social programs, regional/national governance, and European monetary/market rules.
 * **Original Objectives:** Build broad prosperity and industrial/export competitiveness, sustain public healthcare, pension, and social protections, integrate into European/global trade, and maintain institutional and social stability.
 
 ### Structural Variants & Policy Shifts Mapped on This Case Study
-1. **Post-War Reconstruction, State-Enterprise & Industrial-District Era:** Combined export/manufacturing expansion and specialized regional industrial clusters with substantial state/public-enterprise roles (such as industrial, energy, banking, and infrastructure participation) and expanding social protections.
+
+1. **Post-War Reconstruction, State-Enterprise & Industrial-District Era:** Combined export/manufacturing expansion and specialized regional industrial clusters with substantial state/public-enterprise roles and expanding social protections.
 2. **EU / Euro-Area Integration & Fiscal-Discipline Era:** Anchored trade, competition, and monetary stability within European Union and euro-area frameworks while navigating high public debt, budget/EU fiscal rules, and structural reform debates.
 3. **Demographic-Aging, Productivity & Regional-Balance Tension:** Balances pension/healthcare/social commitments and established household savings/property wealth against demographic contraction, sluggish productivity/wage growth, youth/labor-market strain, and North-South disparities.
 
@@ -53,79 +103,82 @@ This case study examines the **Italy Economic System** inside the **Structural I
 
 ## 3. Trunk: National/EU, Social-Market, Industrial & Institutional Mechanics
 
-* **Ownership of Productive Resources:** Predominantly private and family/corporate ownership across manufacturing, specialized industrial districts, luxury/design/machinery/food sectors, services, real estate, and finance, alongside state/public ownership or stakes in strategic energy/infrastructure/utility or public entities and public infrastructure.
-* **Government Authority:** Parliamentary republic with national, regional, and municipal institutions operating within European Union frameworks—exercising national tax and high social/pension/public-service spending authority, labor/regulatory/industrial rules, regional/local administration, and euro-area monetary policy through the European Central Bank alongside national financial supervision.
-* **Market Mechanisms:** Market-determined prices, wages, and EU/global trade across goods, services, and capital markets, shaped by social contributions/taxes, collective/national labor agreements, EU single-market/monetary rules, and public/regulatory structures.
-* **Production & Distribution:** Driven by industrial/export manufacturing, specialized small-and-medium/family enterprises, domestic services and tourism, and extensive pension/social-transfer/public-service flows, heavily influenced by demographic structure, public-debt/interest dynamics, and regional differences.
-* **Institutional Control:** Distributed across national and regional/local governments, private and family-owned enterprises and corporations, banks and financial institutions, European institutions/central bank, labor unions and business associations, courts, and civic/social institutions.
+* **Ownership of Productive Resources:** Predominantly private and family/corporate ownership (~72% services, ~26% industry/construction value added) alongside MEF strategic stakes in energy, defense, postal, railway, and banking enterprises (e.g., Enel, Eni, Leonardo, Poste Italiane, Ferrovie dello Stato).
+* **Government Authority:** Parliamentary republic with national, regional, and municipal institutions within EU/euro-area frameworks, supported by PNRR/NextGenerationEU investment and Transition 5.0 industrial incentives.
+* **Market Mechanisms:** Market-determined prices, wages, and EU/global trade shaped by social contributions, collective bargaining, EU fiscal rules, and IRPEF/tax-wedge adjustments.
+* **Production & Distribution:** Driven by PMI export manufacturing, industrial districts, services, and INPS/SSN/Assegno Unico/Assegno di Inclusione transfers.
+* **Institutional Control:** Distributed across MEF/ministries, regional/local authorities, private/family firms, banks, ECB/EU institutions, labor unions, and civic bodies.
 
 ---
 
 ## 4. Branches: Six-Stratum Audit Across the Italian Economy (With Overlap Safeguard)
 
 ### Overlap & Accounting Protocol
+
 * **Headcount vs. Income vs. Wealth:** Never combine population shares, wage/pension/income metrics, and net-worth/asset totals into a single blended metric.
-* **Primary vs. Secondary Tags:** Assign each group or household a primary stratum tag for additive totals and note cross-stratum overlaps (such as pensioners holding home equity or savings, or workers/firms across northern/central vs. southern regions and formal/informal roles) explicitly without double-counting.
+* **Primary vs. Secondary Tags:** Assign each group or household a primary stratum tag for additive totals and note cross-stratum overlaps explicitly without double-counting.
 * **Nominal vs. Real:** Flag nominal wages, incomes, pensions, deficits, and debt figures until adjusted for inflation, purchasing power, and explicit definition/benchmark dates.
 
 ### Six Strata Across the Italian Economy
-1. **Upper Class:** Top income earners, major family-enterprise/industrial/luxury/financial owners and executives, significant real-estate/equity/asset holders, and senior institutional/public leaders; track concentrated net worth, business/property/financial holdings, and top income shares separately from broad households.
-2. **Middle Class:** Salaried professionals, managers, civil-service/education/healthcare employees, small/family business owners, artisans/technicians, and asset-building or pension-receiving households (homeowners, savings/bond/pension holders); measure real disposable income, net worth/debt balance, and housing/tax/cost-of-living pressures.
-3. **Working Class:** Wage and hourly workers across manufacturing, industrial districts, construction, logistics/transport, retail, hospitality/tourism, care, and services; track real wages, collective-bargaining/benefit coverage, employment/contract security, and living-cost balance.
-4. **Lower-Income Population:** Low-income, part-time/precarious/seasonal/informal, unemployed, or low-pension/transfer-reliant households; measure poverty/deprivation rates under defined thresholds, pension/transfer adequacy, housing/cost-of-living strain, and mobility barriers.
-5. **Government:** National government, regions/provinces/municipalities, and public pension/social-security funds; track tax and social-contribution revenues, high pension/healthcare/public spending commitments, elevated public debt and deficit/interest trajectories (within EU fiscal frameworks), and public assets without double-counting transfers or overlapping budgets.
-6. **Businesses & Institutions:** Family-owned and small-and-medium enterprises (SMEs), industrial-district firms, large domestic/multinational corporations, banks and financial institutions, labor unions and employer associations, and civic/non-profit bodies; track ownership/control structure, export/output/employment shares, credit/energy/regulatory costs, and institutional influence without double-counting corporate capital as personal household wealth.
+
+1. **Upper Class:** Top earners, industrial/family/financial owners, and asset holders (WID top 1% net wealth **22.0%–24.0%**; Bank of Italy top 10% **60.6%** at end-2025).
+2. **Middle Class:** Salaried professionals, civil servants, SME owners, and homeowner/pension households (EU-SILC median net income **€31,704/yr**; avg. **€39,501/yr**).
+3. **Working Class:** Wage/hourly workers across PMI manufacturing, logistics, retail, and hospitality (Q3 implied spend **~€2,365/mo**).
+4. **Lower-Income Population:** Low-income, large/foreign-only, or Southern households (ISTAT 2025 absolute poverty **8.3%** households / **9.2%** individuals; South/Islands **9.6%** households).
+5. **Government:** National/regional budgets, INPS, SSN, and debt accounts (IMF gross debt **137.9%** proj. 2026; fiscal balance **-3.1%** 2025 / **-2.9%** proj. 2026).
+6. **Businesses & Institutions:** PMI clusters, MEF-linked SOEs, banks, unions, and civic institutions.
 
 ---
 
 ## 5. Core Rings: Historical Evolution Across Six Cycles
 
-1. **Original Economic Structure:** Foundational regional, legal, and industrial structures—from city-state and unification/industrial roots through post-war reconstruction and European integration.
-2. **Economic Expansion:** Multi-year or multi-decade periods of output, industrial/export, employment, or living-standard growth driven by post-war boom and industrial specialization, EU/trade integration, or cyclical rebounds.
-3. **Wealth Distribution:** Shifts in market and post-tax/transfer income dispersion, intergenerational/cohort differences in housing and savings wealth, and North-South disparities across the six strata.
-4. **Structural Drift:** Persistent imbalances—such as high public debt ratios, demographic aging and shrinking working-age cohorts, sluggish productivity and real-wage stagnation over extended periods, labor-market segmentation, and North-South economic gaps.
-5. **Economic Crisis or Adaptation:** Navigation of inflation/currency episodes, sovereign/euro-area debt pressures, recessions, pandemic/energy shocks, and EU fiscal/recovery programs through fiscal/pension/labor adjustments, industrial/export adaptation, and European policy coordination.
-6. **Stabilization, Transformation, or Collapse:** Consolidation into institutional and euro-area/market stability—avoiding systemic breakdown while confronting long-term debt, demographic, productivity, and regional-convergence challenges entering the next cycle.
+1. **Original Economic Structure:** City-state/maritime roots, unification, and post-war reconstruction.
+2. **Economic Expansion:** Industrial-district scaling, EU integration, and post-pandemic rebounds.
+3. **Wealth Distribution:** Dispersion across cohorts and regions (homeownership **77.10%** in 2025; net wealth Gini **72.2**).
+4. **Structural Drift:** High public debt, aging (**24.1%** over-65 share), sluggish productivity, and North-South gaps.
+5. **Economic Crisis or Adaptation:** Sovereign debt crisis, pandemic/Superbonus fiscal swing, and 2022–2023 + 2026 energy-inflation shocks.
+6. **Stabilization, Transformation, or Collapse:** Euro-area/fiscal consolidation toward **-2.9%** deficit in 2026 alongside **0.5%** (2025) and **0.8%–1.0%** (2026) real GDP growth.
 
 ---
 
 ## 6. Fruit & Seeds: Measurable Outcomes & Structural Seeds
 
 ### Fruit (Observed Cycle Results)
-* **Wealth Concentration:** High aggregate household savings and homeownership traditions alongside notable concentration of net wealth, real estate, and financial/business assets across upper tiers and older/established cohorts relative to younger or asset-poor households (tracked separately from income).
-* **Income Distribution:** Moderate post-tax/transfer income inequality relative to wider market inequality, shaped by social transfers/pensions alongside regional (North-South), age/cohort, and contract/wage differences, with explicit definitions noted.
-* **Purchasing Power:** Inflation-adjusted real wages and household incomes facing extended periods of slow real-wage growth alongside housing/utility/food and everyday cost-of-living pressures.
-* **Living Standards:** Strong public healthcare, social/pension protections, cultural/infrastructure assets, and high baseline living standards alongside regional disparities, youth/employment friction, and cost/affordability strain.
-* **Social Mobility:** Educational and family/social buffers alongside structural limits tied to sluggish growth, labor-market duality, regional gaps, and cohort wealth differences.
-* **Government Stability:** Institutional durability and euro-area/market continuity balanced against high public debt/interest burdens, pension/fiscal trade-offs, EU fiscal oversight, and political/coalition turnover.
-* **Economic Productivity & Endurance:** Strong industrial specialization, export niches, and household/institutional resilience alongside persistent challenges in aggregate labor/total-factor productivity growth and long-term growth dynamism.
+
+* **Wealth Concentration:** Top 10% net wealth **60.6%** (bottom 50% **7.2%**); avg. net wealth **€453,000/household** (end-2025); homeownership **77.10%**.
+* **Income Distribution:** World Bank Gini **34.3**; EU-SILC disposable Gini **~0.324–0.327**; S80/S20 **5.1** (5.13).
+* **Purchasing Power:** Median net household income **€31,704/yr**; avg. consumption **€2,782.36/mo** (Food **19.84%**, Housing **36.00%**, Health OOP **4.06%**, Transport **10.60%**, Other **29.50%**).
+* **Living Standards:** Universal **SSN** coverage (**100%** legal residents); total health spend **8.4% of GDP** (73% public).
+* **Government Stability:** Gross debt **136.9%** (2025) / **137.9%** proj. (2026); OECD SOCX **30.1% of GDP** gross.
+* **Economic Productivity & Endurance:** Nominal GDP **USD 2.55T** (2025) / **USD 2.70T** proj. (2026); **USD 43,421.75/cap** (2025) / **USD 45,890** proj. (2026); PPP **62,803–62,966.5** (2025) / **66,220** proj. (2026).
 
 ### Seeds (Continuation & Transition Inputs)
-* **Institutional & Industrial Seeds:** Specialized industrial/export manufacturing capabilities, public healthcare and pension/social institutions, legal/civic continuity, and European single-market/monetary integration carried forward.
-* **Balance-Sheet, Demographic & Regional Seeds:** High public debt and pension/demographic obligations, aging population and labor-supply constraints, sluggish productivity/wage momentum, and North-South disparities inherited by the next cycle.
-* **Reform & Transition Seeds:** Fiscal, debt, pension, labor, energy/EU, investment, and regional policy adjustments shaping whether subsequent cycles lift productivity and fiscal space or prolong structural drift.
+
+* **Institutional & Industrial Seeds:** PMI export clusters, SSN/INPS frameworks, EU/PNRR co-financing, and high household asset buffers.
+* **Balance-Sheet, Demographic & Regional Seeds:** **137.9%** debt/GDP, **~16.0%** public pension load, 2026 energy-price resurgence (+31.9% YoY energy), and Southern poverty gaps.
+* **Reform & Transition Seeds:** Primary-surplus discipline, IRPEF/wedge consolidation, Conto Termico 3.0, and productivity/demographic lifts.
 
 ---
 
 ## 7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
 
 ### The Recursive Economic Cycle Applied to Italy
+
 > `Economic Conditions → Economic System (Social-Market & Industrial/Export Core + National/Regional & EU Institutions) → Policies & Institutions (Fiscal, Pension/Social, Labor, Regulatory & EU/Monetary Rules) → Production (Specialized Industry, Exports, Services, SMEs & Public/Private Activity) → Wealth Distribution (Wages, Pensions/Transfers, Savings & Housing/Asset Holdings) → Social & Economic Outcomes (Purchasing Power, Demographic/Debt Strain, Regional Gaps & Stability) → New Conditions → Economic Conditions`
 
-Each pass around the cycle reshapes real incomes, public debt and pension pressures, regional/cohort balances, and institutional constraints, setting the starting baseline for the next cycle.
-
 ### Four Universal Diagnostic Questions
-Applied at the end of every historical period or policy cycle:
-1. **Who gained?** Export-competitive industrial/district enterprises, households with established housing/savings/pension security during expansion or asset-preservation phases, and workers/households during periods of rising real wages, employment, and recovery saw gains.
-2. **Who lost?** Younger/entry-level workers, precarious/lower-wage or southern households facing slower opportunities or cost-of-living/housing strain; and households/taxpayers bearing long-term debt, demographic, or real-wage stagnation pressures experienced strain or losses.
-3. **Who controlled the resources?** Private family/industrial enterprises, businesses, property/savings holders, and financial institutions controlled major productive, commercial, and household assets within market/legal rules, while national/regional/local governments, public pension/social institutions, and European bodies exercised major authority over taxation, pension/social spending, regulation, public/strategic assets, and monetary policy.
-4. **Did the system become more stable or less stable?** Maintained institutional and social continuity within the European/euro-area framework, while high public debt, demographic aging, sluggish productivity/wage growth, and North-South gaps remain core long-term stability tests.
+
+1. **Who gained?** Asset/financial-wealth holders (+7.4% financial wealth to €6.49T in 2025), earlier Superbonus beneficiaries, and workers aided by IRPEF/wedge cuts.
+2. **Who lost?** Lower-income households (nearly 30% cutting food quantities/quality in 2025; saving rate down to **6.7%** in Q2 2026) and future taxpayers carrying **137.9%** debt/GDP.
+3. **Who controlled the resources?** Private PMI/family firms, MEF-linked SOEs, banks, INPS/SSN, and EU/ECB institutional frameworks.
+4. **Did the system become more stable or less stable?** Fiscal trajectory improved (**-7.2%** in 2023 to **-2.9%** proj. in 2026), yet low growth, aging, energy spikes, and high debt keep long-term stability tightly constrained.
 
 ---
 
 ## 8. Visual Diagram Map & Documentary Prompt
 
 ### ASCII Subtree Map: Italy Economic System
+
 ```text
            [ CANOPY: INDUSTRIAL/EXPORT BASE, SOCIAL-MARKET MIX & DEBT/DEMOGRAPHIC DRIFT ]
     Industrial/Export & Buffers  |  Debt, Aging, Wage & North-South Drift  |  EU & Policy Pivots
@@ -156,9 +209,11 @@ Applied at the end of every historical period or policy cycle:
                                                │
        [ RECURSIVE LOOP: Economic Conditions → System → Policies/Institutions →
           Production → Wealth Distribution → Social & Economic Outcomes → New Conditions → Economic Conditions ]
+
 ```
 
 ### Documentary Visual Prompt (16:9 — Bing Image Creator / Video Slide)
+
 > 16:9 cinematic documentary illustration in the style of a Structural Intelligence Forest poster, showing "ITALY ECONOMIC SYSTEM" rising from rich dark soil in a wide mountain valley at dawn. Glowing roots form a circular "RECURSIVE ECONOMIC CYCLE" feeding up into a sturdy trunk labeled "ECONOMIC ARCHITECTURE" with core rings along the trunk. Six branches spread out labeled "UPPER CLASS", "MIDDLE CLASS", "WORKING CLASS", "LOWER-INCOME", "GOVERNMENT", and "BUSINESSES & INSTITUTIONS". The upper canopy branches into three distinct boughs labeled "INDUSTRIAL & EXPORT", "SOCIAL & EU", and "GROWTH VS DRIFT", with returning arrows showing "NEW CONDITIONS" feeding back into "ECONOMIC CONDITIONS". Crisp, bold, legible typography, rich natural lighting, high-detail editorial poster art, no watermarks.
 
 ---
@@ -166,15 +221,26 @@ Applied at the end of every historical period or policy cycle:
 ## 9. Italy Stratum Audit Ledger
 
 | Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Upper Class** | How do top incomes, family-enterprise/property/financial wealth, and capital returns evolve? | Separate wealth/assets from income; avoid double-counting corporate/asset holdings and overlapping roles. | | |
-| **Middle Class** | How do real disposable income, savings/housing/pension net worth, and tax/living-cost pressures shift? | Separate class counts from all-resident averages; adjust nominal series for inflation/taxes/transfers and cutoff dates. | | |
-| **Working Class** | How do real wages, collective-bargaining/benefit/contract protections, and living costs compare across cycles? | Keep regional, sectoral, and contract subgroups non-additive to parent totals; do not sum distinct wage series. | | |
-| **Lower-Income Population** | How do poverty/deprivation rates and real pension/transfer/wage floor adequacy change under defined thresholds? | Keep distinct poverty/transfer definitions separate; note provisional status, survey/tax basis, and cutoff dates. | | |
-| **Government** | How do national/regional/social-fund revenues, pension/healthcare/public spending, public debt/deficits, and public assets evolve? | Separate budgets, social/pension funds, transfers, and debt/liabilities so totals are not inflated. | | |
-| **Businesses & Institutions** | How do family/SME firms, industrial districts, large corporations, banks, and labor/civic bodies share output, jobs, and credit? | Distinguish ownership/legal/institutional form from control; keep distinct series separate. | | |
+| --- | --- | --- | --- | --- |
+| **Upper Class** | Top wealth/equity gains & concentration | Separate wealth/assets from income; avoid double-counting corporate/asset holdings. | **Gain / Hold** | Bank of Italy top 10% wealth **60.6%** (end-2025); WID top 1% **22–24%**; financial wealth **€6.49T**. |
+| **Middle Class** | Median/avg. income vs. living costs | Separate class counts from all-resident averages; adjust nominal series for inflation/taxes. | **Hold / Strain** | EU-SILC median **€31,704/yr** (avg. **€39,501/yr**); IRPEF/wedge relief vs. rates & co-pays. |
+| **Working Class** | Consumption basket & energy/food pressure | Keep regional, sectoral, and contract subgroups non-additive to parent totals. | **Strain / Hold** | ISTAT HCE 2025 avg. **€2,782.36/mo**; Food **19.84%**, Housing **36.00%**, Transport **10.60%**. |
+| **Lower-Income Population** | Absolute poverty & regional gap | Keep distinct poverty/transfer definitions separate; note provisional status and cutoff dates. | **Strain / Hold** | ISTAT 2025 poverty **8.3%** households (**9.2%** individuals); South/Islands **9.6%**; child **12.5%**. |
+| **Government** | Debt/GDP, deficit glidepath & SOCX load | Separate budgets, INPS/SSN funds, transfers, and debt liabilities (no double-counting). | **Strain / Hold** | IMF debt **137.9%** proj. (2026); deficit **-3.1%** (2025) / **-2.9%** proj. (2026); SOCX **30.1%** GDP. |
+| **Businesses & Institutions** | GDP growth, PMI exports & shock resilience | Distinguish ownership/legal form from control; keep distinct series separate. | **Hold / Strain** | GDP **USD 2.55T** (**0.5%** 2025); **0.8%–1.0%** proj. (2026); 2026 energy resurgence (+31.9% YoY). |
 
-Divisions
+---
+
+## 10. Country Economic Questionnaire Summary & Sources
+
+* **1–2. System & Macro:** Mixed capitalist (EU social market); 2025 GDP **USD 2.55T** (**0.5%** growth), **USD 43,421.75/cap**, **62,803–62,966.5** PPP; 2026 proj. **USD 2.70T** (**0.8%–1.0%**), **66,220** PPP.
+* **3–10. Income & Consumption:** EU-SILC median net income **€31,704/yr**; HCE 2025 avg. spend **€2,782.36/mo** (Food **19.84%**, Housing **36.00%**, Health OOP **4.06%**, Transport **10.60%**, Other **29.50%**; Q1/Q3/Q5 use regional/national proxies).
+* **11–14. Poverty, Health, Inequality & Wealth:** Absolute poverty **8.3%** households / **9.2%** individuals (2025); **100%** SSN coverage; Gini **34.3** (WB) / **~0.324–0.327** (EU-SILC); S80/S20 **5.1**; Top 10% wealth **60.6%**; homeownership **77.10%**.
+* **15–17. Fiscal, Programs & Shocks:** Debt **136.9%** (2025) / **137.9%** proj. (2026); balance **-3.1%** (2025) / **-2.9%** proj. (2026); pensions (~16.0%) and health (~6.1%) embedded inside **30.1%** OECD SOCX; 2022–2023 + 2026 energy shocks.
+* **Primary Sources:** World Bank Open Data, IMF DataMapper, European Commission (Nov 2026), ISTAT (HCE 2025, EU-SILC 2026, Poverty 2025), Bank of Italy (June 2026), OECD Health at a Glance 2025 & SOCX, WID, Eurostat.
+
+### Divisions & Reference Links
+
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
 * 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
@@ -191,4 +257,5 @@ Divisions
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
-* 
+
+*Audit caveat:* Charts 1–3 map regional/national ISTAT proxies (with `Housing & En.` and `Healthcare OOP` unsplit for Q1/Q5 in the press summary), and Chart 4's `8.20%` savings bar reflects the macro gross saving rate (`6.70%` in Q2 2026) rather than quintile-level net savings.
