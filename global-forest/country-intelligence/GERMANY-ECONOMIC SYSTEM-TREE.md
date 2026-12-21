@@ -80,7 +80,15 @@ Transportation |████░░░░░░░░░░░░░░░░░�
 Food/Bev/Tob   |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.2% (EVS 2023)
 Healthcare OOP |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.7% (EVS 2023)
 Other / Rem.   |███████████░░░░░░░░░░░░░░░░░░░|  35.2% (remaining EVS 2023 lines)
+
+CHART 4 — NATIONAL REFERENCE (Destatis LWR 2025 Share Scale, 0–100% = 30 blocks; €3,318/mo avg. spend; 18.9% savings separate)
+Housing & En.  |███████████░░░░░░░░░░░░░░░░░░░|  36.2% (€1,200/mo, 2025)
+Food/Bev/Tob   |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.1% (€467/mo, 2025)
+Transport      |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.5% (€447/mo, 2025)
+Healthcare OOP |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.4% (€111/mo, 2025)
+Other / Unalloc.|██████████░░░░░░░░░░░░░░░░░░░░|  32.8% (remaining LWR 2025 lines)
 ```
+
 
 ### 4. Who owns the wealth?
 
@@ -167,13 +175,12 @@ Maps the Germany Economic System inside the **Structural Intelligence Forest** a
 
 | Structural Stratum | Observed Shift | Primary Source | Period / Metric | Documented Evidence & Notes |
 | --- | --- | --- | --- | --- |
-| **Upper Class** | **Concentrate** | [Destatis EVS](https://www.destatis.de/EN/Themes/Society-Environment/Income-Consumption-Living-Conditions/Consumption-Expenditure/Tables/private-consumption-d-evs.html), [Deutsche Bundesbank](https://www.bundesbank.de/en/tasks/topics/bundesbank-study-wealth-in-germany-grows-in-nominal-terms-but-declines-in-real-terms-with-no-change-in-inequality-955716) | 2023–2026 | WID top 1% ~27%–28% (unverified series; `/china/` removed); PHF top 5% **38.5%**, top 10% **53.7%**; €5,000+/mo EVS housing **34.2%**, transport **13.7%**, food **13.2%**, health **3.7%**. |
+| **Upper Class** | **Concentrate** | [Destatis EVS](https://www.destatis.de/EN/Themes/Society-Environment/Income-Consumption-Living-Conditions/Consumption-Expenditure/Tables/private-consumption-d-evs.html), [Deutsche Bundesbank](https://www.bundesbank.de/en/tasks/topics/bundesbank-study-wealth-in-germany-grows-in-nominal-terms-but-declines-in-real-terms-with-no-change-in-inequality-955716) | 2023–2026 | WID top 1% ~27%–28% (unverified series); PHF top 5% **38.5%**, top 10% **53.7%**; €5,000+/mo EVS housing **34.2%**, transport **13.7%**, food **13.2%**, health **3.7%**. |
 | **Middle Class** | **Hold / Cushioned** | [Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Latest_developments_in_income_dynamics_and_poverty), [Destatis EVS](https://www.destatis.de/EN/Themes/Society-Environment/Income-Consumption-Living-Conditions/Consumption-Expenditure/Tables/private-consumption-d-evs.html) | 2023–2025 | EU-SILC median **€25,952/yr** (+27.0% EU PPS); 18.9% macro saving rate; €2,600–<€3,600 EVS housing **40.0%**, food **15.1%**, transport **10.6%**, health **2.9%**. |
 | **Working Class** | **Adjusted / Protected** | [Destatis LWR](https://www.destatis.de/EN/Themes/Society-Environment/Income-Consumption-Living-Conditions/Consumption-Expenditure/Tables/liste-germany.html) | 2025 | *Mitbestimmung* & bargaining; LWR 2025 mean **€3,318/mo** (housing **36.2%**, food **14.1%**, transport **13.5%**, health **3.4%**, other **32.8%**). |
 | **Lower-Income Population** | **Strain / Buffered** | [Destatis Microcensus](https://www.destatis.de/EN/Press/2020/09/PE20_365_23.html) | 2025 / Ref | **16.1%** poverty, **21.2%** AROPE (unverified vintage in prompt); less than **0.1%** uninsured; <€1,500/mo EVS % shares pending. |
 | **Government** | **Strain / Reform** | [IMF WEO](https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/OEMDC/ADVEC/WEOWORLD), [OECD](https://www.oecd.org/en/publications/2025/06/oecd-economic-surveys-germany-2025_b395dc9b/full-report/basic-statistics-of-germany-2024_970618ee.html) | Oct 2026 / 2024 | Gross debt **64.6%** (unverified vintage); expenditure **49.5%** GDP; **~27–28%** social protection (unverified); 2025 debt-brake reform. |
 | **Businesses & Institutions** | **Mixed / Adjustment** | [World Bank](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DE), [Destatis](https://www.destatis.de/EN/Themes/Economy/National-Accounts-Domestic-Product/Tables/lrvgr01.html) | 2023–2025 | PPP **$75,407** (nominal **$56,411.41**); Gini **31.8** (2023); post-2022 LNG & grid transition. |
-
 ### Divisions & Reference Links
 
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
@@ -190,7 +197,6 @@ Maps the Germany Economic System inside the **Structural Intelligence Forest** a
 * **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
 * **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki]
-* (https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
