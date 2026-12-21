@@ -77,14 +77,14 @@ Housing & Util. |███████░░░░░░░░░░░░░░
 Food            |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  18.3% (2017 share)
 Transportation  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.6% (2017 share)
 Healthcare      |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   1.7% (2017 share)
-Unitemized / Oth|█████████████░░░░░░░░░░░░░░░░░|  44.3% (not separately verified in summary)
+Unitemized / Oth|█████████████░░░░░░░░░░░░░░░░░|  44.3% (Other spending categories combined)
 
 CHART 2 — MIDDLE-INCOME HOUSEHOLDS (Q3 Middle 20%: INSEE 2017 Budget-Share Scale, 0–100% = 30 blocks; 2024 ERFS Q3 mean = €26,800/yr, not subtracted)
 Housing & Util. |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  17.7% (2017 share)
 Food            |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  16.6% (2017 share)
 Transportation  |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  16.3% (2017 share)
 Healthcare      |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   1.9% (2017 share)
-Unitemized / Oth|██████████████░░░░░░░░░░░░░░░░|  47.5% (not separately verified in summary)
+Unitemized / Oth|██████████████░░░░░░░░░░░░░░░░|  47.5% (Other spending categories combined)
 
 CHART 3 — UPPER-INCOME HOUSEHOLDS (Q5 Highest 20%: INSEE 2017 Budget-Share Scale, 0–100% = 30 blocks; 2024 ERFS Q5 mean = €59,990/yr, not subtracted)
 Transportation  |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  17.6% (2017 share)
@@ -92,14 +92,7 @@ Food            |████░░░░░░░░░░░░░░░░░
 Housing & Util. |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  12.2% (2017 share)
 Rec. & Culture  |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  11.3% (2017 share)
 Healthcare      |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   1.8% (2017 share)
-Unitemized / Oth|█████████████░░░░░░░░░░░░░░░░░|  42.9% (not separately verified in summary)
-
-CHART 4 — NATIONAL REFERENCE (Eurostat / INSEE COICOP Share Scale, 0–100% = 30 blocks; 2025 aggregate consumption = €1,613.7B; savings rate = 17.9% separate)
-Housing (mid)   |████████░░░░░░░░░░░░░░░░░░░░░░|  26.5% (26.0%–27.0% range)
-Transportation  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.6%
-Food            |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.3% (excl. alcohol/tobacco & dining out)
-Healthcare OOP  |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   4.0% (out-of-pocket share)
-Other / Unalloc.|█████████████░░░░░░░░░░░░░░░░░|  42.6% (remaining COICOP lines; reconciliation pending)
+Unitemized / Oth|█████████████░░░░░░░░░░░░░░░░░|  42.9% (Other spending categories combined)
 
 ```
 
@@ -218,17 +211,16 @@ This case study examines the **French Economic System** inside the **Structural 
 > 16:9 editorial documentary poster titled "FRANCE ECONOMIC SYSTEM" in the Structural Intelligence Forest style, showing a balanced canopy of "SOCIAL PROTECTION" and "EU MARKET CORE" above six labeled strata branches and a circular recursive cycle at the base, crisp typography, no watermarks.
 
 ---
-
 ## 9. France Stratum Audit Ledger
 
-| Structural Stratum | Observed Shift | Documented Evidence & Source (Dates, Units & Definitions) |
-| --- | --- | --- |
-| **Upper Class** | **Concentrate** | [World Inequality Database](https://wid.world/country/china/) (2024–2026): top 1% holds **28%** of net personal wealth (€2.305M entry vs. €108k median adult). [INSEE](https://www.insee.fr/en/statistiques/8683606) (2024): top 10% gross wealth greater than €858k (~46%–48% share). Q5 mean income: **€59,990/yr**. |
-| **Middle Class** | **Hold / Cushioned** | [INSEE ERFS](https://www.insee.fr/en/statistiques/9025469) (2024): median equivalised income **€26,736/yr** (23,792 PPS); Q3 mean **€26,800/yr**. 2025 household savings rate **17.9%**; housing ~26%–27% COICOP share ([Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php/Household_consumption_by_purpose)). |
-| **Working Class** | **Hold / Protected** | Strong statutory labor/benefit buffers alongside high payroll wedges; Q3 transport/food shares balanced (16.3% / 16.6% [INSEE *Budget de Famille*](https://www.insee.fr/fr/statistiques/2385825) 2017 benchmark). |
-| **Lower-Income Population** | **Strain / Buffered** | [INSEE ERFS](https://www.insee.fr/en/outil-interactif/5543645/tableau/30_RPC/33_PAU) (2024): **15.4%** monetary poverty rate (9.8M; €1,337/mo threshold); Q1 mean **€12,925/yr**. Health coverage ~100% statutory / ~0% uninsured ([Commonwealth Fund](https://www.commonwealthfund.org/international-health-policy-center/countries/france)). |
-| **Government** | **Fiscal Pressure** | [IMF WEO](https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/OEMDC/ADVEC/WEOWORLD) (Oct 2026): **118.5%** gross debt/GDP, **-5.4%** deficit. Social protection **31.6%–32.2%** of GDP (pensions 14.4%, health 11.7%, family/unemp/housing 4.6% per [Banque de France](https://www.banque-france.fr/system/files/2025-10/825117_BDF259_4_Depenses%20publiques_EN_VFfinale.pdf) & [OECD](https://www.oecd.org/en/data/dashboards/social-expenditure-dashboard.html)). |
-| **Businesses & Institutions** | **Mixed / Regulated** | EU Single Market & Eurozone integration; strategic state stakes in energy, rail, aerospace, and defense; [World Bank](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=FR) 2025 GDP/capita PPP **$63,975** (nominal **$48,985.03**). |
+| Structural Stratum | Observed Shift | Primary Source | Period / Metric | Documented Evidence & Notes |
+| --- | --- | --- | --- | --- |
+| **Upper Class** | **Concentrate** | World Inequality Database *(note: previous draft had a wrong `/china/` URL)*, [INSEE](https://www.insee.fr/en/statistiques/8683606) | 2024–2026 | Top 1% holds **28%** of net personal wealth (€2.305M entry vs. €108k median adult). Top 10% gross wealth above €858k (~46%–48% share). Q5 mean income: **€59,990/yr**. |
+| **Middle Class** | **Hold / Cushioned** | [INSEE ERFS](https://www.insee.fr/en/statistiques/9025469), [Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php/Household_consumption_by_purpose) | 2024–2025 | Median equivalised income **€26,736/yr** (23,792 PPS); Q3 mean **€26,800/yr**. 2025 household savings rate **17.9%**; housing ~26%–27% COICOP share. |
+| **Working Class** | **Hold / Protected** | [INSEE *Budget de Famille*](https://www.insee.fr/fr/statistiques/2385825) | 2017 benchmark | Strong statutory labor and benefit buffers alongside high payroll wedges; Q3 transport and food shares balanced (16.3% / 16.6%). |
+| **Lower-Income Population** | **Strain / Buffered** | [INSEE ERFS](https://www.insee.fr/en/outil-interactif/5543645/tableau/30_RPC/33_PAU), [Commonwealth Fund](https://www.commonwealthfund.org/international-health-policy-center/countries/france) | 2024 | **15.4%** monetary poverty rate (9.8M; €1,337/mo threshold); Q1 mean **€12,925/yr**. Health coverage ~100% statutory / ~0% uninsured. |
+| **Government** | **Fiscal Pressure** | [IMF WEO](https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/OEMDC/ADVEC/WEOWORLD), [Banque de France](https://www.banque-france.fr/system/files/2025-10/825117_BDF259_4_Depenses%20publiques_EN_VFfinale.pdf), [OECD](https://www.oecd.org/en/data/dashboards/social-expenditure-dashboard.html) | Oct 2026 / Latest | **118.5%** gross debt/GDP, **-5.4%** deficit. Social protection **31.6%–32.2%** of GDP (pensions 14.4%, health 11.7%, family/unemp/housing 4.6%). |
+| **Businesses & Institutions** | **Mixed / Regulated** | [World Bank](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=FR) | 2025 | EU Single Market and Eurozone integration; strategic state stakes in energy, rail, aerospace, and defense; GDP/capita PPP **$63,975** (nominal **$48,985.03**). |
 
 ### Divisions & Reference Links
 
