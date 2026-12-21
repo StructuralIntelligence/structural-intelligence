@@ -48,30 +48,24 @@ Official European and international benchmarks show a gap between aggregate outp
 
 * **Median equivalised disposable income (metropolitan France, INSEE ERFS 2024):** **€26,736/year** (€2,228/month) per consumption unit, up 1.8% in real terms from €25,760 in 2023. Eurostat Purchasing Power Standard (PPS, 2024): **23,792 PPS** per consumption unit.
 * **Mean equivalised disposable income by quintile (INSEE ERFS 2024; overall mean €30,900/year):**
-* **Lowest 20% (Q1):** **€12,925/year** (D1: €9,960; D2: €15,890).
-* **Middle 20% (Q3):** **€26,800/year** (D5: €25,310; D6: €28,290).
-* **Highest 20% (Q5):** **€59,990/year** (D9: €43,010; D10: €76,970).
-
-
-* **Macroeconomic reference (World Bank 2025 & IMF WEO):** GDP per capita PPP is **$63,975** current international $ ($61,322 in 2024; constant 2021 international $55,125; IMF WEO current-price PPP $66,061–$66,560 in 2025 and $68,852 in 2026); nominal GDP per capita is $48,985.03** current US$ (2025).
+  * **Lowest 20% (Q1):** **€12,925/year** (D1: €9,960; D2: €15,890).
+  * **Middle 20% (Q3):** **€26,800/year** (D5: €25,310; D6: €28,290).
+  * **Highest 20% (Q5):** **€59,990/year** (D9: €43,010; D10: €76,970).
+* **Macroeconomic reference (World Bank 2025 & IMF WEO):** GDP per capita PPP is **$63,975** current international $ ($61,322 in 2024; constant 2021 international $55,125; IMF WEO current-price PPP $66,061–$66,560 in 2025 and $68,852 in 2026); nominal GDP per capita is **$48,985.03** current US$ (2025).
 
 ### 2. Where does their money go?
 
 France's quintile spending-share observations come from INSEE's periodic *Enquête Budget de Famille* (**2017 benchmark**; 2026 survey cycle underway) and **must not** be combined with 2024 ERFS income to compute hypothetical 2024 euro savings. In 2025, aggregate household final consumption across France totaled **€1,613.7 billion**, with a **17.9%** household savings rate out of gross disposable income.
 
 * **Quintile budget-share observations (INSEE *Budget de Famille*, 2017 benchmark):**
-* **Q1 (Lowest 20%):** Housing/utilities **22.1%**, food **18.3%**, transport **13.6%** (remaining categories not separately itemized in the summary).
-* **Q3 (Middle 20%):** Housing/utilities **17.7%**, food **16.6%**, transport **16.3%** (remaining categories not separately itemized in the summary).
-* **Q5 (Highest 20%):** Transport **17.6%**, food **14.2%**, housing/utilities **12.2%**, recreation/culture **11.3%** (remaining categories not separately itemized in the summary).
-
-
+  * **Q1 (Lowest 20%):** Housing/utilities **22.1%**, food **18.3%**, transport **13.6%** (remaining categories not separately itemized in the summary).
+  * **Q3 (Middle 20%):** Housing/utilities **17.7%**, food **16.6%**, transport **16.3%** (remaining categories not separately itemized in the summary).
+  * **Q5 (Highest 20%):** Transport **17.6%**, food **14.2%**, housing/utilities **12.2%**, recreation/culture **11.3%** (remaining categories not separately itemized in the summary).
 * **National household consumption shares (Eurostat / INSEE COICOP):**
-* **Housing (water, electricity, gas, fuels, imputed rent):** **~26.0%–27.0%**
-* **Transportation:** **13.6%**
-* **Food (non-alcoholic beverages):** **13.3%** *(excludes alcohol/tobacco 3.5% and restaurants/hotels ~7.5%)*
-* **Healthcare (out-of-pocket):** **~4.0%** *(kept low by statutory public coverage and mutuelles)*
-
-
+  * **Housing (water, electricity, gas, fuels, imputed rent):** **~26.0%–27.0%**
+  * **Transportation:** **13.6%**
+  * **Food (non-alcoholic beverages):** **13.3%** *(excludes alcohol/tobacco 3.5% and restaurants/hotels ~7.5%)*
+  * **Healthcare (out-of-pocket):** **~4.0%** *(kept low by statutory public coverage and mutuelles)*
 
 ### 3. How much money is left?
 
@@ -82,27 +76,30 @@ CHART 1 — LOWER-INCOME HOUSEHOLDS (Q1 Lowest 20%: INSEE 2017 Budget-Share Scal
 Housing & Util. |███████░░░░░░░░░░░░░░░░░░░░░░░|  22.1% (2017 share)
 Food            |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  18.3% (2017 share)
 Transportation  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.6% (2017 share)
-Unitemized / Oth|██████████████░░░░░░░░░░░░░░░░|  46.0% (not separately verified in summary)
+Healthcare      |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   1.7% (2017 share)
+Unitemized / Oth|█████████████░░░░░░░░░░░░░░░░░|  44.3% (not separately verified in summary)
 
 CHART 2 — MIDDLE-INCOME HOUSEHOLDS (Q3 Middle 20%: INSEE 2017 Budget-Share Scale, 0–100% = 30 blocks; 2024 ERFS Q3 mean = €26,800/yr, not subtracted)
 Housing & Util. |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  17.7% (2017 share)
 Food            |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  16.6% (2017 share)
 Transportation  |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  16.3% (2017 share)
-Unitemized / Oth|███████████████░░░░░░░░░░░░░░░|  49.4% (not separately verified in summary)
+Healthcare      |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   1.9% (2017 share)
+Unitemized / Oth|██████████████░░░░░░░░░░░░░░░░|  47.5% (not separately verified in summary)
 
 CHART 3 — UPPER-INCOME HOUSEHOLDS (Q5 Highest 20%: INSEE 2017 Budget-Share Scale, 0–100% = 30 blocks; 2024 ERFS Q5 mean = €59,990/yr, not subtracted)
 Transportation  |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  17.6% (2017 share)
 Food            |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.2% (2017 share)
 Housing & Util. |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  12.2% (2017 share)
 Rec. & Culture  |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  11.3% (2017 share)
-Unitemized / Oth|██████████████░░░░░░░░░░░░░░░░|  44.7% (not separately verified in summary)
+Healthcare      |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   1.8% (2017 share)
+Unitemized / Oth|█████████████░░░░░░░░░░░░░░░░░|  42.9% (not separately verified in summary)
 
 CHART 4 — NATIONAL REFERENCE (Eurostat / INSEE COICOP Share Scale, 0–100% = 30 blocks; 2025 aggregate consumption = €1,613.7B; savings rate = 17.9% separate)
 Housing (mid)   |████████░░░░░░░░░░░░░░░░░░░░░░|  26.5% (26.0%–27.0% range)
 Transportation  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.6%
 Food            |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.3% (excl. alcohol/tobacco & dining out)
 Healthcare OOP  |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   4.0% (out-of-pocket share)
-Other / Unalloc.|█████████████░░░░░░░░░░░░░░░░░|  43.0% (remaining COICOP lines; reconciliation pending)
+Other / Unalloc.|█████████████░░░░░░░░░░░░░░░░░|  42.6% (remaining COICOP lines; reconciliation pending)
 
 ```
 
