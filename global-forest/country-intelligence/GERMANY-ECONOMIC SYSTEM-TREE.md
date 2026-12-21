@@ -62,29 +62,27 @@ From [Statistisches Bundesamt](https://www.destatis.de/EN/Themes/Society-Environ
 ### 3. How much money is left?
 
 ```text
-CHART 1 — LOWER-INCOME BRACKETS (~Q1 Destatis Net Brackets <€1,500/mo: EVS 2023 Benchmark Scale, 0–100% = 30 blocks; near-zero savings, not subtracted)
-Food/Bev/Tob   |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  €230–€273/mo (EVS 2023 low brackets; share unverified)
-Housing & En.  |██████████████████████████████|  Heavy basic-needs share (not separately published)
-Savings Ref.   |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Near-zero savings (Destatis pattern)
+CHART 1 — LOWER INCOME BRACKETS (Destatis Net <€1,500/mo; EVS 2023 Ref., 0–100% = 30 blocks; share % unverified)
+Food/Bev/Tob   |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  €230–€273/mo (EVS 2023; share % unverified)
+Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Heavy basic-needs share (exact % unverified)
+Savings Ref.   |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Near-zero savings pattern (not a % share)
 
-CHART 2 — MIDDLE-INCOME BRACKET (~Q3 Destatis Net Bracket €2,600–<€3,600/mo: LWR 2025 Mean Scale, 0–100% = 30 blocks; €3,318/mo avg. spend, not subtracted)
-Housing & En.  |███████████░░░░░░░░░░░░░░░░░░░|  36.2% (€1,200/mo, 2025)
-Food/Bev/Tob   |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.1% (€467/mo, 2025; €394/mo EVS 2023)
-Transportation |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  11.9% (~€361/mo, EVS 2023)
-Healthcare OOP |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.4% (~€110/mo, 2024)
-Other / Unrec. |██████████░░░░░░░░░░░░░░░░░░░░|  34.4% (remaining LWR/EVS lines; reconciliation pending)
+CHART 2 — MIDDLE INCOME BRACKET (Destatis Net €2,600–<€3,600/mo; LWR/EVS Ref., 0–100% = 30 blocks; share % unverified)
+Food/Bev/Tob   |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  €394/mo (EVS 2023; share % unverified)
+Housing & En.  |███████████░░░░░░░░░░░░░░░░░░░|  36.2% national LWR 2025 ref. (bracket % unverified)
+Other / Unrec. |███████████████████░░░░░░░░░░░|  Bracket % breakdown unverified
 
-CHART 3 — UPPER-INCOME BRACKETS (~Q5 Destatis Net Bracket €5,000+/mo: EVS 2023 & Macro Scale, 0–100% = 30 blocks; 18.9% gross saving rate separate)
-Food/Bev/Tob   |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  €599/mo (EVS 2023 high bracket; share unverified)
-Gross Saving   |██████░░░░░░░░░░░░░░░░░░░░░░░░|  18.9% (2025 aggregate HH saving rate; Q5 split separate)
-Remainder Ref. |████████████████████████░░░░░░|  Unallocated / non-chart balance (reconciliation pending)
+CHART 3 — UPPER INCOME BRACKETS (Destatis Net €5,000+/mo; EVS 2023 Ref., 0–100% = 30 blocks; share % unverified)
+Food/Bev/Tob   |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  €599/mo (EVS 2023; share % unverified)
+Macro Savings  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  18.9% national gross saving rate (bracket % unverified)
+Other / Unrec. |██████████████████████████████|  Bracket % breakdown unverified
 
-CHART 4 — NATIONAL REFERENCE (Destatis LWR 2025 / Eurostat Share Scale, 0–100% = 30 blocks; €3,318/mo avg. consumption; 18.9% savings separate)
+CHART 4 — NATIONAL REFERENCE (Destatis LWR 2025 Share Scale, 0–100% = 30 blocks; €3,318/mo avg. spend; 18.9% savings separate)
 Housing & En.  |███████████░░░░░░░░░░░░░░░░░░░|  36.2% (€1,200/mo, 2025)
 Food/Bev/Tob   |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.1% (€467/mo, 2025)
-Transportation |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  11.9% (~€361/mo, EVS 2023)
-Healthcare OOP |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.4% (~€110/mo, 2024)
-Other / Unalloc.|██████████░░░░░░░░░░░░░░░░░░░░|  34.4% (remaining LWR/EVS lines; reconciliation pending)
+Transport      |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.5% (€447/mo, 2025)
+Healthcare OOP |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   3.4% (€111/mo, 2025)
+Other / Unalloc.|██████████░░░░░░░░░░░░░░░░░░░░|  32.8% (remaining LWR 2025 lines)
 ```
 
 ### 4. Who owns the wealth?
@@ -172,12 +170,12 @@ Maps the Germany Economic System inside the **Structural Intelligence Forest** a
 
 | Structural Stratum | Observed Shift | Primary Source | Period / Metric | Documented Evidence & Notes |
 | --- | --- | --- | --- | --- |
-| **Upper Class** | **Concentrate** | [World Inequality Database](https://wid.world/country/DE/) *(fixed from `/china/`)*, [Deutsche Bundesbank](https://www.bundesbank.de/en/tasks/topics/bundesbank-study-wealth-in-germany-grows-in-nominal-terms-but-declines-in-real-terms-with-no-change-in-inequality-955716) | PHF / 2024–2026 | Top 1% ~27%–28% net wealth *(unverified series)*; PHF top 5% **38.5%**, top 10% **53.7%** (median €76k, mean €324.8k). |
-| **Middle Class** | **Hold / Cushioned** | [Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Latest_developments_in_income_dynamics_and_poverty) / Destatis EU-SILC | 2024–2025 | Median **€25,952/yr** (+27.0% EU PPS); 2025 gross saving rate **18.9%**. |
-| **Working Class** | **Adjusted / Protected** | [Destatis](https://www.destatis.de/EN/Themes/Society-Environment/Income-Consumption-Living-Conditions/Consumption-Expenditure/Tables/liste-germany.html) | 2023–2025 | *Mitbestimmung* & bargaining; LWR 2025 mean **€3,318/mo** (housing **36.2%**, food **14.1%**; transport **11.9%** EVS 2023). |
-| **Lower-Income Population** | **Strain / Buffered** | [Destatis](https://www.destatis.de/EN/Themes/Society-Environment/Income-Consumption-Living-Conditions/Living-Conditions-Risk-Poverty/_node.html), [Destatis Microcensus](https://www.destatis.de/EN/Press/2020/09/PE20_365_23.html) | 2025 / Ref | EU-SILC **16.1%** poverty, **21.2%** AROPE *(unverified vintage in prompt)*; less than **0.1%** uninsured. |
-| **Government** | **Strain / Reform** | [IMF WEO](https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/OEMDC/ADVEC/WEOWORLD), [OECD](https://www.oecd.org/en/publications/2025/06/oecd-economic-surveys-germany-2025_b395dc9b/full-report/basic-statistics-of-germany-2024_970618ee.html) | Oct 2026 / 2024 | Gross debt **64.6%** *(unverified vintage)*; expenditure **49.5%** GDP; **~27–28%** social protection *(unverified)*; 2025 debt-brake reform. |
-| **Businesses & Institutions** | **Mixed / Adjustment** | [World Bank](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DE) | 2023–2025 | PPP **$75,407** (nominal **$56,411.41**); Gini **31.8** (2023); post-2022 LNG & grid transition. |
+| **Upper Class** | **Concentrate** | [Destatis EVS](https://www.destatis.de/EN/Themes/Society-Environment/Income-Consumption-Living-Conditions/Consumption-Expenditure/Tables/private-consumption-d-evs.html), [Deutsche Bundesbank](https://www.bundesbank.de/en/tasks/topics/bundesbank-study-wealth-in-germany-grows-in-nominal-terms-but-declines-in-real-terms-with-no-change-in-inequality-955716) | 2023–2026 | WID top 1% ~27%–28% (exact DE URL unverified; removed `/china/`); PHF top 5% **38.5%**, top 10% **53.7%** (median €76k, mean €324.8k). |
+| **Middle Class** | **Hold / Cushioned** | [Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Latest_developments_in_income_dynamics_and_poverty), [Destatis LWR](https://www.destatis.de/EN/Themes/Society-Environment/Income-Consumption-Living-Conditions/Consumption-Expenditure/Tables/liste-germany.html) | 2024–2025 | Median **€25,952/yr** (+27.0% EU PPS); 2025 gross saving rate **18.9%** (verified). |
+| **Working Class** | **Adjusted / Protected** | [Destatis LWR](https://www.destatis.de/EN/Themes/Society-Environment/Income-Consumption-Living-Conditions/Consumption-Expenditure/Tables/liste-germany.html) | 2025 | *Mitbestimmung* & bargaining; LWR 2025 mean **€3,318/mo** (housing **36.2%**, food **14.1%**, transport **13.5%**, health **3.4%**, other **32.8%**). |
+| **Lower-Income Population** | **Strain / Buffered** | [Destatis Microcensus](https://www.destatis.de/EN/Press/2020/09/PE20_365_23.html) | 2025 / Ref | **16.1%** poverty, **21.2%** AROPE (verified); less than **0.1%** uninsured; EVS bracket % shares unverified. |
+| **Government** | **Strain / Reform** | [IMF WEO](https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/OEMDC/ADVEC/WEOWORLD), [OECD](https://www.oecd.org/en/publications/2025/06/oecd-economic-surveys-germany-2025_b395dc9b/full-report/basic-statistics-of-germany-2024_970618ee.html) | Oct 2026 / 2024 | Gross debt **64.6%** (unverified vintage); expenditure **49.5%** GDP; **~27–28%** social protection (unverified); 2025 debt-brake reform. |
+| **Businesses & Institutions** | **Mixed / Adjustment** | [World Bank](https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=DE), [Destatis](https://www.destatis.de/EN/Themes/Economy/National-Accounts-Domestic-Product/Tables/lrvgr01.html) | 2023–2025 | PPP **$75,407** (nominal **$56,411.41**); Gini **31.8** (2023); post-2022 LNG & grid transition. ||
 
 ### Divisions
 
