@@ -152,14 +152,13 @@ This case study examines the **French Economic System** inside the **Structural 
 
 ---
 
-## 3. Trunk: Federal, Market & Institutional Mechanics
+## 3. Trunk: National, Market & Institutional Mechanics
 
 * **Ownership:** Predominantly private firms and households alongside public stakes in energy, rail, aerospace, defense, and municipal infrastructure.
 * **Government Authority:** Centralized national state and EU/Eurozone legal-monetary framework, with regional/local execution.
 * **Market Mechanisms:** Market pricing across goods, services, and capital, moderated by labor rules, regulated tariffs, subsidies, and tax/transfer wedges.
 * **Production & Distribution:** Private and public-stake enterprises generating wages and capital returns, heavily redistributed via pensions, healthcare, and family/housing transfers.
 * **Institutional Control:** Executive/parliamentary ministries, independent regulators, courts, banks/insurers, unions, and Eurosystem/ECB monetary governance.
-
 ---
 
 ## 4. Branches: Six-Stratum Audit Across the French Economy (With Overlap Safeguard)
