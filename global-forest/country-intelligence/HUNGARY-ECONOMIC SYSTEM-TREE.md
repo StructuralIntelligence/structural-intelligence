@@ -12,8 +12,7 @@
 
 **Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)
 
-**Reference Year:** 2025–2026 (with 2022–2024 benchmarks explicitly labeled; projections explicitly marked)
-
+**Reference Year:** 2025–2026 (with 2020 and 2022–2024 historical benchmarks explicitly labeled; projections explicitly marked)
 **Last Updated:** December 21, 2026
 
 ---
@@ -64,8 +63,7 @@ From **KSH** (2025) and **Eurostat** COICOP benchmarks:
 * **Food share:** **16.7%** of household final consumption expenditure (Eurostat Dec 2022 benchmark; above the 13.2% EU average).
 * **Housing & transportation shares:** Standalone 2025/2026 Hungary COICOP percentages are not separately verified in the current release (EU averages: housing 23.8%, transport 12.5%).
 * **Healthcare out-of-pocket:** Roughly **23%–25%** of *total health expenditure* (above OECD/EU norms), though standalone household-budget share is not separately verified (EU COICOP average: 4.5%).
-* **Income-bracket spending shares (Q1/Q3/Q5):** Current comparable 2025/2026 quintile/decile percentage splits are not verified in the supplied data and are not estimated.
-
+* **Income-bracket spending shares (Q1/Q3/Q5):** Official 2025/2026 quintile/decile percentage splits are not published, but archived [KSH](https://www.ksh.hu/stadat_files/jov/en/jov0001.html) 2020 decile-aggregated expenditure proxies show basic necessities at **63.0%** (lower-income quintile), **57.3%** (middle-income quintile), and **51.3%** (upper-income quintile)—not 2025 spending or savings.
 ### 3. How much money is left?
 
 > **Scale Rule:** 0–100% = 30 blocks (~3.33% per block). Unverified shares are **not** drawn as percentage bars. The raw KSH gap between 2025 national average net income (HUF 2,992,279) and consumption (HUF 2,165,108) is **HUF 827,171**, which is **not** verified household savings (it omits taxes/timing/accounting differences).
