@@ -1,3 +1,5 @@
+<img width="1536" height="1024" alt="slovakia (34)" src="https://github.com/user-attachments/assets/342e952e-ad20-4a48-a412-bcd63bfcfe41" />
+
 # SLOVAKIA ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
 **Organization:** Structural Intelligence LLC ([structuralintelligence.llc](https://structuralintelligence.llc/))
