@@ -12,17 +12,19 @@
 **Last Updated:** December 21, 2026
 
 ---
+
 ## Table of Contents
 
 1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
 2. [Roots: Historical Origins, Post-Command Transition & EU Foundations & Variants](#2-roots-historical-origins-post-command-transition--eu-foundations--variants)
-3. [Trunk: National/EU, Market/Transition, Social & Institutional Mechanics](#3-trunk-regionaleu-markettransition-social--institutional-mechanics)
+3. [Trunk: National/EU, Market/Transition, Social & Institutional Mechanics](#3-trunk-nationaleu-markettransition-social--institutional-mechanics)
 4. [Branches: Six-Stratum Audit Across the Romanian Economy (With Overlap Safeguard)](#4-branches-six-stratum-audit-across-the-romanian-economy-with-overlap-safeguard)
 5. [Core Rings: Historical Evolution Across Six Cycles](#5-core-rings-historical-evolution-across-six-cycles)
 6. [Fruit & Seeds: Measurable Outcomes & Structural Seeds](#6-fruit--seeds-measurable-outcomes--structural-seeds)
 7. [The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
 8. [Visual Diagram Map & Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
 9. [Romania Stratum Audit Ledger](#9-romania-stratum-audit-ledger)
+
 ---
 
 ## 1. Case Study Scope & Structural Classification Rule
@@ -170,11 +172,12 @@ Applied at the end of every historical period or policy cycle:
        [ RECURSIVE LOOP: Economic Conditions → System → Policies/Institutions →
           Production → Wealth Distribution → Social & Economic Outcomes → New Conditions → Economic Conditions ]
 
+
 ```
 
 ### 30-Block Consumption Charts (0–100% Scale; Savings Separate)
 
-* **Category Bundling & Accounting Boundaries:** National stack reflects INS 2025 mean consumption (**RON 4,833.10/mo** = **RON 4,495.85** monetary + **RON 337.25** own-resource). Food & Bev. = **32.10%** (alcohol/tobacco **6.50%** & dining **2.40%** separate); Housing & Energy = **15.70%** (**20.3%** in Q1 2026, excludes imputed rent); Healthcare OOP = **6.70%**; Transportation = **7.00%** (comms **3.90%** separate); Other = **38.50%**. Savings tracked separately (**RON 1,361.56/mo** / **14.49%** of total income).
+*Audit caveat:* Charts 1–3 use Eurostat 2020 HBS Food & Bev. proxies with non-food quintile categories Unavailable, Chart 4 bundles unsplit OOP health (~5.5%–6.5%) into Other Expenses, and unspent balances are kept separate from consumption shares.
 
 ```text
 CHART 1 — LOWER-INCOME QUINTILE (Q1; 2025 RON Rural Stratum Proxy Income RON 3,038.21/person/mo; Eurostat 2020 HBS [PROXY] & INS 2025 Unavailable)
@@ -208,6 +211,7 @@ Healthcare OOP |██░░░░░░░░░░░░░░░░░░░�
 Transportation |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  7.00%
 Other Expenses |████████████░░░░░░░░░░░░░░░░░░|  38.50%
 Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate (RON 1,361.56/mo net unspent balance; 14.49% of total income)
+
 
 ```
 
@@ -248,5 +252,5 @@ Savings        |░░░░░░░░░░░░░░░░░░░░░�
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
-
-*(Note: "cabada" is not in our prior context or active page—if you have a specific Canada/CABADA case-study template section order or field names you want enforced, paste those exact headings and I will re-align this draft.)*
+* 
+Audit caveat: Charts 1–3 use Eurostat 2020 HBS Food & Bev. proxies with non-food quintile categories Unavailable, Chart 4 bundles unsplit OOP health (~5.5%–6.5%) into Other Expenses, and unspent balances are kept separate from consumption shares
