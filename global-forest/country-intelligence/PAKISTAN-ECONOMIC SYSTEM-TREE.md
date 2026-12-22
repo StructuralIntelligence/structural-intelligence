@@ -1,4 +1,6 @@
-<img width="1248" height="832" alt="ur4" src="https://github.com/user-attachments/assets/d76cb518-e80e-47e5-b321-edd23835fd2d" />
+<img width="1248" height="832" alt="PAKISTAN3" src="https://github.com/user-attachments/assets/61135dbc-a295-4e17-82dd-5b074f174937" />
+
+
 # PAKISTAN ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
 **Organization:** Structural Intelligence LLC ([structuralintelligence.llc](https://structuralintelligence.llc/))
