@@ -15,15 +15,15 @@
 
 ## Table of Contents
 
-1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
-2. [Roots: Historical Origins, Post-Command Transition & EU Foundations & Variants](#2-roots-historical-origins-post-command-transition--eu-foundations--variants)
-3. [Trunk: National/EU, Market/Transition, Social & Institutional Mechanics](#3-trunk-nationaleu-markettransition-social--institutional-mechanics)
-4. [Branches: Six-Stratum Audit Across the Romanian Economy (With Overlap Safeguard)](#4-branches-six-stratum-audit-across-the-romanian-economy-with-overlap-safeguard)
-5. [Core Rings: Historical Evolution Across Six Cycles](#5-core-rings-historical-evolution-across-six-cycles)
-6. [Fruit & Seeds: Measurable Outcomes & Structural Seeds](#6-fruit--seeds-measurable-outcomes--structural-seeds)
-7. [The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
-8. [Visual Diagram Map & Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
-9. [Romania Stratum Audit Ledger](#9-romania-stratum-audit-ledger)
+1. Case Study Scope & Structural Classification Rule
+2. Roots: Historical Origins, Post-Command Transition & EU Foundations & Variants
+3. Trunk: National/EU, Market/Transition, Social & Institutional Mechanics
+4. Branches: Six-Stratum Audit Across the Romanian Economy (With Overlap Safeguard)
+5. Core Rings: Historical Evolution Across Six Cycles
+6. Fruit & Seeds: Measurable Outcomes & Structural Seeds
+7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
+8. Visual Diagram Map & Documentary Prompt
+9. Romania Stratum Audit Ledger
 
 ---
 
@@ -104,11 +104,11 @@ This case study examines the **Romania Economic System** inside the **Structural
 
 * **Wealth Concentration:** High homeownership rates (**94.3%** in 2024, Eurostat) alongside notable concentration of business, financial, and higher-value property wealth in upper tiers and major urban centers (top 10% net financial assets **58.6%** in 2025 per Allianz 2026; WID top 1% total net wealth estimate **~20%**).
 * **Income Distribution:** Standardized World Bank Gini **29.8** (2023) and Eurostat/INS S80/S20 ratio **4.37** (2025), with wide urban/rural and regional differences (median equivalized disposable income **RON 40,725/yr**; mean household income **RON 9,398.73/mo** in INS 2025).
-* **Purchasing Power:** Multi-decade real wage and pension catch-up gains interrupted by the 2025–2026 energy-cap expiration, VAT/excise hikes, and CPI peaks (**10.85%** in May 2026).
+* **Purchasing Power:** Multi-decade real wage and pension catch-up gains interrupted by the 2025–2026 energy-cap expiration, VAT/excise hikes, and CPI peaks (**10.85%** in May 2026, per pasted audit).
 * **Living Standards:** Substantial multi-decade gains in living standards, consumer access, and infrastructure alongside rural/regional service/infrastructure gaps and health/education/housing challenges (**89.0%** insured via CNAS; **11.0%** uninsured).
 * **Social Mobility:** Educational, urban/IT, and EU-mobility pathways supporting upward shifts alongside structural barriers tied to rural/regional gaps, asset/housing entry, and demographic/migration shifts.
-* **Government Stability:** Institutional and EU-anchored continuity balanced against recurring fiscal/deficit pressures (**-9.3%** actual 2024, **-7.8%** est. 2025, **-6.22%** IMF Oct 2026 proj.), rising debt (**62.6%** of GDP projected 2026), pension/wage spending commitments, and political/coalition turnover.
-* **Economic Productivity & Endurance:** Nominal GDP **$429.29B** (2025) / **$470.09B** (2026 IMF WEO); PPP GDP per capita **$50,895.1** (2025 World Bank); real growth **0.68%** (2025) / **-0.5%** (2026 IMF WEO proj.), with EU/NRRP investment (**+10.9%** H1 2026) offsetting weak domestic demand.
+* **Government Stability:** Institutional and EU-anchored continuity balanced against recurring fiscal/deficit pressures (**-9.3%** actual 2024, **-7.8%** est. 2025, **-6.22%** IMF WEO Oct 2026 proj.), rising debt (**62.6%** of GDP projected 2026), pension/wage spending commitments, and political/coalition turnover.
+* **Economic Productivity & Endurance:** Nominal GDP **$429.29B** (2025) / **$470.09B** (2026 IMF WEO proj.); PPP GDP per capita **$50,895.1** (2025 World Bank); real growth **0.68%** (2025) / **-0.5%** (2026 IMF WEO proj.), with EU/NRRP investment (**+10.9%** H1 2026) offsetting weak domestic demand.
 
 ### Seeds (Continuation & Transition Inputs)
 
@@ -177,7 +177,7 @@ Applied at the end of every historical period or policy cycle:
 
 ### 30-Block Consumption Charts (0–100% Scale; Savings Separate)
 
-*Audit caveat:* Charts 1–3 use Eurostat 2020 HBS Food & Bev. proxies with non-food quintile categories Unavailable, Chart 4 bundles unsplit OOP health (~5.5%–6.5%) into Other Expenses, and unspent balances are kept separate from consumption shares.
+* **Category Bundling & Accounting Boundaries:** National stack reflects INS 2025 mean consumption (**RON 4,833.10/mo** = **RON 4,495.85** monetary + **RON 337.25** own-resource). Food & Bev. = **32.10%** (alcohol/tobacco **6.50%** & dining **2.40%** separate); Housing & Energy = **15.70%** (**20.3%** in Q1 2026 per pasted audit, excludes imputed rent); Healthcare OOP = **6.70%** (explicitly broken out in Chart 4); Transportation = **7.00%** (comms **3.90%** separate); Other = **38.50%**. Savings tracked separately (**RON 1,361.56/mo** / **14.49%** of total income).
 
 ```text
 CHART 1 — LOWER-INCOME QUINTILE (Q1; 2025 RON Rural Stratum Proxy Income RON 3,038.21/person/mo; Eurostat 2020 HBS [PROXY] & INS 2025 Unavailable)
@@ -230,7 +230,7 @@ Savings        |░░░░░░░░░░░░░░░░░░░░░�
 | **Working Class** | Real wages, statutory/minimum-wage & benefit rules, job stability, and living costs | Keep urban/rural and sectoral subgroups non-additive; savings separate from 100% stack | Strain | INS 2025 mean consumption **RON 4,833.10/mo**: food **32.10%**, housing/energy **15.70%** (**20.3%** Q1 2026), health OOP **6.70%**, transport **7.00%**. |
 | **Lower-Income Population** | Poverty/deprivation rates and real pension/transfer/wage floor adequacy | Keep AROP/AROPE and proxy shares separate; Q1 non-food splits `[Unavailable]` | Strain / Hold | AROP **18.4%** (**RON 24,435/yr** threshold, 2025 INS); **11.0%** uninsured; **21.60%** food proxy (Eurostat 2020 HBS); 2024 pension recalculation cushioned 2025. |
 | **Government** | National/EU revenues, pension/wage/social/investment spending, deficits/debt, and assets | Separate budgets, pension funds, EU transfers, and debt to avoid double counting | Strain / Consolidating | Gross debt **62.6%** of GDP (2026 IMF proj.); deficit **-9.3%** (2024 actual), **-7.8%** (2025 est.), **-6.22%** (2026 IMF proj.); ESSPROS **17.25%** (2024). |
-| **Businesses & Institutions** | Ownership, output/export/employment shares, credit/energy conditions, and EU alignment | Distinguish ownership/legal form from control; keep corporate capital separate from households | Mixed | Nominal GDP **$429.29B** (2025) / **$470.09B** (2026 IMF WEO); growth **0.68%** (2025) / **-0.5%** (2026 proj.); NRRP/EU investment **+10.9%** H1 2026. |
+| **Businesses & Institutions** | Ownership, output/export/employment shares, credit/energy conditions, and EU alignment | Distinguish ownership/legal form from control; keep corporate capital separate from households | Mixed | Nominal GDP **$429.29B** (2025) / **$470.09B** (2026 IMF WEO proj.); growth **0.68%** (2025) / **-0.5%** (2026 proj.); NRRP/EU investment **+10.9%** H1 2026. |
 
 ---
 
@@ -252,5 +252,5 @@ Savings        |░░░░░░░░░░░░░░░░░░░░░�
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
-* 
-Audit caveat: Charts 1–3 use Eurostat 2020 HBS Food & Bev. proxies with non-food quintile categories Unavailable, Chart 4 bundles unsplit OOP health (~5.5%–6.5%) into Other Expenses, and unspent balances are kept separate from consumption shares
+
+*Audit caveat:* Charts 1–3 use Eurostat 2020 HBS Food & Bev. proxies with non-food quintile categories Unavailable, Chart 4 reports Healthcare OOP separately at 6.70% (not bundled into Other Expenses), and unspent balances are kept separate from consumption shares.
