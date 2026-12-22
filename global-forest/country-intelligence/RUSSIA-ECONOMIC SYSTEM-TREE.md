@@ -11,7 +11,9 @@
 **Last Updated:** December 21, 2026
 
 ---
-T.O.C.
+
+## Table of Contents
+
 1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
 2. [Roots: Historical Origins, Command/Resource Foundations & Variants](#2-roots-historical-origins-commandresource-foundations--variants)
 3. [Trunk: Centralized/Federal, State-Resource, Market & Institutional Mechanics](#3-trunk-centralizedfederal-stateresource-market--institutional-mechanics)
@@ -21,6 +23,7 @@ T.O.C.
 7. [The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
 8. [Visual Diagram Map & Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
 9. [Russia Stratum Audit Ledger](#9-russia-stratum-audit-ledger)
+
 ---
 
 ## 1. Case Study Scope & Structural Classification Rule
@@ -74,11 +77,11 @@ This case study examines the **Russia Economic System** inside the **Structural 
 
 ### Six Strata Across the Russian Economy
 
-1. **Upper Class:** Top income earners and major business/resource/industrial/financial owners (Top 20% / Q5 held **47.8%** of money income in 2025; Decile 10 held **31.0%**; WID/Credit Suisse benchmarks place top-10% wealth near **~83%** and top-1% above **50%**).
+1. **Upper Class:** Top income earners and major business/resource/industrial/financial owners (Top 20% / Q5 held **47.8%** of money income in 2025; Decile 10 held **31.0%**; historical/WID & Credit Suisse benchmarks place top-10% wealth near **~83%** and top-1% above **50%**).
 2. **Middle Class:** Salaried professionals, managers, public/defense/industrial workers, and asset-building households (mean accrued wage **RUB 100,316–100,360/mo** in 2025, **RUB 112,654/mo** in Mar 2026; median wage **RUB 73,400/mo**; Q2–Q4 held **47.0%** of money income).
 3. **Working Class:** Wage and hourly workers across manufacturing, defense, mining, logistics, and services (national average consumer spend **RUB 40,400/person/mo** Jan–Nov 2025 per SberIndex; Decile 5 food share **40.60%** `[PROXY]`).
 4. **Lower-Income Population:** Q1 / Decile 1 (**5.2%** of money income; Decile 1 **1.9%**; MROT **RUB 22,440/mo** in 2025 / **RUB 27,093/mo** in 2026; official poverty **6.7%** in 2025; Decile 1 food share **48.90%** `[PROXY]`).
-5. **Government:** Federal/regional/SFR budgets and debt accounts (IMF gross debt **19.3%** of GDP proj. 2026; fiscal balance **-3.17%** proj. 2026 vs. **-1.60%** 2024; SFR budget **RUB 18.7T** in 2026).
+5. **Government:** Federal/regional/SFR budgets and debt accounts (IMF gross debt **19.3%** of GDP proj. 2026; fiscal balance **-3.17%** proj. 2026 vs. **-1.60%** actual 2024; SFR budget **RUB 18.7T** in 2026).
 6. **Businesses & Institutions:** State-owned/affiliated enterprises and banks (Gazprom, Rosneft, Sberbank, VTB, Rostec, Russian Railways), private SMEs, and financial institutions.
 
 ---
@@ -98,9 +101,9 @@ This case study examines the **Russia Economic System** inside the **Structural 
 
 ### Fruit (Observed Cycle Results)
 
-* **Wealth Concentration:** High homeownership (**91.6%** in 2025); historical/WID benchmarks indicate top-10% wealth near **~83%** and top-1% above **50%** (exact 2025 WID decimal unexposed in snippet).
+* **Wealth Concentration:** High homeownership (**91.6%** in 2025); historical/WID & Credit Suisse benchmarks indicate top-10% wealth near **~83%** and top-1% above **50%** (exact 2025 WID decimal unexposed in snippet).
 * **Income Distribution:** World Bank Gini **33.0** (2023); Rosstat classical Gini **0.419–0.422** (2025) vs. **0.375** (Apr 2026 post-tax/price-adjusted); Q5/Q1 **9.19x**; funds ratio **16.0x**.
-* **Purchasing Power:** Mean wage **RUB 100,316–100,360/mo** (2025), median **RUB 73,400/mo**; Decile 1 food share **48.90%** vs. Decile 10 **18.90%** (COICOP national final consumption: Food **20.60%**, Housing/Utilities **16.50%**, Health **10.50%** National Accounts / **2.90%–5.00%** HBS OOP, Transport **11.60%**, Other **40.80%**).
+* **Purchasing Power:** Mean wage **RUB 100,316–100,360/mo** (2025), median **RUB 73,400/mo**; Decile 1 food share **48.90%** vs. Decile 10 **18.90%** (COICOP national final consumption: Food **20.60%**, Housing/Utilities **16.50%**, Health (Nat. Accts.) **10.50%** / HBS OOP **2.90%–5.00%**, Transport **11.60%**, Other **40.80%**).
 * **Living Standards:** Official poverty **6.7%** (2025, down from **7.2%** in 2024; pre-2021 basket est. **10%–12.5%**); OMS coverage **~98.2%–99.2%** (uninsured **~0.8%–1.8%**).
 * **Government Stability:** IMF gross debt **19.3%** proj. 2026; fiscal balance **-3.17%** proj. 2026; SFR **RUB 18.7T** (2026), pensions **~RUB 12.8T** (**~5.2%–5.5%** of GDP).
 * **Economic Productivity & Endurance:** Nominal GDP **$2.57T** (2025) / **$2.86T** IMF proj. 2026; nominal per capita **$17,546.61** (2025) / **$19,953** IMF proj. 2026; PPP per capita **$49,568.1** (2025) / **$52,602** IMF proj. 2026.
@@ -171,40 +174,40 @@ Applied at the end of every historical period or policy cycle:
 
 ### 30-Block Consumption Charts (0–100% Scale; Savings Separate)
 
-* **Category Bundling & Accounting Boundaries:** Charts 1–3 use Rosstat 2025 HBS decile proxies (Decile 1, Decile 5 food-only, Decile 10); Chart 4 uses Rosstat 2025 COICOP final consumption (**20.60% + 16.50% + 10.50% + 11.60% + 40.80% = 100.00%**). Savings/unspent balances stay separate (`Unavailable` in HBS summary tables).
+* **Category Bundling & Accounting Boundaries:** Charts 1–3 use Rosstat 2025 HBS decile proxies (Decile 1, Decile 5 food-only, Decile 10); Chart 4 uses Rosstat 2025 COICOP final consumption (**20.60% + 16.50% + 10.50% + 11.60% + 40.80% = 100.00%**), where `Healthcare (Nat. Accts.)` is the National Accounts share (distinct from HBS diary OOP `2.90%–5.00%`). Savings/unspent balances stay separate (`Unavailable` in HBS summary tables).
 
 ```text
 CHART 1 — LOWER-INCOME QUINTILE (Q1; 2025 RUB Money Income Share 5.2%, MROT RUB 22,440/mo; Rosstat HBS 2025 Decile 1 [PROXY])
-Food & Bev.    |███████████████░░░░░░░░░░░░░░░|  48.90% [PROXY: Decile 1]
-Housing & En.  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.50% [PROXY: Decile 1]
-Healthcare OOP |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  2.90% [PROXY: Decile 1]
-Transportation |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  7.10% [PROXY: Decile 1]
-Other Expenses |████████░░░░░░░░░░░░░░░░░░░░░░|  27.60% [PROXY: Decile 1]
-Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate / Unavailable
+Food & Bev.          |███████████████░░░░░░░░░░░░░░░|  48.90% [PROXY: Decile 1]
+Housing & En.        |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  13.50% [PROXY: Decile 1]
+Healthcare OOP       |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  2.90% [PROXY: Decile 1]
+Transportation       |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  7.10% [PROXY: Decile 1]
+Other Expenses       |████████░░░░░░░░░░░░░░░░░░░░░░|  27.60% [PROXY: Decile 1]
+Savings              |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate / Unavailable
 
 CHART 2 — MIDDLE-INCOME QUINTILE (Q3; 2025 RUB Avg. Consumer Spending RUB 40,400/person/mo; Rosstat HBS 2025 Decile 5 [PROXY] & Unavailable)
-Food & Bev.    |████████████░░░░░░░░░░░░░░░░░░|  40.60% [PROXY: Decile 5]
-Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
-Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
-Transportation |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
-Other Expenses |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
-Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate / Unavailable
+Food & Bev.          |████████████░░░░░░░░░░░░░░░░░░|  40.60% [PROXY: Decile 5]
+Housing & En.        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Healthcare OOP       |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Transportation       |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Other Expenses       |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Savings              |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate / Unavailable
 
 CHART 3 — UPPER-INCOME QUINTILE (Q5; 2025 RUB Money Income Share 47.8%; Rosstat HBS 2025 Decile 10 [PROXY])
-Food & Bev.    |██████░░░░░░░░░░░░░░░░░░░░░░░░|  18.90% [PROXY: Decile 10]
-Housing & En.  |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  9.30% [PROXY: Decile 10]
-Healthcare OOP |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  5.00% [PROXY: Decile 10]
-Transportation |█████████░░░░░░░░░░░░░░░░░░░░░|  29.40% [PROXY: Decile 10]
-Other Expenses |███████████░░░░░░░░░░░░░░░░░░░|  37.40% [PROXY: Decile 10]
-Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate / Unavailable
+Food & Bev.          |██████░░░░░░░░░░░░░░░░░░░░░░░░|  18.90% [PROXY: Decile 10]
+Housing & En.        |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  9.30% [PROXY: Decile 10]
+Healthcare OOP       |██░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  5.00% [PROXY: Decile 10]
+Transportation       |█████████░░░░░░░░░░░░░░░░░░░░░|  29.40% [PROXY: Decile 10]
+Other Expenses       |███████████░░░░░░░░░░░░░░░░░░░|  37.40% [PROXY: Decile 10]
+Savings              |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate / Unavailable
 
 CHART 4 — NATIONAL REFERENCE (Rosstat Final Consumption Expenditure 2025 Edition; 0–100% = 30 blocks; savings separate)
-Food & Bev.    |██████░░░░░░░░░░░░░░░░░░░░░░░░|  20.60%
-Housing & En.  |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  16.50%
-Healthcare OOP |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  10.50%
-Transportation |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  11.60%
-Other Expenses |████████████░░░░░░░░░░░░░░░░░░|  40.80%
-Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate / Unavailable
+Food & Bev.          |██████░░░░░░░░░░░░░░░░░░░░░░░░|  20.60%
+Housing & En.        |█████░░░░░░░░░░░░░░░░░░░░░░░░░|  16.50%
+Healthcare (Nat.)    |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  10.50%
+Transportation       |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  11.60%
+Other Expenses       |████████████░░░░░░░░░░░░░░░░░░|  40.80%
+Savings              |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate / Unavailable
 
 ```
 
@@ -218,14 +221,14 @@ Savings        |░░░░░░░░░░░░░░░░░░░░░�
 
 | Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) |
 | --- | --- | --- | --- | --- |
-| **Upper Class** | Top incomes, wealth shares & deposit yields | Separate wealth/assets from income; Q5 money income **47.8%** | Gain / Hold | Decile 10 **31.0%**; WID/Credit Suisse benchmarks ~83% top-10 / >50% top-1 wealth. |
+| **Upper Class** | Top incomes, wealth shares & deposit yields | Separate wealth/assets from income; Q5 money income **47.8%** | Gain / Hold | Decile 10 **31.0%**; historical/WID & Credit Suisse benchmarks ~83% top-10 / >50% top-1 wealth. |
 | **Middle Class** | Wages, credit/rate drag & income share | Separate class counts from averages; Q2–Q4 **47.0%** of income | Hold / Strain | Mean wage **RUB 100,316–100,360/mo** (2025), median **RUB 73,400/mo**; CBR **14.00%** (Dec 2026). |
 | **Working Class** | Spend basket & sectoral wage dispersion | Keep HBS decile proxies separate from COICOP national series | Strain | Avg. spend **RUB 40,400/person/mo** (2025); Decile 5 food **40.60%** `[PROXY]`. |
 | **Lower-Income Population** | Poverty, MROT & OMS coverage | Keep 2021 CPI-indexed poverty separate from pre-2021 basket est. | Hold / Strain | Official poverty **6.7%** (2025); MROT **RUB 27,093/mo** (2026); **~0.8%–1.8%** uninsured. |
-| **Government** | Debt/GDP, deficit & SFR outlays | Separate federal, SFR, FFOMS & SOE liabilities; no double counting | Hold / Strain | IMF gross debt **19.3%** proj. 2026; balance **-3.17%** proj. 2026; SFR **RUB 18.7T**. |
+| **Government** | Debt/GDP, deficit & SFR outlays | Separate federal, SFR, FFOMS & SOE liabilities; no double counting | Hold / Strain | IMF gross debt **19.3%** proj. 2026; balance **-3.17%** proj. 2026 vs. **-1.60%** actual 2024; SFR **RUB 18.7T**. |
 | **Businesses & Institutions** | GDP & SOE/market mix | Distinguish SOE/private ownership from household wealth | Mixed | GDP **$2.57T** (2025) / **$2.86T** IMF proj. 2026; real growth **1.0%** (2025) / **0.8%–0.9%** proj. 2026. |
 
-Divisions
+### Divisions & Reference Links
 
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
