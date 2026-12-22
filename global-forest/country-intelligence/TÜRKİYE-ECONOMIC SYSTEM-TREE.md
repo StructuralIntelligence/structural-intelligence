@@ -1,4 +1,5 @@
-<img width="1248" height="832" alt="tr3" src="https://github.com/user-attachments/assets/fb8fe00b-f819-4d3b-9f8d-1ad313b099ec" />
+<img width="1344" height="756" alt="TURKIYEf" src="https://github.com/user-attachments/assets/cdf7171e-9548-47d1-80ba-9c49a7b23788" />
+
 # TÜRKIYE ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
 **Organization:** Structural Intelligence LLC ([structuralintelligence.llc](https://structuralintelligence.llc/))
