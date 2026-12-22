@@ -1,7 +1,6 @@
 <img width="1248" height="832" alt="ko4" src="https://github.com/user-attachments/assets/8afedcfd-9152-4ebe-9013-5a94e89f8af7" />
 
 
-
 # KOREA (SOUTH KOREA) ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
 **Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)
@@ -10,7 +9,7 @@
 
 **Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)
 
-**Reference Year:** 2025–2026 (2025 World Bank/OECD actuals; 2026 IMF WEO/DataMapper & Ministry of Data and Statistics / MOEF Dec 2026 releases)
+**Reference Year:** 2025–2026 (MODS HIES 2025 / KOSIS `DT_1L9U001` Q4 2024; 2025–2026 macro/fiscal benchmarks)
 
 **Currency / Unit Basis:** South Korean Won (KRW / ₩), U.S. Dollars (USD), and Current International Dollars (PPP)
 
@@ -18,58 +17,62 @@
 
 ---
 
-> **Audit Scope Note:** Unlike your prior pasted bundles, the South Korea case study entered here did not include a 17-point survey paste or quintile COICOP expenditure tables—so the **Household Consumption Charts (Q1, Q3, Q5, and National Reference)** remain flagged as `[Source/Table Gap — Pending KOSTAT FIES Quintile Paste]` rather than fabricated. Current macro, household-balance-sheet, and fiscal figures are grounded below from live 2025–2026 releases.
+> **Audit Scope Note:** MODS/KOSIS `DT_1L9U001` supplies complete national COICOP consumption shares and a Salary/Wage vs. Other household split, while Q1/Q3/Q5 quintile category percentages remain `Unavailable` in the summary paste. Income and surplus/deficit figures (`₩1,140,000/mo` Q1 gross / `-₩438,000/mo` deficit; `₩11,884,000/mo` Q5 gross / `43.30%` surplus; national `31.01%` surplus) are recorded separately from the `0–100%` (30-block) spending charts.
 
 ```text
-CHART 1 — LOWER-INCOME QUINTILE (Q1; KOSTAT FIES — [Pending Paste / Unexposed])
-Food & Bev.    |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Transportation |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Other Expenses |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable by quintile]
+CHART 1 — LOWER-INCOME QUINTILE (Q1; Q1 2025 KRW Gross Income ₩1,140,000/mo, Consumption ₩1,358,000/mo; MODS HIES 2025 — Category Splits Unavailable)
+Food & Bev.    |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Transportation |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Other Expenses |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate (-₩438,000/mo deficit; -47.56% of disposable income)
 
-CHART 2 — MIDDLE-INCOME QUINTILE (Q3; KOSTAT FIES — [Pending Paste / Unexposed])
-Food & Bev.    |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Transportation |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Other Expenses |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable by quintile]
+CHART 2 — MIDDLE-INCOME QUINTILE (Q3; 2025 KRW; MODS HIES 2025 — Income/Category Splits Unavailable in Summary Text)
+Food & Bev.    |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Transportation |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Other Expenses |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate / Unavailable
 
-CHART 3 — UPPER-INCOME QUINTILE (Q5; KOSTAT FIES — [Pending Paste / Unexposed])
-Food & Bev.    |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Transportation |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Other Expenses |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT quintile table]
-Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable by quintile]
+CHART 3 — UPPER-INCOME QUINTILE (Q5; Q1 2025 KRW Gross Income ₩11,884,000/mo, Disposable ₩9,180,000/mo; MODS HIES 2025 — Category Splits Unavailable)
+Food & Bev.    |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Transportation |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Other Expenses |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
+Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate (~₩3,974,940/mo surplus; 43.30% of disposable income)
 
-CHART 4 — NATIONAL REFERENCE (KOSTAT FIES — [Pending Paste / Unexposed; Macro Ref: Avg HH Income KRW 75.8M in 2025])
-Food & Bev.    |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT national COICOP table]
-Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT national COICOP table]
-Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT national COICOP table]
-Transportation |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT national COICOP table]
-Other Expenses |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — Pending KOSTAT national COICOP table]
-Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Separate macro note: Pending net-saving ratio]
+CHART 4 — NATIONAL REFERENCE (Ministry of Data and Statistics HIES / KOSIS DT_1L9U001, Q4 2024 All Households ₩2,902,776/mo; 0–100% = 30 blocks; savings separate)
+Food & Bev.    |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.56%
+Housing & En.  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  12.01%
+Healthcare OOP |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  9.24%
+Transportation |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  11.10%
+Other Expenses |████████████████░░░░░░░░░░░░░░|  53.08%
+Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate (₩1,304,637/mo surplus; 31.01% of disposable income)
 
 ```
+
+### Supplementary Household Employment-Type Split (KOSIS `DT_1L9U001`, Q4 2024)
+
+* **Salary & Wage Earners (61.72% of households; ₩3,103,124/mo):** Food & Soft Drinks **13.24%** (₩410,859) | Housing & Utilities **11.30%** (₩350,630) | Health **8.47%** (₩262,706) | Transportation **11.41%** (₩353,931) | Other Expenses **55.59%** (₩1,724,998, incl. 16.81% restaurants & hotels).
+* **Other / Non-Wage Households (38.29% of households; ₩2,579,823/mo):** Food & Soft Drinks **17.13%** (₩441,871) | Housing & Utilities **13.40%** (₩345,622) | Health **10.74%** (₩277,089) | Transportation **10.52%** (₩271,432) | Other Expenses **48.21%** (₩1,243,809, incl. 13.47% restaurants & hotels).
 
 ---
 
 ## Table of Contents
 
-1. Case Study Scope & Structural Classification Rule
-2. Roots: Historical Origins, Developmental Catch-Up & Demographic/Structural Foundations & Variants
-3. Trunk: National/Local, Export/Conglomerate-Market, Social-Insurance & Institutional Mechanics
-4. Branches: Six-Stratum Audit Across the South Korean Economy (With Overlap Safeguard)
-5. Core Rings: Historical Evolution Across Six Cycles
-6. Fruit & Seeds: Measurable Outcomes & Structural Seeds
-7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
-8. Visual Diagram Map & Documentary Prompt
-9. Korea (South Korea) Stratum Audit Ledger
-10. Country Economic Questionnaire Summary & Sources
-
+1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
+2. [Roots: Historical Origins, Developmental Catch-Up & Demographic/Structural Foundations & Variants](#2-roots-historical-origins-developmental-catch-up--demographicstructural-foundations--variants)
+3. [Trunk: National/Local, Export/Conglomerate-Market, Social-Insurance & Institutional Mechanics](#3-trunk-nationallocal-exportconglomerate-market-social-insurance--institutional-mechanics)
+4. [Branches: Six-Stratum Audit Across the South Korean Economy (With Overlap Safeguard)](#4-branches-six-stratum-audit-across-the-south-korean-economy-with-overlap-safeguard)
+5. [Core Rings: Historical Evolution Across Six Cycles](#5-core-rings-historical-evolution-across-six-cycles)
+6. [Fruit & Seeds: Measurable Outcomes & Structural Seeds](#6-fruit--seeds-measurable-outcomes--structural-seeds)
+7. [The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
+8. [Visual Diagram Map & Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
+9. [Korea (South Korea) Stratum Audit Ledger](#9-korea-south-korea-stratum-audit-ledger)
+10. [Country Economic Questionnaire Summary & Sources](#10-country-economic-questionnaire-summary--sources)
 ---
 
 ## 1. Case Study Scope & Structural Classification Rule
@@ -109,7 +112,7 @@ This case study examines the **Korea (South Korea) Economic System** inside the 
 * **Government Authority:** Democratic republic (presidency/cabinet, National Assembly, metropolitan/provincial/local authorities) with Bank of Korea monetary/FX policy.
 * **Market Mechanisms:** Market-determined prices, wages, and open trade shaped by *chaebol*–SME supply chains, regular vs. non-regular labor tiers, and macroprudential credit rules.
 * **Production & Distribution:** Driven by AI/semiconductor and industrial exports, domestic services, and social-insurance/pension transfers.
-* **Institutional Control:** Distributed across ministries, BoJ, local governments, *chaebol*/SMEs, banks, pension funds, unions, and courts.
+* **Institutional Control:** Distributed across ministries, BoK, local governments, *chaebol*/SMEs, banks, pension funds, unions, and courts.
 
 ---
 
@@ -123,10 +126,10 @@ This case study examines the **Korea (South Korea) Economic System** inside the 
 
 ### Six Strata Across the South Korean Economy
 
-1. **Upper Class:** Top earners, *chaebol* owners/executives, and property/equity holders (avg. household net assets **KRW 497.9M–497.99M** as of March 2026; net-asset Gini **0.633**).
-2. **Middle Class:** Regular salaried workers, engineers, civil servants, and homeowner households (avg. HH income **KRW 75.8M** in 2025; disposable income **KRW 61.52M**, up **2%**).
-3. **Working Class:** Regular and non-regular wage/hourly workers across manufacturing, logistics, and services.
-4. **Lower-Income Population:** Low-income and elderly cohorts (overall relative poverty **15.2%**; age **66+** poverty **38.6%** in 2026 survey).
+1. **Upper Class:** Top earners, *chaebol* owners/executives, and property/equity holders (Q1 2025 Q5 gross income **₩11,884,000/mo**, disposable **₩9,180,000/mo**, surplus **43.30%**; avg. HH net assets **KRW 497.9M**, net-asset Gini **0.633**).
+2. **Middle Class:** Regular salaried workers, engineers, civil servants, and homeowner households (KOSIS Q4 2024 national spend **₩2,902,776/mo**, surplus **31.01%**; avg. HH income **KRW 75.8M** in 2025).
+3. **Working Class:** Regular and non-regular wage/hourly workers (Salary & Wage Earners **61.72%** of HHs: **₩3,103,124/mo** spend, Food **13.24%**, Health **8.47%**).
+4. **Lower-Income Population:** Low-income and elderly cohorts (Q1 2025 gross income **₩1,140,000/mo**, consumption **₩1,358,000/mo**, **-₩438,000/mo** deficit / **-47.56%** of disposable income; overall relative poverty **15.2%**; age **66+** **38.6%**).
 5. **Government:** National/local budgets, pension/health funds, and debt accounts (IMF 2026 overall balance **-1.3%** GDP; primary **-1.04%**).
 6. **Businesses & Institutions:** *Chaebol* exporters, SMEs, banks, pension funds, and unions.
 
@@ -137,7 +140,7 @@ This case study examines the **Korea (South Korea) Economic System** inside the 
 1. **Original Economic Structure:** Peninsula/resource baseline, dynastic/colonial/wartime shifts, and post-war reconstruction.
 2. **Economic Expansion:** Post-war catch-up and semiconductor/export waves (IMF Oct 2026 WEO growth projection **3.3%**).
 3. **Wealth Distribution:** Property/equity concentration (avg. HH assets **KRW 594.7M** vs. debt **KRW 96.7M**, March 2026).
-4. **Structural Drift:** Rapid aging, elderly poverty (**38.6%**), household debt, and large-vs.-SME dualism.
+4. **Structural Drift:** Rapid aging, elderly poverty (**38.6%**), Q1 monthly cash-flow deficits (**-₩438,000/mo**), and large-vs.-SME dualism.
 5. **Economic Crisis or Adaptation:** 1970s shocks, 1997–1998 crisis, 2008–2009 downturn, and pandemic/rate/trade shifts.
 6. **Stabilization, Transformation, or Collapse:** High-income institutional continuity amid export-led recovery.
 
@@ -148,8 +151,8 @@ This case study examines the **Korea (South Korea) Economic System** inside the 
 ### Fruit (Observed Cycle Results)
 
 * **Wealth Concentration:** Avg. household net assets **KRW 497.9M** (**+5.6%** YoY as of March 2026); net-asset Gini **0.633**.
-* **Income Distribution:** Avg. household income **KRW 75.8M** (2025); disposable income **KRW 61.52M** (**+2%** YoY); relative poverty **15.2%** (**38.6%** for age 66+).
-* **Purchasing Power:** Household consumption-coupon and safety-net buffers moderated near-term income drag; Q1/Q3/Q5 COICOP shares pending KOSTAT FIES paste.
+* **Income Distribution:** Q1 2025 gross **₩1,140,000/mo** vs. Q5 **₩11,884,000/mo**; avg. HH income **KRW 75.8M** (2025); relative poverty **15.2%** (**38.6%** for age 66+).
+* **Purchasing Power:** National consumption **₩2,902,776/mo** (Food **14.56%**, Housing/En. **12.01%**, Health OOP **9.24%**, Transport **11.10%**, Other **53.08%**); Q1/Q3/Q5 COICOP splits pending KOSIS CSV/XLSX export.
 * **Living Standards:** High digital/infrastructure capacity alongside elderly financial/medical support needs.
 * **Government Stability:** IMF 2026 net lending/borrowing **-1.3%** of GDP; primary balance **-1.04%** of GDP.
 * **Economic Productivity & Endurance:** World Bank 2025 PPP per capita **65,503.1** (IMF 2026 PPP **70.25k**); nominal GDP **USD 1.88T** (2025) / **USD 2.25T** (2026 Worldometer series).
@@ -157,7 +160,7 @@ This case study examines the **Korea (South Korea) Economic System** inside the 
 ### Seeds (Continuation & Transition Inputs)
 
 * **Institutional & Industrial Seeds:** Semiconductor/AI export base, current-account surplus (**USD 421.95B** IMF 2026 series), and fiscal/social buffers.
-* **Demographic, Debt, Dualism & Structural Seeds:** Elderly poverty (**38.6%**), widening net-asset inequality (**0.633**), and SME/non-regular gaps.
+* **Demographic, Debt, Dualism & Structural Seeds:** Elderly poverty (**38.6%**), Q1 deficit drag (**-47.56%** of disposable income), and SME/non-wage gaps (non-wage Health **10.74%** vs. wage **8.47%**).
 * **Reform & Transition Seeds:** Pension/elderly-care adequacy, housing/credit discipline, and non-chip industrial diversification.
 
 ---
@@ -170,10 +173,10 @@ This case study examines the **Korea (South Korea) Economic System** inside the 
 
 ### Four Universal Diagnostic Questions
 
-1. **Who gained?** Semiconductor/AI exporters, major businesses (2025 pre-tax profits up in reported corporate series), and asset-holding households (**+5.6%** net assets).
-2. **Who lost?** Older adults (**38.6%** relative poverty), lower-wealth households facing widening asset inequality, and SME/non-regular workers.
-3. **Who controlled the resources?** *Chaebol* and private corporations, banks/pension funds, BoJ, and national/local ministries.
-4. **Did the system become more stable or less stable?** Export/macro resilience remained strong, while aging, elderly poverty, and net-asset dispersion remain core stability tests.
+1. **Who gained?** Semiconductor/AI exporters, Q5 earners (**43.30%** disposable surplus), and asset-holding households (**+5.6%** net assets).
+2. **Who lost?** Q1 households (**-₩438,000/mo** deficit), older adults (**38.6%** relative poverty), and non-wage households facing higher food (**17.13%**) and health (**10.74%**) shares.
+3. **Who controlled the resources?** *Chaebol* and private corporations, banks/pension funds, BoK, and national/local ministries.
+4. **Did the system become more stable or less stable?** Export/macro resilience remained strong, while aging, elderly poverty, Q1 cash-flow deficits, and net-asset dispersion remain core stability tests.
 
 ---
 
@@ -224,10 +227,10 @@ This case study examines the **Korea (South Korea) Economic System** inside the 
 
 | Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) |
 | --- | --- | --- | --- | --- |
-| **Upper Class** | Net assets & wealth Gini | Separate wealth/assets from income and corporate/pension assets. | **Gain / Hold** | Avg. HH net assets **KRW 497.9M** (**+5.6%** YoY, Mar 2026); net-asset Gini **0.633**. |
-| **Middle Class** | Household income vs. debt | Separate class counts from all-resident averages; adjust for inflation. | **Hold / Strain** | Avg. HH income **KRW 75.8M** (2025); disposable **KRW 61.52M** (**+2%**); debt **KRW 96.7M**. |
-| **Working Class** | Regular/SME & COICOP mix | Keep regular vs. non-regular and regional subgroups non-additive. | **Pending Paste** | KOSTAT FIES quintile/COICOP shares not included in input; note gap. |
-| **Lower-Income Population** | Relative & elderly poverty | Keep distinct poverty/benefit definitions separate; note cutoff dates. | **Strain / Loss** | Relative poverty **15.2%**; age **66+** poverty **38.6%** (2026 survey). |
+| **Upper Class** | Net assets, Q5 surplus & Gini | Separate wealth/assets from income and corporate/pension assets. | **Gain / Hold** | Q5 gross **₩11,884,000/mo** (**43.30%** surplus); avg. net assets **KRW 497.9M**; Gini **0.633**. |
+| **Middle Class** | National spend & surplus | Separate class counts from all-resident averages; adjust for inflation. | **Hold / Strain** | KOSIS Q4 2024 spend **₩2,902,776/mo** (**31.01%** surplus); avg. HH income **KRW 75.8M**. |
+| **Working Class** | Wage vs. non-wage COICOP split | Keep regular vs. non-regular and regional subgroups non-additive. | **Strain / Hold** | Wage HHs (**61.72%**) Food **13.24%** / Health **8.47%** vs. non-wage (**38.29%**) Food **17.13%** / Health **10.74%**. |
+| **Lower-Income Population** | Q1 deficit & elderly poverty | Keep distinct poverty/benefit definitions separate; note cutoff dates. | **Strain / Loss** | Q1 gross **₩1,140,000/mo**, spend **₩1,358,000/mo** (**-₩438,000/mo**); age **66+** poverty **38.6%**. |
 | **Government** | Fiscal & primary balance | Separate budgets, pension/social funds, and debt liabilities. | **Hold / Strain** | IMF 2026 balance **-1.3%** GDP; primary **-1.04%**; current-account surplus **USD 421.95B**. |
 | **Businesses & Institutions** | GDP & export momentum | Distinguish firm size/ownership/control from household wealth. | **Gain / Hold** | IMF Oct 2026 growth **3.3%**; PPP/cap **70.25k** (WB 2025: **65,503.1**). |
 
@@ -236,10 +239,10 @@ This case study examines the **Korea (South Korea) Economic System** inside the 
 ## 10. Country Economic Questionnaire Summary & Sources
 
 * **1–2. System & Macro:** Mixed capitalist (developmental/export); World Bank 2025 PPP/cap **65,503.1**; IMF 2026 growth **3.3%**, PPP/cap **70.25k**, current account **USD 421.95B**.
-* **3–10. Income & Consumption:** Avg. HH income **KRW 75.8M** (2025), disposable **KRW 61.52M**; Q1/Q3/Q5 COICOP charts pending KOSTAT FIES paste.
+* **3–10. Income & Consumption:** MODS/KOSIS `DT_1L9U001` national spend **₩2,902,776/mo** (Food **14.56%**, Housing/En. **12.01%**, Health OOP **9.24%**, Transport **11.10%**, Other **53.08%**); wage vs. non-wage split included; Q1/Q3/Q5 COICOP rows still pending export.
 * **11–14. Poverty, Health, Inequality & Wealth:** Relative poverty **15.2%** (age 66+ **38.6%**); avg. HH net assets **KRW 497.9M** (Mar 2026); net-asset Gini **0.633**.
-* **15–18. Fiscal, Programs & Shocks:** IMF 2026 balance **-1.3%** GDP, primary **-1.04%**; KOSTAT/OECD SOCX breakdown pending paste.
-* **Primary Sources:** World Bank Open Data, IMF DataMapper & WEO (Oct 2026), Ministry of Data and Statistics / MOEF (Dec 2026), Worldometer GDP series.
+* **15–18. Fiscal, Programs & Shocks:** IMF 2026 balance **-1.3%** GDP, primary **-1.04%**; Q1 **-₩438,000/mo** cash-flow deficit vs. Q5 **43.30%** surplus.
+* **Primary Sources:** Ministry of Data and Statistics (MODS) HIES 2025 / KOSIS `DT_1L9U001`, World Bank Open Data, IMF DataMapper & WEO (Oct 2026), Worldometer GDP series.
 
 ### Divisions & Reference Links
 
@@ -260,4 +263,4 @@ This case study examines the **Korea (South Korea) Economic System** inside the 
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
 
-*Audit caveat:* Charts 1–4 remain flagged `[Unavailable — Pending KOSTAT quintile table]` because no KOSTAT FIES expenditure sheet was pasted in this turn; IMF gross debt-to-GDP for South Korea was not exposed in the returned DataMapper snippet and should be filled once you paste your questionnaire sheet.
+*Audit caveat:* Charts 1–3 remain `Unavailable` for COICOP category percentages pending a KOSIS quintile CSV/XLSX export, and Q1/Q5 income and cash-flow surplus/deficit lines are kept separate from the `0–100%` spending bars.
