@@ -1,11 +1,8 @@
 # SLOVAKIA ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
-**Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)
-
-**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with Public-Policy, Social & Post-Command Transition Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)
-
-**Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)
-
+**Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)  
+**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with Public-Policy, Social & Post-Command Transition Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)  
+**Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)  
 **Last Updated:** December 21, 2026
 
 ---
@@ -21,6 +18,7 @@
 7. [The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
 8. [Visual Diagram Map & Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
 9. [Slovakia Stratum Audit Ledger](#9-slovakia-stratum-audit-ledger)
+
 ---
 
 ## 1. Case Study Scope & Structural Classification Rule
@@ -77,7 +75,47 @@ This case study examines the **Slovakia Economic System** inside the **Structura
 1. **Upper Class:** Top income earners, major domestic and foreign-linked business/industrial/financial/property owners, and executives (top 10% disposable income **18.8%** WB; ECB DWA benchmarks place top-10% net wealth at **~34%–36%** and top-1% at **~10%–12%**; Bratislavský kraj poverty **2.9%**).
 2. **Middle Class:** Salaried professionals, managers, public/education/healthcare employees, and asset-building households (median equivalised net disposable income **EUR 12,990/yr** / **EUR 1,082.50/mo**, EU-SILC 2025; implied multi-person median **~EUR 1,950–2,060/mo**).
 3. **Working Class:** Wage and hourly workers across automotive (~10% of value added), electronics, logistics, and services (avg. gross wage **EUR 1,580/mo**, **~EUR 1,190–1,200/mo** net in Q1–Q3 2025 per ŠÚ SR; national avg. spend **EUR 444.30/person/mo**).
-4. **Lower-Income Population:** Low-income, pension-reliant, and lagging-region households (at-risk-of-poverty **12.2%** in 2025, threshold **<EUR ## ### $3.00/day & (**0.8%** (2023) (2023, (2024); (2024–2025); (2025 (2025). (2025); (2025, (2026 (CPI (Continuation (Observed (VAT (bundled; (gross (nominal (pensions (separate). (uninsured/lapsing * **$154.53B**, **$28,543.70**, **$49,308.70** **-4.43% **-4.6%** **0.5%** **0.7%–0.8%** **0.8%** **1.3%** **10.40%**, **11.0%**), **12.2%** **16.7%**; **2.2%**, **2022–2023** **2025–2026** **2026 **21.00%**, **22.1%** **23.0%** **23.8** **24.1** **25.00%**, **3.27** **3.27**; **3.6%–4.2%** **4.0%–4.2%** **43.60%**. **60.5%–61.4%** **62.2%** **64.6%** **7.35%** **7.35%–7.9%** **8.4%** **8.5%**, **93.8%–94.0%** **Balance-Sheet, **Businesses **EUR **Economic **Government **Government:** **Income **Institutional **Living **Original **Purchasing **Reform **Stabilization, **Structural **Wealth **~10%–12%** **~16%–18%** **~3%–5%**). **~3.0%**); **~34%–36%** **~95%–97%** --- -4.5%** / 1,082.50/mo** 1. 1989/1993 1990s 2. 20% 2009 2021 2023 2024 2024; 2024–2025); 2025 2025). 2025, 2025; 2026 2026; 21.7% 23% 23%, 3. 4. 417.40/person/mo**). 5% 5. 6. 650/mo** 7. AROPE Across Adaptation:** Applied At-risk-of-poverty Bank Bank). COFOG Catch-up Collapse:** Concentration:** Core Crisis Cycle Cycles DWA Demographic Diagnostic Distribution:** Drift:** ECB EDP EU EU/Eurostat EU/euro Economic Elevated Endurance:** Euro-area/EU Eurostat); Eurostat/ŠÚ Evolution Expansion:** FDI FDI-anchored Finance). Food Foundational Four Fruit GDP Gini Gross Healthcare Historical Homeownership Housing/Utilities IMF Inputs) Institutions:** Integration Košický Measurable Median Ministry Multi-year National Nominal OECD), OECD/EC/IMF OECD; OOP Oct Other Outcomes PIP PPP PPP); Power:** Productivity Protection Questions Recursive Results) Rings: S80/S20 SHI SHI/pension SMEs, SR Seeds Seeds: Seeds:** Six Slovakia Social Stability:** Standards:** Structural Structure:** The Transformation, Transition Transportation Universal VAT WEO WHO/WB World `[Unavailable]` above accounts accounts, actual) actual, aggregate aging aging, agricultural, alignment. alongside anchor, and at auto-supply-chain automotive/export automotive/industrial avg. balance banks, base, benchmarks brake budget, capita centrally concentration, consolidation constitutional continuity coverage debt debt/EDP deficit deficit, deficits, demographic demographics, domestic downturn, energy/EU entities equivalised euro-area expenditures: exporters, exposure. family financial fiscal food from funds, gaps. growth health historical/Czechoslovak homeownership in income industrial, inflation institutional integration kraj membership, national net of or peak per planned post-war proj. proj.). proj.); projected projection. projections: public raised rapid ratio, real regional restraints), rising roots shock sickness/disability/unemployment single-market/cohesion single; skills/productivity social social/pension socialism spend spending state state/mixed structures—from systems. tax, the threshold, through tier). to top-1% top-10% total transaction transition, transition. up upgrades, utility/rail wage/indexation wealth. with ŠÚ> `Economic Conditions → Economic System (Market/Manufacturing & Euro/EU-Integrated Core + National/Social Mixed Institutions) → Policies & Institutions (Fiscal, Tax/Pension/Social, Labor, Energy/Industrial & EU/Euro-Area Rules) → Production (Export Manufacturing/Automotive, Domestic Services/Consumption, SMEs & Public/Private Activity) → Wealth Distribution (Wages, Pensions/Transfers, Business/Property Gains & Homeownership/Savings Assets) → Social & Economic Outcomes (Catch-Up Purchasing Power, Fiscal/Debt & Demographic Strain, Regional Gaps & Stability) → New Conditions → Economic Conditions`
+4. **Lower-Income Population:** Low-income, pension-reliant, and lagging-region households (at-risk-of-poverty **12.2%** in 2025, threshold **<EUR 650/mo** single / **EUR 7,794/yr**; AROPE **16.7%**; PIP **$3.00/day** **0.5%** in 2023; Košický kraj spend **EUR 417.40/person/mo**).
+5. **Government:** National budget, social/pension insurance funds, EU-fund accounts, and 8 kraje/municipalities (gross debt **60.5%–61.4%** 2025 EDP actual, **62.2%** IMF WEO 2026 proj. / **64.6%** OECD; deficit **-4.43% to -4.5%** 2025 EDP actual, **-4.6%** IMF WEO 2026 proj.).
+6. **Businesses & Institutions:** Foreign-invested automotive/electronics exporters, domestic SMEs, state/mixed energy & rail entities, banks, and labor/civic bodies (nominal GDP **$154.53B**, **$28,543.70** per capita, **$49,308.70** PPP in 2025; real growth **0.8%** in 2025).
+
+---
+
+## 5. Core Rings: Historical Evolution Across Six Cycles
+
+1. **Original Economic Structure:** Foundational industrial, agricultural, and institutional structures—from historical/Czechoslovak roots through post-war centrally planned state socialism and the 1989/1993 transition.
+2. **Economic Expansion:** Catch-up growth anchored by EU accession (2004), euro adoption (2009), FDI, and exports (**0.8%** real GDP growth in 2025; **0.7%–0.8%** IMF/OECD/EC proj. 2026 vs. **1.3%** MoF).
+3. **Wealth Distribution:** Gini **23.0%** (Eurostat/ŠÚ SR 2025, up from **21.7%** in 2024; WB **23.8** in 2023 / **24.1** in 2024–2025); S80/S20 **3.27**; ECB DWA benchmarks **~34%–36%** top-10 / **~10%–12%** top-1; homeownership **93.8%–94.0%** (2025).
+4. **Structural Drift:** Elevated deficits and rising debt (**62.2%** IMF WEO 2026 proj.), rapid aging, automotive/export concentration, and regional disparities.
+5. **Economic Crisis or Adaptation:** 1990s transition, 2009 downturn, **2022–2023** inflation shock (**11.0%** CPI peak), and **2025–2026** fiscal consolidation (VAT raised **20%** to **23%** with **5%** food tier, financial transaction tax, wage freeze, 13th-pension pause).
+6. **Stabilization, Transformation, or Collapse:** Euro/EU anchors maintain institutional continuity and **~95%–97%** SHI coverage (**~3%–5%** uninsured/lapsing), while debt-service and aging keep medium-term fiscal space tight.
+
+---
+
+## 6. Fruit & Seeds: Measurable Outcomes & Structural Seeds
+
+### Fruit (Observed Cycle Results)
+
+* **Wealth Concentration:** ECB DWA benchmarks **~34%–36%** top-10% net wealth and **~10%–12%** top-1% (top-10% disposable income **18.8%** WB); homeownership **93.8%–94.0%** (2025, Eurostat).
+* **Income Distribution:** Eurostat/ŠÚ SR Gini **23.0%** (2025), WB Gini **23.8** (2023) / **24.1** (2024–2025), S80/S20 **3.27**.
+* **Purchasing Power:** Median equivalised net disposable income **EUR 12,990/yr** (**EUR 1,082.50/mo**, EU-SILC 2025); avg. gross wage **EUR 1,580/mo** (**~EUR 1,190–1,200** net Q1–Q3 2025); national spend **EUR 444.30/person/mo** (Food **25.00%**, Housing/Utilities **21.00%**, Transport **10.40%**, Other **43.60%** including bundled Healthcare OOP).
+* **Living Standards:** At-risk-of-poverty **12.2%** (2025), AROPE **16.7%** (down from **18.3%** in 2024), PIP **0.5%** at $3.00/day (2023); SHI coverage **~95%–97%** (**~3%–5%** uninsured/lapsing).
+* **Government Stability:** Gross debt **59.3%–59.7%** (2024), **60.5%–61.4%** (2025 EDP), **62.2%** (2026 IMF WEO proj. / **64.6%** OECD); deficit **-5.3% to -5.42%** (2024), **-4.43% to -4.5%** (2025 EDP), **-4.6%** (**-4.63%**, 2026 IMF WEO proj.); aggregate public social spending **22.1%** GDP (2024); COFOG Social Protection **~16%–18%** (EUR **23.96B**; pensions **8.5%**, family **2.2%**, sickness/disability/unemployment **~3.0%**); COFOG Healthcare **7.35%–7.9%** (EUR **9.02B**, separate to avoid double counting).
+* **Economic Productivity & Endurance:** Nominal GDP **$154.53B**, per capita **$28,543.70**, PPP per capita **$49,308.70** (2025, World Bank); real growth **0.8%** (2025) / **0.7%–0.8%** (IMF/OECD/EC proj. 2026) vs. **1.3%** (MoF).
+
+### Seeds (Continuation & Transition Inputs)
+
+* **Institutional & Integration Seeds:** EU/euro-area membership, FDI-anchored automotive/electronics supply chains, and SHI/pension frameworks.
+* **Balance-Sheet, Demographic & Structural Seeds:** Debt-brake breach (**60.5%–61.4%** 2025 / **62.2%** proj. 2026), **-4.6%** deficit proj., rapid aging, and CPI re-acceleration (**4.0%–4.2%** 2025, **3.6%–4.2%** 2026).
+* **Reform & Transition Seeds:** 2025–2026 consolidation measures (23% VAT, 5% food tier, transaction tax, wage/indexation pauses) and industrial diversification.
+
+---
+
+## 7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
+
+### The Recursive Economic Cycle Applied to Slovakia
+
+> `Economic Conditions → Economic System (Market/Manufacturing & Euro/EU-Integrated Core + National/Social Mixed Institutions) → Policies & Institutions (Fiscal, Tax/Pension/Social, Labor, Energy/Industrial & EU/Euro-Area Rules) → Production (Export Manufacturing/Automotive, Domestic Services/Consumption, SMEs & Public/Private Activity) → Wealth Distribution (Wages, Pensions/Transfers, Business/Property Gains & Homeownership/Savings Assets) → Social & Economic Outcomes (Catch-Up Purchasing Power, Fiscal/Debt & Demographic Strain, Regional Gaps & Stability) → New Conditions → Economic Conditions`
 
 Each pass around the cycle reshapes real incomes, fiscal and debt positions, demographic/industrial balances, and institutional constraints, setting the starting baseline for the next cycle.
 
@@ -126,15 +164,7 @@ Applied at the end of every historical period or policy cycle:
                                                │
        [ RECURSIVE LOOP: Economic Conditions → System → Policies/Institutions →
           Production → Wealth Distribution → Social & Economic Outcomes → New Conditions → Economic Conditions ]
-
-```
-
-### 30-Block Consumption Charts (0–100% Scale; Savings Separate)
-
-* **Category Bundling & Accounting Boundaries:** Charts 1–3 are `Unavailable` (no public 2025 ŠÚ SR / Eurostat COICOP × quintile splits). Chart 4 uses ŠÚ SR 2025 national expenditures (**25.00% + 21.00% + 0.00% [bundled] + 10.40% + 43.60% = 100.00%**); `Healthcare OOP` is `Unavailable (bundled in Other Expenses)` with 0 filled blocks, and `Savings` stays separate on the bottom row.
-
-```text
-CHART 1 — LOWER-INCOME QUINTILE (Q1; 2025 EUR Poverty Ref <650/mo single; ŠÚ SR / Eurostat — quintile splits [Unavailable])
+          CHART 1 — LOWER-INCOME QUINTILE (Q1; 2025 EUR Poverty Ref <650/mo single; ŠÚ SR / Eurostat — quintile splits [Unavailable])
 Food & Bev.          |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
 Housing & En.        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
 Healthcare OOP       |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Unavailable
@@ -165,38 +195,46 @@ Healthcare OOP       |░░░░░░░░░░░░░░░░░░░�
 Transportation       |███░░░░░░░░░░░░░░░░░░░░░░░░░░░|  10.40%
 Other Expenses       |█████████████░░░░░░░░░░░░░░░░░|  43.60%
 Savings              |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  Separate / Unavailable
+Documentary Visual Prompt (16:9 — Bing Image Creator / Video Slide)
+16:9 cinematic documentary illustration in the style of a Structural Intelligence Forest poster, showing "SLOVAKIA ECONOMIC SYSTEM" rising from rich dark soil in a wide mountain valley at dawn. Glowing roots form a circular "RECURSIVE ECONOMIC CYCLE" feeding up into a sturdy trunk labeled "ECONOMIC ARCHITECTURE" with core rings along the trunk. Six branches spread out labeled "UPPER CLASS", "MIDDLE CLASS", "WORKING CLASS", "LOWER-INCOME", "GOVERNMENT", and "BUSINESSES & INSTITUTIONS". The upper canopy branches into three distinct boughs labeled "MARKET & EXPORT", "SOCIAL & EURO", and "GROWTH VS DRIFT", with returning arrows showing "NEW CONDITIONS" feeding back into "ECONOMIC CONDITIONS". Crisp, bold, legible typography, rich natural lighting, high-detail editorial poster art, no watermarks.
 
-```
+9. Slovakia Stratum Audit Ledger
+Structural Stratum	Primary Metric / Question	Overlap & Accounting Note	Observed Shift (Gain / Hold / Strain / Loss)	Documented Evidence & Source (Dates, Units & Definitions)
+Upper Class	Top incomes, wealth shares & homeownership	Separate wealth/assets from income; ECB DWA benchmarks	Hold	Top 10% disp. income 18.8% (WB); DWA ~34%–36% top-10 / ~10%–12% top-1; Bratislavský poverty 2.9%.
+Middle Class	Equivalised income, real wage & VAT drag	Separate class counts from averages; EU-SILC 2025	Hold / Strain	Median eq. net income EUR 1,082.50/mo; Gini 23.0%; +2.3% real wage recovery eroded by 23% VAT.
+Working Class	Wages, auto/mfg. exposure & spend basket	Keep regional/sectoral subgroups non-additive	Strain	Avg. gross wage EUR 1,580/mo (~EUR 1,190–1,200 net); national spend EUR 444.30/person/mo (ŠÚ SR 2025).
+Lower-Income Population	Poverty, AROPE & SHI coverage	Separate monetary poverty from AROPE & PIP lines	Hold / Strain	Poverty 12.2% (<EUR 650/mo single, 2025); AROPE 16.7%; PIP 0.5% (2023); SHI ~95%–97% (~3%–5% uninsured/lapsing).
+Government	Gross debt, deficit & COFOG outlays	Separate COFOG Social Protection & Healthcare; EDP basis	Strain	Gross debt 60.5%–61.4% (2025 EDP) / 62.2% (2026 IMF WEO proj.); deficit -4.43% to -4.5% (2025) / -4.6% (2026 proj.).
+Businesses & Institutions	GDP, growth & FDI/SOE ownership	Distinguish foreign/state ownership from household wealth	Mixed	Nominal GDP $154.53B, PPP per capita $49,308.70 (2025); real growth 0.8% (2025) / 0.7%–0.8% (IMF/OECD/EC proj. 2026).
+Divisions & Reference Links
+🌩 Sentinel Overview
 
-### Documentary Visual Prompt (16:9 — Bing Image Creator / Video Slide)
+📋 Sentinel Menu
 
-> 16:9 cinematic documentary illustration in the style of a Structural Intelligence Forest poster, showing "SLOVAKIA ECONOMIC SYSTEM" rising from rich dark soil in a wide mountain valley at dawn. Glowing roots form a circular "RECURSIVE ECONOMIC CYCLE" feeding up into a sturdy trunk labeled "ECONOMIC ARCHITECTURE" with core rings along the trunk. Six branches spread out labeled "UPPER CLASS", "MIDDLE CLASS", "WORKING CLASS", "LOWER-INCOME", "GOVERNMENT", and "BUSINESSES & INSTITUTIONS". The upper canopy branches into three distinct boughs labeled "MARKET & EXPORT", "SOCIAL & EURO", and "GROWTH VS DRIFT", with returning arrows showing "NEW CONDITIONS" feeding back into "ECONOMIC CONDITIONS". Crisp, bold, legible typography, rich natural lighting, high-detail editorial poster art, no watermarks.
+📚 Atlas Overview
 
----
+📖 Atlas Library
 
-## 9. Slovakia Stratum Audit Ledger
+🚀 Rare Air Overview
 
-| Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) |
-| --- | --- | --- | --- | --- |
-| **Upper Class** | Top incomes, wealth shares & homeownership | Separate wealth/assets from income; ECB DWA benchmarks | Hold | Top 10% disp. income **18.8%** (WB); DWA ~34%–36% top-10 / ~10%–12% top-1; Bratislavský poverty **2.9%**. |
-| **Middle Class** | Equivalised income, real wage & VAT drag | Separate class counts from averages; EU-SILC 2025 | Hold / Strain | Median eq. net income **EUR 1,082.50/mo**; Gini **23.0%**; +2.3% real wage recovery eroded by 23% VAT. |
-| **Working Class** | Wages, auto/mfg. exposure & spend basket | Keep regional/sectoral subgroups non-additive | Strain | Avg. gross wage **EUR 1,580/mo** (~EUR 1,190–1,200 net); national spend **EUR 444.30/person/mo** (ŠÚ SR 2025). |
-| **Lower-Income Population** | Poverty, AROPE & SHI coverage | Separate monetary poverty from AROPE & PIP lines | Hold / Strain | Poverty **12.2%** (<EUR ### & (2025 (2025). (2025); (2026 (Home): (~3%–5% * **$154.53B**, **$49,308.70** **-4.6%** **0.8%** **16.7%**; **60.5%–61.4%** **62.2%** Businesses **Doctrine **English **GitHub **Government** **LinkedIn:** **Structural **Substack:** **~95%–97%** / 650/mo AROPE Air COFOG Distinguish Divisions EDP) FDI GDP GDP, Gross Healthcare IMF Institutions** Intelligence Inventory]([https://structuralintelligence.llc/full-inventory.html](https://structuralintelligence.llc/full-inventory.html)) LLC:** LLC]([https://structuralintelligence.llc/](https://structuralintelligence.llc/)) Library]([https://structuralintelligence.llc/atlas-library](https://structuralintelligence.llc/atlas-library)) Links Menu]([https://structuralintelligence.llc/sentinel-menu](https://structuralintelligence.llc/sentinel-menu)) Mirror Mixed Nominal Ontology:** Overview]([https://structuralintelligence.llc/atlas-overview](https://structuralintelligence.llc/atlas-overview)) Overview]([https://structuralintelligence.llc/cadence-overview](https://structuralintelligence.llc/cadence-overview)) Overview]([https://structuralintelligence.llc/crownshield-overview](https://structuralintelligence.llc/crownshield-overview)) Overview]([https://structuralintelligence.llc/engineering-standards-overview](https://structuralintelligence.llc/engineering-standards-overview)) Overview]([https://structuralintelligence.llc/rareair-overview](https://structuralintelligence.llc/rareair-overview)) Overview]([https://structuralintelligence.llc/sentinel-overview](https://structuralintelligence.llc/sentinel-overview)) Overview]([https://structuralintelligence.llc/zenith-overview](https://structuralintelligence.llc/zenith-overview)) PPP Protection Reference SHI Separate Social Standards Strain Wiki:** [Atlas [Cadence [CrownShield [Engineering [Full [Rare [Sentinel [Structural [Zenith [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki) [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/) [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence) [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com) [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/) auto avoid capita conditions credit debt debt, deficit foreign/state from growth household outlays overlap ownership per proj.). proj.); real share single); to uninsured/lapsing). wealth |
-### Divisions & Reference Links
+🛡 CrownShield Overview
 
-* 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
-* 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
-* 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
-* 📖 [Atlas Library](https://structuralintelligence.llc/atlas-library)
-* 🚀 [Rare Air Overview](https://structuralintelligence.llc/rareair-overview)
-* 🛡 [CrownShield Overview](https://structuralintelligence.llc/crownshield-overview)
-* ⚙ [Engineering Standards Overview](https://structuralintelligence.llc/engineering-standards-overview)
-* 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
-* 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
-* 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
-* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
-* **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
-* **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
-* **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
-* **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
-* **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+⚙ Engineering Standards Overview
+
+🎵 Cadence Overview
+
+🌌 Zenith Overview
+
+📦 Full Inventory
+
+Structural Intelligence LLC: Structural Intelligence LLC
+
+Doctrine & Ontology: https://structuralintelligence.llc/structural-intelligence
+
+English Mirror (Home): https://structuralintelligence.llc/en/
+
+GitHub Wiki: https://github.com/StructuralIntelligence/structural-intelligence/wiki
+
+Substack: https://structuralintelligencellc.substack.com
+
+LinkedIn: https://www.linkedin.com/in/scott-angell-1884a83b6/
