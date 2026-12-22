@@ -1,143 +1,189 @@
 <img width="1248" height="832" alt="uk2" src="https://github.com/user-attachments/assets/9b323371-0c42-4571-9df1-61b3d97327fb" />
 
-
 # UKRAINE ECONOMIC SYSTEM: STRUCTURAL, HYBRID & DIAGNOSTIC CASE STUDY
 
-**Organization:** Structural Intelligence LLC (`structuralintelligence.llc`)  
-**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under *Mixed Economic Systems* & *The Tree of Capitalism*, with Post-Command Transition, State-Enterprise & Social-Protection Links to *The Tree of Socialism*) & Structural Evolution Grove (Applied National & Historical Case Study)  
-**Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)  
-**Last Updated:** December 17, 2026
+**Organization:** Structural Intelligence LLC ([structuralintelligence.llc](https://structuralintelligence.llc/))
 
----
+**Forest / Grove Placement:** Structural Intelligence Forest (Primary Subtree under Mixed Economic Systems & The Tree of Capitalism, with State-Monopoly, Wartime-Control & NHSU/PFU Links to The Tree of Socialism) & Structural Evolution Grove (Applied National & Historical Case Study)
+
+**Doctrine Status:** Canonical Working Draft — Permanent Tree Numbers Unassigned (Preserves Existing Core Doctrine Sequence)
+
+**Reference Year:** 2025–2026 (2025 World Bank/IMF actuals; Ukrstat 2021 baseline & Sep 2026 wage release; World Bank L2UKR Fall 2026; IMF Country Report July 2026 & WEO Oct 2026)
+
+**Currency / Unit Basis:** Ukrainian Hryvnia (UAH / ₴), Current U.S. Dollars (USD), and Current International Dollars (PPP)
+
+**Last Updated:** December 22, 2026
+
+> **Audit Scope Note:** Ukrstat suspended its annual Household Living Conditions Survey from 2022 through 2025 under martial law, so post-2021 quintile × COICOP expenditure breakdowns (Q1, Q3, Q5) are `[Unavailable]` and not fabricated. Charts 1–3 remain `[Unavailable]` with World Bank L2UKR Q3 2026 zero-savings indicators noted separately. Chart 4 uses the verified national reference baseline (0–100% = 30 blocks: 41.70% food [2023 est.], 14.30% housing/energy [2021], 4.60% healthcare OOP [2021], 4.80% transport [2021], 34.60% other residual) and keeps savings/zero-savings indicators separate.
+
+```text
+CHART 1 — LOWER-INCOME QUINTILE (Q1; 2022–2026 Survey Suspended; Ukrstat / World Bank L2UKR — [Unavailable])
+Food & Bev.    |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Transportation |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Other Expenses |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Separate: 35% zero savings in Q3 2026; WB L2UKR]
+
+CHART 2 — MIDDLE-INCOME QUINTILE (Q3; 2022–2026 Survey Suspended; Ukrstat / World Bank L2UKR — [Unavailable])
+Food & Bev.    |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Transportation |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Other Expenses |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Separate: 26% national zero savings in Q3 2026; WB L2UKR]
+
+CHART 3 — UPPER-INCOME QUINTILE (Q5; 2022–2026 Survey Suspended; Ukrstat / World Bank L2UKR — [Unavailable])
+Food & Bev.    |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Housing & En.  |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Healthcare OOP |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Transportation |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Other Expenses |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Unavailable — survey suspended]
+Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Separate: 12% zero savings in Q3 2026; WB L2UKR]
+
+CHART 4 — NATIONAL REFERENCE (Ukrstat 2021 HBS & 2023 Est. Food Share; 0–100% = 30 blocks; savings separate)
+Food & Bev.    |█████████████░░░░░░░░░░░░░░░░░|  41.70% [2023 est.]
+Housing & En.  |████░░░░░░░░░░░░░░░░░░░░░░░░░░|  14.30% [2021 historical]
+Healthcare OOP |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   4.60% [2021 historical; 45.3%–53% of total CHE]
+Transportation |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|   4.80% [2021 historical]
+Other Expenses |██████████░░░░░░░░░░░░░░░░░░░░|  34.60% [Derived residual incl. alcohol/tobacco 6.9%]
+Savings        |░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|  [Separate: 22.41% 2021 gross unspent residual; 26% zero savings Q3 2026]
+
+```
 
 ## Table of Contents
 
 1. [Case Study Scope & Structural Classification Rule](#1-case-study-scope--structural-classification-rule)
-2. [Roots: Historical Origins, Post-Command Transition & Adaptation Foundations & Variants](#2-roots-historical-origins-post-command-transition--adaptation-foundations--variants)
-3. [Trunk: Constitutional/Emergency, Market/Resource, Social & Institutional Mechanics](#3-trunk-constitutionalemergency-marketresource-social--institutional-mechanics)
+2. [Roots: Historical Origins, Transitional Foundations & Wartime Variants](#2-roots-historical-origins-transitional-foundations--wartime-variants)
+3. [Trunk: Martial-Law, Mixed-Market, Monopoly & Institutional Mechanics](#3-trunk-martial-law-mixed-market-monopoly--institutional-mechanics)
 4. [Branches: Six-Stratum Audit Across the Ukrainian Economy (With Overlap Safeguard)](#4-branches-six-stratum-audit-across-the-ukrainian-economy-with-overlap-safeguard)
 5. [Core Rings: Historical Evolution Across Six Cycles](#5-core-rings-historical-evolution-across-six-cycles)
 6. [Fruit & Seeds: Measurable Outcomes & Structural Seeds](#6-fruit--seeds-measurable-outcomes--structural-seeds)
 7. [The Recursive Economic Cycle & Four Universal Diagnostic Questions](#7-the-recursive-economic-cycle--four-universal-diagnostic-questions)
 8. [Visual Diagram Map & Documentary Prompt](#8-visual-diagram-map--documentary-prompt)
 9. [Ukraine Stratum Audit Ledger](#9-ukraine-stratum-audit-ledger)
+10. [Country Economic Questionnaire Summary & Sources](#10-country-economic-questionnaire-summary--sources)
 
 ---
 
 ## 1. Case Study Scope & Structural Classification Rule
 
-This case study examines the **Ukraine Economic System** inside the **Structural Intelligence Forest** and **Structural Evolution Grove**. Rather than treating Ukraine as a static label or a single unchanging formula, this study maps how **Mixed Economic Systems** (national and oblast/hromada governance, emergency fiscal and defense/security mobilization alongside social/pension/displacement support, central-bank monetary/exchange-rate management and external official financing, European Union association/trade/integration commitments, and state/public enterprises in energy, transport, infrastructure, and strategic sectors) interact with **The Tree of Capitalism** (private property, agriculture/grain/commodity and industrial/IT/service enterprises, domestic markets, and trade) alongside deep historical and structural links to **The Tree of Socialism** (the Soviet centrally planned command-economy legacy prior to 1991 and persistent state-enterprise/social-commitment structures).
+This case study examines the Ukraine Economic System inside the Structural Intelligence Forest and Structural Evolution Grove. Rather than treating Ukraine as a static label or a single unchanging formula, this study maps how Mixed Economic Systems (martial-law state expansion, strategic monopolies in rail/energy transmission/nuclear power/state banks, NBU managed exchange-rate flexibility, utility tariff freezes, NHSU guarantees, Pension Fund of Ukraine outlays, and IDP/social transfers) interact with The Tree of Capitalism (private agriculture, retail, IT/communications, banking, and manufacturing undergoing EU accession alignment) alongside public-service and social-protection structures intersecting The Tree of Socialism.
 
 ### Governing Rules for This Case Study
-* **Observable Outcomes Over Ideological Labels:** Evaluate performance across real output and physical/infrastructure damage, real wages and purchasing power, income and wealth dispersion, fiscal/external financing and displacement pressures, and institutional/social stability rather than political slogans alone.
-* **Separation of Growth, Distribution & Endurance:** Post-transition growth episodes, agricultural/export resilience, or macro-stabilization under external support can coincide with severe physical/human capital shocks, displacement, fiscal/debt strain, governance/monopoly frictions, or long-term reconstruction needs—each dimension is tracked separately.
-* **Separation of Income & Accumulated Wealth:** Distinguish ongoing labor wages, salaries, military/public pay, self-employment/business earnings, and pensions/social/displacement transfers from accumulated net wealth, residential/commercial/agricultural property, financial/savings assets, and public/state-enterprise balance sheets.
-* **Anti-Double-Counting & Overlapping-Strata Safeguard:** Because households, workers, business owners, displaced persons, savers, and public entities frequently span multiple positions (such as households combining labor or pension income with displacement/social transfers or damaged/held property, or workers/firms across frontline/interior/abroad and public/private/agricultural/IT segments), **population headcount/share**, **income/consumption**, and **wealth/assets** are recorded on separate ledgers. Each unit is assigned a **primary ledger tag** for additive totals while overlaps are documented explicitly without double-counting population, subgroups, non-equivalent series, or public/corporate vs. household balance sheets.
+
+* **Observable Outcomes Over Ideological Labels:** Evaluate performance across wartime output recovery, poverty and real-wage resilience, household liquidity/savings buffers, sovereign debt and grant-dependent fiscal balances, and institutional continuity rather than political slogans alone.
+* **Separation of Growth, Distribution & Endurance:** Post-2022 GDP rebounds (5.5% in 2023, 3.2% in 2024, 1.8% in 2025) can coincide with ~41% poverty, 107.1%–111.8% gross debt-to-GDP, and wide informal activity (35%–45% of GDP).
+* **Separation of Income & Accumulated Wealth:** Distinguish pre-war/modeled household income and formal wages from wartime housing destruction (~14% of stock) and sovereign debt obligations.
+* **Anti-Double-Counting & Overlapping-Strata Safeguard:** Under COFOG accounting, pensions, family/child benefits, disability allowances, IDP stipends, and housing/utility subsidies sit inside Social Protection—never sum them onto the total, and never add state budget transfers on top of total PFU outlays.
 * **Permanent Tree Numbers Unassigned:** Preserves the established core doctrine sequence while subtrees and applied case studies are developed.
 
 ---
 
-## 2. Roots: Historical Origins, Post-Command Transition & Adaptation Foundations & Variants
+## 2. Roots: Historical Origins, Transitional Foundations & Wartime Variants
 
 ### Core Root Dimensions
-* **Preceding Economic Conditions:** Fertile agricultural/black-soil (*chernozem*) and industrial/mining/transit endowments, historical borderland and imperial/state shifts, decades of Soviet centrally planned industrial/agricultural organization, 1991 independence and post-Soviet transition, and escalating regional/territorial shocks culminating in full-scale crisis in 2022 shaping economic institutions.
-* **Adoption Pressures:** Transition from Soviet central planning to market institutions, macroeconomic stabilization and structural/governance reform, European economic/trade integration, responses to territorial loss, infrastructure destruction, population displacement, and emergency fiscal/defense survival, and planning for long-term recovery and reconstruction.
-* **Foundational Principles:** A mixed market economy combining private property, agriculture, and enterprise with national/local governance, social/pension commitments, central-bank monetary/FX management, and state/strategic enterprises, adapted under emergency and external financing frameworks.
-* **Original Objectives:** Build an independent, resilient market economy, unlock agricultural, industrial, and human-capital potential, sustain social security and institutional continuity, defend sovereignty and economic survival during acute crisis, and enable post-crisis recovery and European integration.
+
+* **Preceding Economic Conditions:** Black Sea/steppe agricultural and industrial endowments, Soviet-era heavy/monopoly infrastructure, 1991 independence and market transition, agricultural land privatization (2021), EU association/accession alignment, and large informal activity (35%–45% of GDP).
+* **Adoption Pressures:** Financing defense and security (~26%–35% of GDP), repairing damaged energy and housing stock, anchoring currency and inflation expectations under martial law, and sustaining pension/IDP support.
+* **Foundational Principles:** A developing social-market mixed capitalist economy pivoting toward EU standards while operating emergency state controls under martial law.
+* **Original Objectives:** Preserve state continuity, protect household baselines, and build long-term European integration.
 
 ### Structural Variants & Policy Shifts Mapped on This Case Study
-1. **Post-1991 Command-to-Market Transition & Institutional/Reform Era:** Shifted from Soviet central planning toward private enterprise, market pricing, trade, and reform efforts amid transition contractions, inflation, and governance/oligarchic/state-enterprise challenges.
-2. **EU Integration, Agricultural/Export & Reform-Adjustment Era:** Deepened trade and institutional ties with the European Union, expanded agricultural/food and IT/service exports, and pursued banking, fiscal, and anti-corruption/governance reforms alongside regional security pressures.
-3. **Emergency Mobilization, External-Financing & Reconstruction Tension:** Operates under emergency legal/martial conditions—prioritizing defense/security, energy/grid and infrastructure resilience, displacement/social support, and macroeconomic/FX stability backed by external grants/loans—while confronting severe output/capital losses, fiscal deficits, and long-term reconstruction demands.
+
+* **Post-Soviet Transition & Land-Reform Era:** Combined private agriculture, IT, and industry with legacy monopolies and EU alignment.
+* **Full-Scale Invasion & Contraction Shock (2022):** Absorbed a −28.8% GDP collapse, mass displacement, and initial inflation surges.
+* **Wartime Stabilization, Donor Financing & Dislocation Tension:** Balances 15.5% NBU rates, tariff freezes, and external donor grants against 107.1%–111.8% debt/GDP and cumulative price gains (+78.2%, 2021–2025).
 
 ---
 
-## 3. Trunk: Constitutional/Emergency, Market/Resource, Social & Institutional Mechanics
+## 3. Trunk: Martial-Law, Mixed-Market, Monopoly & Institutional Mechanics
 
-* **Ownership of Productive Resources:** Private and corporate ownership across agriculture/agribusiness, retail, services, IT/tech, manufacturing, construction, and real estate, alongside state/public ownership or control in major energy/grid/pipeline/nuclear/hydro, rail/transport, defense/strategic enterprises, public infrastructure, and agricultural/state lands.
-* **Government Authority:** Unitary republic (with oblasts, raions, and hromadas/municipalities, operating under emergency legal/martial provisions when in force)—exercising central fiscal/tax/budget and defense/security allocation authority, central-bank monetary, inflation, and exchange-rate/capital-control policy, state-enterprise and regulatory oversight, and social/pension/displacement administration.
-* **Market Mechanisms:** Market-determined prices, wages, and domestic/export trade across goods, services, and agriculture, shaped by emergency FX/capital controls, logistics/corridor/energy constraints, tax/regulatory rules, state procurement/tariffs, and informal economic activity.
-* **Production & Distribution:** Driven by agriculture/commodities and exports, domestic services and retail, defense/industrial and energy/infrastructure activity, and social/pension/displacement transfers alongside external official aid/financing, heavily shaped by territory/frontline impacts, population displacement/demographics, and security/energy conditions.
-* **Institutional Control:** Distributed across central executive/government and parliament, defense/security and emergency/energy authorities, the central bank, oblast/hromada administrations, private enterprises/agribusinesses/banks, state enterprises, international/EU financial partners, courts, and civil society.
+* **Ownership of Productive Resources:** Predominantly private across agriculture, retail, IT/communications, banking, and manufacturing, alongside state monopolies (railways, energy transmission, nuclear power, major state banks) and a 35%–45% informal sector.
+* **Government Authority:** Unitary republic under martial law exercising centralized defense procurement, budget, utility-tariff, and FX-control authority, paired with NBU monetary management.
+* **Market Mechanisms:** Managed-flexibility FX and reserve interventions ($70B–$74B projected in 2026), frozen household gas/heating/hot-water tariffs, and wartime credit/trade constraints.
+* **Production & Distribution:** Driven by defense/security outlays, agriculture, IT/services, and PFU/NHSU/IDP transfers backed by international donor financing.
+* **Institutional Control:** Distributed across the Cabinet/Finance Ministry, NBU, NHSU, PFU, Ukrstat, state monopolies, private/IT firms, and international donor mechanisms.
 
 ---
 
 ## 4. Branches: Six-Stratum Audit Across the Ukrainian Economy (With Overlap Safeguard)
 
 ### Overlap & Accounting Protocol
-* **Headcount vs. Income vs. Wealth:** Never combine population shares, wage/transfer/income metrics, and net-worth/asset totals into a single blended metric.
-* **Primary vs. Secondary Tags:** Assign each group or household a primary stratum tag for additive totals and note cross-stratum overlaps (such as internally displaced persons or refugees/abroad households, military/public earners, pension/transfer recipients, or households with damaged/lost vs. intact property) explicitly without double-counting.
-* **Nominal vs. Real:** Flag nominal wages, incomes, pensions, transfers, inflation/FX figures, deficits, and debt figures until adjusted for inflation, purchasing power, territorial/crisis scope, and explicit definition/benchmark dates.
+
+* **Headcount vs. Income vs. Wealth:** Never blend World Bank L2UKR poverty estimates, 2021 Ukrstat income/expenditure baselines, and wartime debt ratios into one index.
+* **Primary vs. Secondary Tags:** Assign each stratum a primary ledger tag and note the 2022–2025 Ukrstat survey suspension explicitly.
+* **Nominal vs. Real:** Flag cumulative 2021–2025 price shifts (+78.2% CPI; +98.1% food) and grant-inclusive vs. grant-exclusive fiscal balances.
 
 ### Six Strata Across the Ukrainian Economy
-1. **Upper Class:** Top income earners, major agribusiness/industrial/resource/financial/business owners and executives, high-net-worth/asset holders, and senior institutional/corporate leaders; track concentrated net worth, business/property/financial holdings (including physical/territorial asset impacts), and top income shares separately from broad households.
-2. **Middle Class:** Salaried professionals, managers, IT/technical/service specialists, public/education/healthcare/civil-service workers, SME/business owners, and asset-building households; measure real disposable income, net worth vs. property/credit shocks, and tax, inflation, and living-cost pressures.
-3. **Working Class:** Wage and hourly workers across agriculture/agribusiness, manufacturing, defense/industrial plants, transport/logistics, construction, retail, energy/utilities, and services (including military/service personnel where tracked); track real wages/pay, job/employment continuity, safety/working conditions, and purchasing-power balance.
-4. **Lower-Income Population:** Low-income, internally displaced (IDP), pension/social-benefit-reliant, underemployed, or crisis/frontline-affected households; measure poverty/hardship rates under defined thresholds, real pension/transfer/aid adequacy, housing/utility/food strain, and recovery/mobility barriers.
-5. **Government:** Central government, defense/security budgets, social/pension funds, and oblast/hromada authorities (plus external official financing flows where tracked); track tax/domestic revenues and external grants/loans, defense/security, social/pension/displacement, and reconstruction/public spending commitments, public debt and deficit trajectories, and public/state-enterprise assets without double-counting transfers or overlapping budgets.
-6. **Businesses & Institutions:** Agribusiness and export enterprises, domestic SMEs and service/retail/IT firms, state-owned enterprises, commercial/state banks, industry/civic/volunteer bodies, and international reconstruction/financial institutions; track ownership/state-enterprise structure, output/export/employment shares, energy/logistics/credit/operating conditions, and institutional influence without double-counting corporate or state capital as personal household wealth.
+
+* **Upper Class:** Top earners, IT/communications professionals, and asset holders (Q5 >90% wage/self-emp./agri income, 59.6% of IT/comms workers; 12% zero savings in Q3 2026; business −19% & agri −13% real pressure).
+* **Middle Class:** Formal/informal wage earners and mixed-income households (Sep 2026 avg. full-time formal wage UAH 33,153/mo; 2024 modeled HH disposable income UAH 23,730/mo; 26% national zero savings).
+* **Working Class:** Industrial, logistics, service, and agricultural workers navigating tight labor markets and nominal wage gains (+22.6% in 2025; +20.4% in 2026).
+* **Lower-Income Population:** Pension- and transfer-reliant households (~70% of bottom two quintiles; ~41% preliminary 2026 poverty; 35% zero savings in Q3 2026; ~25% utility-bill strain).
+* **Government:** Wartime state budget, PFU, NHSU, and external-financing accounts (gross debt 107.1% in 2025 / 111.8% proj. 2026; deficit −17.6% w/ grants in 2025; total expenditure 74.2% GDP).
+* **Businesses & Institutions:** Exporters, IT/agri operators, and banks managing 1.8% (2025) → 1.0%–1.6% (2026 proj.) growth, 15.5% NBU rates, and energy-infrastructure damage.
 
 ---
 
 ## 5. Core Rings: Historical Evolution Across Six Cycles
 
-1. **Original Economic Structure:** Foundational agricultural, industrial, and institutional structures—from historical/borderland and Soviet centrally planned command legacies through 1991 independence and early post-Soviet transition.
-2. **Economic Expansion:** Periods of output, agricultural/export, industrial, IT/service, or real income/consumption recovery and growth following 1990s transition contractions, during 2000s commodity/credit expansions, and during post-shock/stabilization rebounds.
-3. **Wealth Distribution:** Shifts from Soviet nominal egalitarianism through post-1991 privatization and concentration to wide wealth/income disparities, regional/frontline divides, and physical/property asset losses across the six strata.
-4. **Structural Drift:** Persistent imbalances—such as slow institutional/governance and anti-monopoly catch-up in earlier eras, energy/import/external vulnerabilities, demographic contraction and displacement/emigration pressures, infrastructure/fiscal strain, and long-term reconstruction and productivity needs.
-5. **Economic Crisis or Adaptation:** Navigation of 1990s transition collapse/hyperinflation, 2008–2009 and 2014–2015 territorial/economic/currency shocks, pandemic disruptions, and the full-scale crisis from 2022 onward through emergency macro/FX management, external financial support, supply/export rerouting, and resilience adaptations.
-6. **Stabilization, Transformation, or Collapse:** Avoidance of systemic economic and state collapse under severe shocks—moving toward macro stabilization, European integration, and long-term recovery/transformation while confronting immense physical, human, demographic, and fiscal challenges entering the next cycle.
+1. **Original Economic Structure:** Black Sea/steppe agricultural and Soviet-monopoly industrial foundations.
+2. **Economic Expansion:** IT/services growth, EU association alignment, and 2021 land-reform milestones.
+3. **Wealth Distribution:** Pre-war moderate survey dispersion (2021 S80/S20 3.5; 2020 Gini 25.6) shifting into wartime volatility (2025 WDI Gini 32.7; homeownership 79% in 2024 vs. 95% in 2021).
+4. **Structural Drift:** Large informal sector (35%–45% GDP), suspended 2022–2025 Ukrstat surveys, and ~14% housing-stock damage.
+5. **Economic Crisis or Adaptation:** Feb 2022 full-scale invasion (−28.8% GDP in 2022; 26.6% CPI), energy-infrastructure strikes, and 2024–2025 inflation rebound (15.9% May 2025 peak).
+6. **Stabilization, Transformation, or Collapse:** Partial recovery (1.8% GDP in 2025; 1.0%–1.6% proj. 2026), inflation cooling (8.0% end-2025; ~8.9%–10.5% in 2026), NBU 15.5% tightening, and donor-backed fiscal continuity.
 
 ---
 
 ## 6. Fruit & Seeds: Measurable Outcomes & Structural Seeds
 
 ### Fruit (Observed Cycle Results)
-* **Wealth Concentration:** Concentrated business, agricultural/land, and financial wealth alongside widespread physical asset/housing destruction or loss in affected areas and broad household net-worth erosion/displacement (tracked separately from income).
-* **Income Distribution:** Income dispersion shaped by pre-crisis inequality, emergency wage/military/public-pay vs. displaced/hardship shifts, and pension/social/displacement transfers, with explicit definitions and territory/population scopes noted.
-* **Purchasing Power:** Inflation- and FX-adjusted real wages, pensions, and transfers experiencing sharp shocks during crisis episodes alongside stabilization and partial recovery phases, heavily affected by food, energy/heating, housing, and essential goods costs.
-* **Living Standards:** Household access to housing, power/heating/water/infrastructure, healthcare, education, and social support—severely strained by physical damage, displacement, and regional differences while sustained in part by public/community resilience and external aid.
-* **Social Mobility:** Educational and service/IT/entrepreneurial opportunities alongside heavy disruptions from displacement, physical/infrastructure damage, labor/demographic shifts, and economic restructuring.
-* **Government Stability:** Institutional and administrative continuity under emergency conditions supported by central-bank/fiscal management and external financing, balanced against massive fiscal deficits, rising debt/external-financing reliance, defense/reconstruction burdens, and governance/reform demands.
-* **Economic Productivity & Endurance:** Notable adaptability in agriculture/exports, digital/public-service delivery, and economic survival alongside severe cumulative output/capital losses, infrastructure/energy damage, demographic/labor constraints, and long-term productivity/reconstruction challenges.
+
+* **Wealth Concentration:** Current WID shares restricted behind query tables; pre-war ~30%–35% top 1% / ~60%–65% top 10% proxies; homeownership 79% (2024).
+* **Income Distribution:** World Bank Gini 32.7 (2025); 2021 Ukrstat S80/S20 3.5; Q1/Q3/Q5 shares `[Unavailable]` post-2021.
+* **Purchasing Power:** Sep 2026 avg. formal wage UAH 33,153/mo; 2021 baseline HH income UAH 14,490.60/mo vs. spend UAH 11,243.40/mo; national basket shares: food 41.7%, housing 14.3%, OOP health 4.6%, transport 4.8%, other 34.6%.
+* **Living Standards:** 100% legal PMG/NHSU entitlement (~25%–30% lack active PHC declarations or face OOP drug strain); total CHE 11.13% of GDP (2024; OOP 45.3%–53% of CHE).
+* **Government Stability:** Gross debt 107.1% (2025) / 111.8% (2026 proj.); deficit −17.6% incl. grants (−23.5% excl.) in 2025 / −11.3% incl. (−21.1% excl.) proj. 2026; expenditure 74.2% GDP.
+* **Economic Productivity & Endurance:** 2025 nominal GDP USD 214.23B (1.8% growth), USD 5,865.89/cap, PPP USD 18,905.0; 2026 IMF proj. USD 229.41B (1.0%–1.6% growth).
 
 ### Seeds (Continuation & Transition Inputs)
-* **Institutional & Resource Seeds:** Agricultural/land and natural/human-capital foundations, digital/administrative and central-bank/macro frameworks, EU association/integration trajectory, and civil/institutional resilience carried forward.
-* **Balance-Sheet, Demographic & Physical Seeds:** Damaged infrastructure, housing, energy/industrial capital, and territories; population displacement and demographic/labor-force contraction; elevated public debt and emergency fiscal commitments; and legacy governance/structural gaps inherited by the next cycle.
-* **Reform & Transition Seeds:** Reconstruction, EU integration, rule-of-law/anti-corruption/market-competition, energy/infrastructure, demographic/return, and fiscal/debt policy adjustments shaping whether subsequent cycles achieve durable recovery and convergence or prolonged strain.
+
+* **Institutional & External Seeds:** EU accession alignment, IT/agri export resilience, NBU reserves ($70B–$74B proj.), and donor facilities.
+* **Fiscal, Energy & Data Seeds:** 111.8% debt/GDP, −21.1% grant-exclusive deficit, energy-strike recovery, and 2022–2025 survey suspension.
+* **Reform & Transition Seeds:** Reconstruction governance, targeted utility/pharmaceutical relief, and restoring Ukrstat microdata.
 
 ---
 
 ## 7. The Recursive Economic Cycle & Four Universal Diagnostic Questions
 
 ### The Recursive Economic Cycle Applied to Ukraine
-> `Economic Conditions → Economic System (Market/Resource & Emergency/Transition Core + National/Social & EU-Oriented Mixed Institutions) → Policies & Institutions (Emergency Fiscal/Defense, Tax/Pension/Displacement, Monetary/FX/Capital-Control, Regulatory & EU/External-Financing Rules) → Production (Agriculture/Exports, Domestic Services/IT, Defense/Industry, Energy/Infrastructure & Aid-Supported Activity) → Wealth Distribution (Wages/Pay, Pensions/Transfers, Business/Property Holdings & Displacement/Asset Shifts) → Social & Economic Outcomes (Purchasing Power, Displacement/Damage & Fiscal/Debt Strain, Resilience & Stability) → New Conditions → Economic Conditions`
 
-Each pass around the cycle reshapes real incomes, physical/human capital, fiscal/external balances, and distributional outcomes, setting the starting baseline for the next cycle.
+`Economic Conditions → Economic System (Martial-Law & State-Monopoly Mix + Private Agri/IT Core) → Policies & Institutions (NBU 15.5% Rates, FX Controls, Tariff Freezes & Donor Grants) → Production (Defense, Agriculture, IT/Services & Infrastructure Repair) → Wealth Distribution (Wages, PFU/IDP Transfers, Destroyed/Retained Assets & Debt Claims) → Social & Economic Outcomes (~41% Poverty, CPI/Wage Shifts, High Debt & Continuity) → New Conditions → Economic Conditions`
 
 ### Four Universal Diagnostic Questions
-Applied at the end of every historical period or policy cycle:
-1. **Who gained?** Asset/resource and export/enterprise holders during expansion/recovery phases; workers/households experiencing real wage, military/public-pay, or transfer gains during stabilization/boom periods; and sectors/households supported by recovery, trade/EU integration, or targeted aid saw gains.
-2. **Who lost?** Households and communities suffering physical destruction, displacement, bereavement, property/livelihood loss, or inflation/cost-of-living shocks; workers/households hit by transition contractions or economic crises; and public budgets/future generations bearing heavy debt, fiscal, and reconstruction burdens experienced severe strain or losses.
-3. **Who controlled the resources?** Private enterprises, agribusinesses, banks, and property/asset holders operated across commercial and agricultural assets within legal/market rules, while the state/government, defense/security and energy/state enterprises, central bank, and local authorities—alongside external/international financing frameworks—exercised major authority over defense/fiscal allocation, monetary/FX policy, strategic/public assets, and recovery/regulatory rules.
-4. **Did the system become more stable or less stable?** Demonstrated remarkable institutional and macroeconomic endurance by avoiding systemic collapse amid severe transition and emergency shocks, while physical destruction, displacement, demographic loss, high fiscal/debt pressures, and governance/reconstruction needs remain profound stability tests.
+
+* **Who gained?** Tight-labor-market wage earners whose real wages recovered past 2021 levels by late 2024, plus IT/defense-linked sectors during peak demand.
+* **Who lost?** Displaced and damaged-housing households, Q1 transfer-reliant families (35% zero savings), and real household business (−19%) and agricultural (−13%) earners in 2026.
+* **Who controlled the resources?** Martial-law authorities and defense procurement, state monopolies, NBU, PFU/NHSU, private agri/IT firms, and international donors.
+* **Did the system become more stable or less stable?** Macroeconomic and FX continuity held under donor support and NBU discipline, while 107.1%–111.8% debt, ~41% poverty, and war damage keep structural stability fragile.
 
 ---
 
 ## 8. Visual Diagram Map & Documentary Prompt
 
-### ASCII Subtree Map: Ukraine Economic System
 ```text
-           [ CANOPY: MARKET/RESOURCE & EMERGENCY CORE, SOCIAL/EU MIX & RECOVERY/DRIFT ]
-    Agri, Resilience & EU Path  |  Capital Loss, Debt & Demog. Drift  |  Macro, Aid & Reform Pivots
+           [ CANOPY: WARTIME RESILIENCE & EU ALIGNMENT, DEBT/DEFICIT & SURVEY DRIFT ]
+    Donor & NBU Anchors  |  111.8% Debt, ~41% Poverty & Strikes  |  Reconstruction Pivots
                                                ▲
                                                │ (New Conditions feed back)
          ┌─────────────────────────────────────┼─────────────────────────────────────┐
          ▼                                     ▼                                     ▼
-  [ MARKET & RESOURCE CORE ]             [ EMERGENCY, SOCIAL & EU MIX ]          [ LOSS, DEBT & DEMOG. DRIFT ]
-  • Agriculture, exports & IT/firms      • Defense/fiscal, pensions & aid       • Infra./property loss & displacement
-  • Private property & market trade      • Central bank, FX/rules & state ent.  • High deficits, debt & demog. shift
-  • Domestic & cross-border activity     • EU integration & ext. financing      • Governance & reconstruction needs
+  [ PRIVATE & AGRI/IT CORE ]             [ MARTIAL-LAW & DONOR FRAME ]          [ DEBT, WAR & DATA DRIFT ]
+  • Agriculture, IT & banking            • State monopolies & NBU (15.5%)       • 107.1–111.8% gross debt/GDP
+  • EU accession alignment               • Tariff freezes & PFU/IDP aid         • ~14% housing damage & strikes
+  • 35–45% informal sector               • Donor grants & war bonds             • 2022–25 Ukrstat suspension
          │                                     │                                     │
          └─────────────────────────────────────┼─────────────────────────────────────┘
                                                │
@@ -157,25 +203,36 @@ Applied at the end of every historical period or policy cycle:
                                                │
        [ RECURSIVE LOOP: Economic Conditions → System → Policies/Institutions →
           Production → Wealth Distribution → Social & Economic Outcomes → New Conditions → Economic Conditions ]
+
 ```
 
-### Documentary Visual Prompt (16:9 — Bing Image Creator / Video Slide)
-> 16:9 cinematic documentary illustration in the style of a Structural Intelligence Forest poster, showing "UKRAINE ECONOMIC SYSTEM" rising from rich dark soil in a wide mountain valley at dawn. Glowing roots form a circular "RECURSIVE ECONOMIC CYCLE" feeding up into a sturdy trunk labeled "ECONOMIC ARCHITECTURE" with core rings along the trunk. Six branches spread out labeled "UPPER CLASS", "MIDDLE CLASS", "WORKING CLASS", "LOWER-INCOME", "GOVERNMENT", and "BUSINESSES & INSTITUTIONS". The upper canopy branches into three distinct boughs labeled "MARKET & AGRI", "RECOVERY & EU", and "DRIFT & RESILIENCE", with returning arrows showing "NEW CONDITIONS" feeding back into "ECONOMIC CONDITIONS". Crisp, bold, legible typography, rich natural lighting, high-detail editorial poster art, no watermarks.
+> 16:9 cinematic documentary illustration in the style of a Structural Intelligence Forest poster, showing "UKRAINE ECONOMIC SYSTEM" rising from rich dark soil across fertile black-earth fields and a river valley at dawn. Glowing roots form a circular "RECURSIVE ECONOMIC CYCLE" feeding up into a sturdy trunk labeled "ECONOMIC ARCHITECTURE" with core rings along the trunk. Six branches spread out labeled "UPPER CLASS", "MIDDLE CLASS", "WORKING CLASS", "LOWER-INCOME", "GOVERNMENT", and "BUSINESSES & INSTITUTIONS". The upper canopy branches into three distinct boughs labeled "PRIVATE & AGRI/IT", "WARTIME & DONORS", and "GROWTH VS DRIFT", with returning arrows showing "NEW CONDITIONS" feeding back into "ECONOMIC CONDITIONS". Crisp, bold, legible typography, rich natural lighting, high-detail editorial poster art, no watermarks.
 
 ---
 
 ## 9. Ukraine Stratum Audit Ledger
 
 | Structural Stratum | Primary Metric / Question | Overlap & Accounting Note | Observed Shift (Gain / Hold / Strain / Loss) | Documented Evidence & Source (Dates, Units & Definitions) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Upper Class** | How do top incomes, agribusiness/industrial/financial/property wealth, and capital returns evolve? | Separate wealth/assets from income and state/corporate assets; note physical/territorial asset impacts and avoid double-counting. | | |
-| **Middle Class** | How do real disposable income, property/savings net worth vs. credit shocks, and living costs shift? | Separate class counts from all-resident averages; adjust nominal series for inflation/taxes/transfers, territory scope, and cutoff dates. | | |
-| **Working Class** | How do real wages/pay, sectoral/military/public vs. private employment, safety/job security, and living costs compare across cycles? | Keep sectoral, territorial, displaced/abroad, and employment subgroups non-additive to parent totals; do not sum distinct wage series. | | |
-| **Lower-Income Population** | How do poverty/hardship rates, displacement impacts, and real pension/transfer/aid adequacy change under defined thresholds? | Keep distinct poverty/hardship/transfer definitions separate; note provisional status, territory/displacement scope, and cutoff dates. | | |
-| **Government** | How do domestic/external revenues, defense/social/reconstruction spending, debt/deficits, and state/public assets evolve? | Separate budgets, pension/social funds, external grants/loans, transfers, and liabilities so totals are not inflated. | | |
-| **Businesses & Institutions** | How do agribusiness/export firms, SMEs/IT/service enterprises, state-owned enterprises, banks, and civic/international bodies share output, jobs, and credit? | Distinguish state/public/private/mixed ownership and logistics/operating impacts from household wealth; keep distinct series separate. | | |
+| --- | --- | --- | --- | --- |
+| **Upper Class** | IT/business resilience & savings | Separate Q3 2026 zero-savings rates from pre-war WID wealth estimates. | `Strain / Hold` | 12% zero savings (Q3 2026); business −19% & agri −13% real pressure; 59.6% of IT/comms. |
+| **Middle Class** | Formal wages vs. 2021 HH baseline | Separate Sep 2026 formal wage (UAH 33,153) from 2021 HH survey. | `Hold / Strain` | Real wages above 2021 by late 2024; 2024 modeled HH income UAH 23,730/mo; 26% zero savings. |
+| **Working Class** | Nominal wage gains vs. CPI (+78.2%) | Keep informal sector (35%–45% GDP) separate from formal wage tables. | `Strain / Hold` | Wage growth +22.6% (2025) / +20.4% (2026); cumulative CPI +78.2% (2021–2025). |
+| **Lower-Income Population** | Poverty & transfer reliance | Keep L2UKR microsimulations separate from suspended Ukrstat series. | `Strain / Loss` | ~41% preliminary 2026 poverty; ~70% of bottom two quintiles on pensions/aid; 35% zero savings. |
+| **Government** | Debt/GDP, deficits & COFOG overlap | Do not sum PFU/IDP/subsidies onto Social Protection or add transfers to PFU. | `Strain / Hold` | Gross debt 107.1% (2025) / 111.8% (2026); deficit −17.6% w/ grants; spend 74.2% GDP. |
+| **Businesses & Institutions** | GDP rebound, NBU rates & damage | Separate grant-inclusive vs. grant-exclusive fiscal indicators. | `Hold / Strain` | 2025 GDP USD 214.23B (1.8% growth) / 2026 proj. USD 229.41B; NBU rate 15.5%. |
 
-Divisions
+---
+
+## 10. Country Economic Questionnaire Summary & Sources
+
+* **1–2. System & Macro:** Mixed capitalist / developing social market under martial law; 2025 GDP USD 214.23B (1.8% growth), USD 5,865.89/cap, PPP USD 18,905.0; 2026 IMF proj. USD 229.41B (1.0%–1.6%).
+* **3–10. Income & Consumption:** Median HH income `[Unavailable]`; Sep 2026 avg. formal wage UAH 33,153/mo; 2021 HH baseline UAH 14,490.60/mo vs. spend UAH 11,243.40/mo; national shares: food 41.7% (2023 est.), housing 14.3%, OOP health 4.6%, transport 4.8%, other 34.6%; Q1/Q3/Q5 `[Unavailable]`.
+* **11–14. Poverty, Health, Inequality & Wealth:** ~41% preliminary 2026 poverty; 100% PMG/NHSU entitlement (CHE 11.13% GDP, 2024); Gini 32.7 (WDI 2025); 2021 S80/S20 3.5; homeownership 79% (2024).
+* **15–17. Fiscal, Programs & Shocks:** Gross debt 107.1% (2025) / 111.8% (2026 proj.); deficit −17.6% incl. grants (−23.5% excl.) in 2025; spend 74.2% GDP; COFOG overlap safeguards noted; 2022–2026 invasion, strikes, CPI +78.2%, NBU 15.5%.
+* **Primary Sources:** World Bank Open Data & DataBank, Listening to Ukraine (L2UKR Fall 2026), IMF Country Report (July 2026) & WEO (Oct 2026), Ukrstat (2021 baseline & Sep 2026), WHO/GHED, National Bank of Ukraine, WID, Cedos.
+
+### Divisions & Reference Links
+
 * 🌩 [Sentinel Overview](https://structuralintelligence.llc/sentinel-overview)
 * 📋 [Sentinel Menu](https://structuralintelligence.llc/sentinel-menu)
 * 📚 [Atlas Overview](https://structuralintelligence.llc/atlas-overview)
@@ -186,10 +243,9 @@ Divisions
 * 🎵 [Cadence Overview](https://structuralintelligence.llc/cadence-overview)
 * 🌌 [Zenith Overview](https://structuralintelligence.llc/zenith-overview)
 * 📦 [Full Inventory](https://structuralintelligence.llc/full-inventory.html)
-* **Structural Intelligence LLC:** [Structural Intelligence LLC](https://structuralintelligence.llc/)
+* **Structural Intelligence LLC:** [https://structuralintelligence.llc/](https://structuralintelligence.llc/)
 * **Doctrine & Ontology:** [https://structuralintelligence.llc/structural-intelligence](https://structuralintelligence.llc/structural-intelligence)
 * **English Mirror (Home):** [https://structuralintelligence.llc/en/](https://structuralintelligence.llc/en/)
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
-* 
