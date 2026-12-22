@@ -247,3 +247,5 @@ This case study examines the Slovakia Economic System inside the Structural Inte
 * **GitHub Wiki:** [https://github.com/StructuralIntelligence/structural-intelligence/wiki](https://github.com/StructuralIntelligence/structural-intelligence/wiki)
 * **Substack:** [https://structuralintelligencellc.substack.com](https://structuralintelligencellc.substack.com)
 * **LinkedIn:** [https://www.linkedin.com/in/scott-angell-1884a83b6/](https://www.linkedin.com/in/scott-angell-1884a83b6/)
+Audit Caveat: Charts 1–3 contain unavailable quintile-level expenditure and savings data because the retrieved Slovak statistical summaries do not provide verified Q1/Q3/Q5 category breakdowns. Chart 4 uses national household expenditure estimates from Štatistický úrad SR (2025), supplemented by Eurostat healthcare expenditure data. These sources have different statistical definitions and should not be treated as a single audited consumption distribution. The Other Expenses category is an illustrative residual, not a verified expenditure share. Household savings remain unavailable in the retrieved sources. No missing quintile values have been invented.
+
