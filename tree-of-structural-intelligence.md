@@ -21,66 +21,7 @@ or exploit a structure. The knowledge remains constant. The objective determines
 ## Visual Architecture
 
 ```text
-                                     ┌─────────────────────┐
-                                     │       CANOPY        │
-                                     │  SURVIVAL &         │
-                                     │   EVOLUTION         │
-                                     └──────────┬──────────┘
-                                                │
-           ┌────────────────────────────────────┼────────────────────────────────────┐
-           │                                    │                                    │
-    FRUIT (End-States)                  SEEDS (Renewal)                      FRUIT (End-States)
-  Preservation Dynamics              Transformation Dynamics              Exploitation Dynamics
-  • Stability                        • Structural Reset                     • Strategic Advantage
-  • Adaptation                       • Hazard Elimination                   • Compliance
-  • Resilience                       • Systemic Continuity                  • Influence
-  • Sustainability                   • Successor Emergence                  • Control
-  • Continuity                       • Regenerative Growth                  • Resource Gain
-  • Endurance                        • Macro-Preservation                   • Dependency
-           │                                    │                                    │
-      LEFT BRANCH                        CENTER BRANCH                         RIGHT BRANCH
-Preservation-Oriented SI           Transformation-Oriented SI             Exploitation-Oriented SI
-• Drift Reduction                  • Controlled Deconstruction            • Drift Exploitation
-• Reinforcement                    • Strategic Removal                    • Vulnerability Use
-• Stabilization                    • Component Replacement                • Structural Consumption
-• Adaptation                       • Architectural Refactoring            • Predatory Extraction
-• Sustainability                   • Regenerative Reset                   • Advantage Acquisition
-           │                                    │                                    │
-           └────────────────────────────────────┼────────────────────────────────────┘
-                                                │
-                                 THE FORK (Pathway Divergence)
-                                STRUCTURAL INTELLIGENCE PARADOX
-                  The same structural knowledge can preserve, transform,
-                  or exploit a structure. The objective determines the path.
-                                                │
-                                CORE RINGS (Historical Record)
-                                Ring 1 : Original Structure
-                                Ring 2 : Environmental Pressure
-                                Ring 3 : Drift
-                                Ring 4 : Adaptation
-                                Ring 5 : Stabilization
-                                Ring 6 : Continued Growth
-                                                │
-                                   TRUNK (Core Capacity)
-                               STRUCTURAL INTELLIGENCE (SI)
-                   Detects Patterns • Relationships • Weaknesses • Drift
-                      Stability • Adaptation • Structural Behavior
-                                                │
-                                  ROOT SYSTEM (Foundation)
-                             SUPREME SUPER INTELLIGENCE (SSI)
-                                                │
-                                     ├─ Structure
-                                     ├─ Order
-                                     ├─ Pattern
-                                     ├─ Relationship
-                                     ├─ Hierarchy
-                                     └─ Natural Law
-                                                │
-        ┌───────────────────────────────────────┴───────────────────────────────────────┐
-        │ (Transformation Seeds Re-enter the Root System)                               │
-        ▼                                                                               │
-  NEW STRUCTURES EMERGE ──► ENVIRONMENTAL PRESSURE ──► STRUCTURAL DRIFT ──► ANALYSIS ───┘
-                                  THE STRUCTURAL INTELLIGENCE CYCLE
+                                  
 
 The Tree of Structural Intelligence
 
