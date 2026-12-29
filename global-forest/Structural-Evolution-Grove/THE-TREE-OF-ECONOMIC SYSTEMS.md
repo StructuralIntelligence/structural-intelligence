@@ -1,4 +1,4 @@
-<img width="1344" height="756" alt="Tree-of Econic Systems" src="https://github.com/user-attachments/assets/87b9785a-9f19-4d14-b1ae-cdadb2205374" />
+<img width="1344" height="756" alt="ftree of econonis sytemes updated63" src="https://github.com/user-attachments/assets/b99deda0-13ff-42cd-9954-346fd35f1b51" />
 
  
  # Master Structural Template: The Tree of Economic Systems
